@@ -34,3 +34,21 @@ frontend/.next/
 frontend/out/
 frontend/.env*.local
 *.tsbuildinfo
+
+# Video, audio, subtitle & local media production files (keep code only on GitHub)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.aac
+*.m4a
+*.srt
+*.zip
+SAMPLE/
+videos/
+.hyperframes/
+motion-skills-master 2/
+lemo-opuscar-main/
