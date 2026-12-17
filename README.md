@@ -10,6 +10,8 @@
 **Describe your everyday legal problem in English, Hinglish, or any of India's 22 Eighth Schedule languages; find the verified Indian law that speaks to it; and get an actionable, deadline-checked next-step sheet.**
 
 - **Public GitHub Repository:** https://github.com/AbhimanRajCoder/NyayaSetu
+- **Demo Video:** [Watch NyayaSetu SaaS Demo Video](https://drive.google.com/file/d/18qxeolZQL35GbjTQYWYvIchm10fgiTfY/view?usp=sharing)
+- **Presentation (PPT / Deck):** [View NyayaSetu Presentation](https://drive.google.com/file/d/1JCN2rcUka7yzWJLKxfjstHZS5jdwF5eB/view?usp=sharing) (also in [`extra/NyayaSetu_Presentation.pdf`](extra/NyayaSetu_Presentation.pdf) and [`extra/NyayaSetu_Presentation.pptx`](extra/NyayaSetu_Presentation.pptx))
 
 > [!IMPORTANT]
 > **Language Scope & Single AI Model Guarantee:**
