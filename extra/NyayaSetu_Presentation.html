@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NyayaSetu — BharatGen Embeddathon 2026 Presentation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --page: #f5f4f0;
+        --paper: #ffffff;
+        --ink: #001f1f;
+        --body: #1c1c1c;
+        --muted: #5c7070;
+        --rule: #d2cec6;
+        --signal: #dbf570;
+        --meadow: #cdface;
+        --mint: #e4f7f9;
+        --lavender: #e1e1fa;
+        --crimson-bg: #fef2f2;
+        --crimson-ink: #991b1b;
+        --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+        --font-serif: "Newsreader", Georgia, serif;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #141818;
+        font-family: var(--font-sans);
+        color: var(--ink);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .deck {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        padding: 32px 0 84px;
+      }
+
+      .slide {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        background: var(--page);
+        overflow: hidden;
+        padding: 72px 96px 64px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 1px solid #d2cec6;
+        transform-origin: top center;
+      }
+
+      /* 12-column Swiss grid lines (subtle structural hairlines) */
+      .swiss-grid-bg {
+        position: absolute;
+        inset: 0 96px;
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 24px;
+        pointer-events: none;
+        opacity: 0.42;
+      }
+      .swiss-grid-bg div {
+        border-left: 1px solid #e4e0d8;
+        border-right: 1px solid #e4e0d8;
+      }
+
+      .slide-header {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 20px;
+        border-bottom: 1.5px solid var(--ink);
+      }
+
+      .brand-lockup {
+        font-family: var(--font-serif);
+        font-size: 28px;
+        font-weight: 400;
+        letter-spacing: -0.02em;
+      }
+
+      .meta-tag {
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .signal-tag {
+        display: inline-block;
+        background: var(--signal);
+        color: var(--ink);
+        padding: 8px 18px;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .spread {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 5fr 7fr;
+        gap: 48px;
+        align-items: start;
+        flex: 1;
+        padding-top: 48px;
+      }
+
+      .giant-num {
+        font-size: 132px;
+        font-weight: 600;
+        letter-spacing: -0.05em;
+        line-height: 0.88;
+        color: var(--ink);
+      }
+
+      .h1-swiss {
+        font-size: 72px;
+        font-weight: 500;
+        letter-spacing: -0.035em;
+        line-height: 1.02;
+        color: var(--ink);
+      }
+
+      .h2-swiss {
+        font-size: 54px;
+        font-weight: 500;
+        letter-spacing: -0.03em;
+        line-height: 1.06;
+        color: var(--ink);
+      }
+
+      .lead {
+        margin-top: 22px;
+        font-size: 24px;
+        line-height: 1.45;
+        color: var(--muted);
+      }
+
+      .caption-row {
+        margin-top: 28px;
+        padding-top: 14px;
+        border-top: 1px solid var(--ink);
+        font-size: 19px;
+        font-weight: 500;
+        line-height: 1.45;
+        color: var(--body);
+      }
+
+      .artifact-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+
+      .module {
+        background: var(--paper);
+        border: 1.5px solid var(--ink);
+        padding: 28px 30px;
+      }
+
+      .module-signal {
+        background: var(--signal);
+        border: 1.5px solid var(--ink);
+        padding: 28px 30px;
+      }
+
+      .module-dark {
+        background: var(--ink);
+        color: #ffffff;
+        padding: 28px 30px;
+      }
+
+      .module-title {
+        font-size: 26px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        margin-bottom: 10px;
+      }
+
+      .module-copy {
+        font-size: 19px;
+        line-height: 1.45;
+        color: var(--muted);
+      }
+
+      .module-dark .module-copy {
+        color: #cde2e2;
+      }
+
+      .big-stat {
+        font-family: var(--font-serif);
+        font-size: 76px;
+        font-weight: 400;
+        letter-spacing: -0.04em;
+        line-height: 1;
+      }
+
+      table.swiss-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--paper);
+        border: 1.5px solid var(--ink);
+        font-size: 19px;
+      }
+      table.swiss-table th {
+        text-align: left;
+        padding: 16px 20px;
+        background: var(--ink);
+        color: #ffffff;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      table.swiss-table td {
+        padding: 16px 20px;
+        border-top: 1px solid var(--rule);
+      }
+      table.swiss-table tr.highlight td {
+        background: var(--meadow);
+        font-weight: 600;
+      }
+
+      .slide-footer {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 16px;
+        border-top: 1px solid var(--rule);
+        font-size: 16px;
+        color: var(--muted);
+      }
+
+      /* Screen preview scaling & floating nav */
+      @media screen {
+        .slide {
+          zoom: 0.56;
+          box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+        }
+      }
+
+      .nav-bar {
+        position: fixed;
+        bottom: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #001f1f;
+        color: #f5f4f0;
+        padding: 10px 22px;
+        border-radius: 999px;
+        display: flex;
+        gap: 18px;
+        align-items: center;
+        font-size: 15px;
+        z-index: 100;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      }
+      .nav-bar button {
+        background: #dbf570;
+        color: #001f1f;
+        border: none;
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      @media print {
+        @page {
+          size: 1920px 1080px;
+          margin: 0;
+        }
+        body {
+          background: var(--page);
+        }
+        .deck {
+          padding: 0;
+          gap: 0;
+        }
+        .slide {
+          zoom: 1;
+          border: none;
+          box-shadow: none;
+          page-break-after: always;
+          break-after: page;
+        }
+        .nav-bar {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="deck" id="deck">
+      <!-- =================================================================== -->
+      <!-- SLIDE 01: COVER                                                     -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="1">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="signal-tag">BharatGen Embeddathon 2026</span>
+        </header>
+
+        <div style="position: relative; z-index: 2; padding: 60px 0">
+          <div class="meta-tag" style="margin-bottom: 24px">Single-Model Multilingual Indian Legal Router</div>
+          <h1 class="h1-swiss" style="font-size: 104px; max-width: 1580px">
+            One semantic embedding model.<br />
+            <span style="background: var(--signal); padding: 0 14px">Verified Indian law</span> in seconds.
+          </h1>
+          <p class="lead" style="max-width: 1180px; font-size: 28px">
+            Connecting all 22 Eighth Schedule Indian languages + Hinglish to 90 verified legal cards, 23 active Central Acts, deterministic safety gates, and actionable EN/HI demand notices — with zero LLMs and zero hallucination.
+          </p>
+        </div>
+
+        <footer class="slide-footer">
+          <span>github.com/AbhimanRajCoder/NyayaSetu</span>
+          <span>Slide 01 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 02: THE PROBLEM                                               -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="2">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">01 · Problem Statement</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">01</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">Everyday legal problems don&apos;t come with section numbers.</h2>
+            <div class="caption-row">
+              Citizens describe emergencies in Hinglish, Tamil, Bengali, or Marathi — while keyword search fails across scripts (9.1% recall) and generic chatbots hallucinate repealed laws.
+            </div>
+          </div>
+
+          <div class="artifact-grid">
+            <div class="module">
+              <div class="meta-tag" style="color: var(--ink)">22 Scheduled Languages</div>
+              <div class="module-title" style="margin-top: 10px">Cross-Script Barrier</div>
+              <p class="module-copy">A Tamil consumer query has zero lexical overlap with English statutory text (CPA 2019), causing keyword search to miss 20 of 22 regional queries.</p>
+            </div>
+            <div class="module-signal">
+              <div class="meta-tag">2024–2025 Legal Overhaul</div>
+              <div class="module-title" style="margin-top: 10px">Repealed Laws Trap</div>
+              <p class="module-copy" style="color: var(--ink)">IPC → BNS, CrPC → BNSS, and 1936–1972 Labour Acts → 2020 Codes (w.e.f. 21-11-2025). Old-law queries need active-law routing.</p>
+            </div>
+            <div class="module" style="background: var(--crimson-bg); border-color: var(--crimson-ink)">
+              <div class="meta-tag" style="color: var(--crimson-ink)">Golden-Hour Emergencies</div>
+              <div class="module-title" style="margin-top: 10px; color: var(--crimson-ink)">Cyber Fraud &amp; Safety</div>
+              <p class="module-copy" style="color: #7f1d1d">“Digital arrest” scams and physical danger require instant 1930 / 112 / 181 / 1098 helplines before generic search.</p>
+            </div>
+            <div class="module">
+              <div class="meta-tag">Zero Hallucination</div>
+              <div class="module-title" style="margin-top: 10px">Why Not an LLM?</div>
+              <p class="module-copy">Citizens need exact, verifiable statutory rights, deadlines, and official portals — never invented section numbers.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>Problem → Solution</span>
+          <span>Slide 02 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 03: ARCHITECTURE                                              -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="3">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">02 · Single-Model Architecture</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">02</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">1 AI Model.<br />Zero LLMs.<br />Zero Re-rankers.</h2>
+            <div class="caption-row">
+              <strong>param2-embedding (2048-dim)</strong> is the sole AI model in the entire product. Every safety rule, state filter, crosswalk, and notice template is 100% deterministic.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 18px">
+            <div class="module-dark">
+              <div class="meta-tag" style="color: var(--signal)">Step 1 · Pre-Search Gate (0 AI Calls)</div>
+              <div class="module-title" style="margin-top: 6px">Unicode Script Detection + Emergency Safety Gate + Old-Law Guard</div>
+              <p class="module-copy">Detects all 22 languages deterministically; triggers 112/181/1098/1930 on danger; flags repealed IPC/CrPC/Labour Acts.</p>
+            </div>
+            <div class="module-signal">
+              <div class="meta-tag">Step 2 · Single Semantic Embedding Call (Max 1 AI Call / Query)</div>
+              <div class="module-title" style="margin-top: 6px">Hybrid Two-Layer Retrieval (0.7 &times; situations + 0.3 &times; passage)</div>
+              <p class="module-copy" style="color: var(--ink)">Matches 1,440 everyday situations across 90 cards, then verifies domain-filtered statutory chunks (2,766 unique sections).</p>
+            </div>
+            <div class="module">
+              <div class="meta-tag">Step 3 · Deterministic Action Output (0 AI Calls)</div>
+              <div class="module-title" style="margin-top: 6px">Threshold Refusal (T = 0.59) + Action Sheet + EN/HI Notice</div>
+              <p class="module-copy">Refuses off-topic queries to NALSA 15100; renders verified evidence checklists, deadlines, and copyable demand notices.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>Architecture · FastAPI + NumPy Vector Store</span>
+          <span>Slide 03 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 04: CORPUS & LEGAL ACCURACY                                   -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="4">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">03 · Legal Corpus &amp; State Isolation</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">03</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">90 Verified Cards.<br />23 Active Acts.</h2>
+            <div class="caption-row">
+              Every card is grounded in active post-reform Indian law (BNS 2023, BNSS 2023, BSA 2023, and 2019–2020 Labour Codes) with strict state-jurisdiction isolation.
+            </div>
+          </div>
+
+          <div class="artifact-grid">
+            <div class="module">
+              <div class="big-stat">90</div>
+              <div class="module-title" style="margin-top: 8px">Everyday Legal Cards</div>
+              <p class="module-copy">1,440 curated everyday Hinglish, English &amp; regional situations across 9 citizen domains.</p>
+            </div>
+            <div class="module" style="background: var(--mint)">
+              <div class="big-stat">2,766</div>
+              <div class="module-title" style="margin-top: 8px">Unique Active Sections</div>
+              <p class="module-copy" style="color: #003d3d">3,627 domain-filtered statutory chunks indexed from 23 official Central Acts.</p>
+            </div>
+            <div class="module" style="background: var(--lavender)">
+              <div class="big-stat">0</div>
+              <div class="module-title" style="margin-top: 8px">State-Isolation Leaks</div>
+              <p class="module-copy" style="color: var(--body)">Maharashtra Rent Control Act cards never leak into Delhi or Karnataka queries.</p>
+            </div>
+            <div class="module-signal">
+              <div class="big-stat">2025</div>
+              <div class="module-title" style="margin-top: 8px">Old-Law Crosswalk</div>
+              <p class="module-copy" style="color: var(--ink)">Deterministic mapping from IPC / CrPC / 1936–1972 Labour Acts to active Codes.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>Corpus &amp; Legal Integrity</span>
+          <span>Slide 04 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 05: SAFETY GATE                                               -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="5">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">04 · Deterministic Safety Gate</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">04</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">Safety fires before search runs.</h2>
+            <div class="caption-row">
+              Embeddings should never stand between a citizen in danger and an emergency helpline. Deterministic gates inspect every query first.
+            </div>
+          </div>
+
+          <div class="artifact-grid">
+            <div class="module" style="background: var(--crimson-bg); border-color: var(--crimson-ink)">
+              <div class="big-stat" style="color: var(--crimson-ink)">1930</div>
+              <div class="module-title" style="margin-top: 8px; color: var(--crimson-ink)">Cyber Golden-Hour Freeze</div>
+              <p class="module-copy" style="color: #7f1d1d">Triggers on UPI fraud or fake CBI “digital arrest” calls; clarifies digital arrest is illegal and drafts an urgent bank freeze notice.</p>
+            </div>
+            <div class="module">
+              <div class="big-stat">112</div>
+              <div class="module-title" style="margin-top: 8px">National Emergency</div>
+              <p class="module-copy">Surfaces immediately for physical threat, assault, or urgent police intervention.</p>
+            </div>
+            <div class="module">
+              <div class="big-stat">181</div>
+              <div class="module-title" style="margin-top: 8px">Women Helpline</div>
+              <p class="module-copy">Surfaces on domestic violence, workplace harassment, or stalking queries.</p>
+            </div>
+            <div class="module" style="background: var(--meadow)">
+              <div class="big-stat">1098</div>
+              <div class="module-title" style="margin-top: 8px">Childline · 15100 NALSA</div>
+              <p class="module-copy" style="color: #003d3d">Immediate child-safety routing and free NALSA legal-aid handoff for out-of-scope topics.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>Deterministic Safety &amp; Honest Abstention</span>
+          <span>Slide 05 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 06: ALL 22 LANGUAGES                                          -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="6">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">05 · All 22 Eighth Schedule Languages</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">05</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">22 Languages In.<br />Verified EN / HI Out.</h2>
+            <div class="caption-row">
+              <strong>95.5% (21/22) Rank-1</strong> and <strong>100.0% (22/22) Top-3 Recall</strong> across all 22 scheduled languages — vs 9.1% Keyword Baseline — with zero translation APIs.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <div class="module-signal">
+              <div class="meta-tag">Live Example · Native Tamil → CPA 2019</div>
+              <div class="module-title" style="margin-top: 8px">“ஆன்லைனில் வாங்கிய போன் உடைந்து வந்தது, பணம் தர மறுக்கிறார்கள்.”</div>
+              <p class="module-copy" style="color: var(--ink)">Unicode script detection identifies Tamil → Param 2 scores <strong>0.7633</strong> on <code>consumer-defective-goods</code> (Keyword score: 0.0).</p>
+            </div>
+            <div class="module">
+              <div class="meta-tag">Tested Across All 22 Scheduled Languages</div>
+              <p class="module-copy" style="margin-top: 12px; color: var(--ink); font-weight: 500; line-height: 1.7">
+                Assamese · Bengali · Bodo · Dogri · Gujarati · Hindi · Kannada · Kashmiri · Konkani · Maithili · Malayalam · Manipuri (Meitei) · Marathi · Nepali · Odia · Punjabi · Sanskrit · Santali · Sindhi · Tamil · Telugu · Urdu
+              </p>
+            </div>
+            <div class="module" style="background: var(--mint)">
+              <div class="meta-tag" style="color: #003d3d">Strict Output Policy</div>
+              <p class="module-copy" style="margin-top: 6px; color: #003d3d">To prevent unverified legal mistranslation, all Action Sheets and Draft Notices render strictly in reviewed <strong>English or Hindi</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>Multilingual Retrieval · Zero Translation APIs</span>
+          <span>Slide 06 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 07: ACTION SHEETS & WORKFLOW                                  -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="7">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">06 · Action Sheets &amp; SaaS Workspace</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">06</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">Not just search results — ready legal action.</h2>
+            <div class="caption-row">
+              Dedicated Next.js SaaS routes (<code>/dashboard</code>, <code>/domains</code>, <code>/crosswalk</code>, <code>/helplines</code>, <code>/benchmarks</code>) turn matches into concrete steps.
+            </div>
+          </div>
+
+          <div class="artifact-grid">
+            <div class="module">
+              <div class="meta-tag">1 · Clarification</div>
+              <div class="module-title" style="margin-top: 8px">One-Tap Refinement</div>
+              <p class="module-copy">When top cards are within 0.05 margin, deterministic chips disambiguate (e.g., active employee vs resigned) with 0 extra AI calls.</p>
+            </div>
+            <div class="module">
+              <div class="meta-tag">2 · Preparation</div>
+              <div class="module-title" style="margin-top: 8px">Evidence &amp; Deadlines</div>
+              <p class="module-copy">Actionable document checklist (offer letter, bank trail, screenshots) plus statutory limitation windows.</p>
+            </div>
+            <div class="module-signal">
+              <div class="meta-tag">3 · Escalation</div>
+              <div class="module-title" style="margin-top: 8px">Bilingual Draft Notice</div>
+              <p class="module-copy" style="color: var(--ink)">Generates a structured EN or HI demand notice / complaint ready to copy, print, or submit.</p>
+            </div>
+            <div class="module">
+              <div class="meta-tag">4 · Official Portals</div>
+              <div class="module-title" style="margin-top: 8px">Verified Filing Links</div>
+              <p class="module-copy">100% of cards link directly to official portals (Samadhan, e-Daakhil, cybercrime.gov.in, CPGRAMS).</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>End-to-End Product Workflow</span>
+          <span>Slide 07 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 08: MEASURED BENCHMARKS                                       -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="8">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">07 · Reproducible Evaluation</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">07</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">Measured quality across 3 suites.</h2>
+            <div class="caption-row">
+              Evaluated with frozen threshold <strong>T = 0.59</strong> on fresh unseen queries, all 22 scheduled languages, and the 70-query calibration set.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 24px">
+            <table class="swiss-table">
+              <thead>
+                <tr>
+                  <th>Benchmark Suite</th>
+                  <th>Keyword Baseline</th>
+                  <th>Param 2 Embedding</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="highlight">
+                  <td>25 Unseen Held-Out Queries (Rank-1 · T=0.59 frozen)</td>
+                  <td>90.9%</td>
+                  <td>90.9% (95.5% Top-3)</td>
+                </tr>
+                <tr>
+                  <td>25 Unseen Out-of-Scope Refusal (3 OOS queries)</td>
+                  <td>33.3% (1/3)</td>
+                  <td>100.0% (3/3)</td>
+                </tr>
+                <tr class="highlight">
+                  <td>All 22 Scheduled Languages (Rank-1 / Top-3 Recall)</td>
+                  <td>9.1% Top-3 (2/22)</td>
+                  <td>95.5% Rank-1 · 100.0% Top-3</td>
+                </tr>
+                <tr>
+                  <td>70 Calibration Queries (Acceptable Rank-1 / MRR)</td>
+                  <td>74.1% · 0.7989</td>
+                  <td>100.0% · 1.0000</td>
+                </tr>
+                <tr>
+                  <td>70 Calibration Out-of-Scope Refusal (12 OOS queries)</td>
+                  <td>58.3%</td>
+                  <td>100.0%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>evaluation/unseen_test_results.json · multilingual_results.json · eval_report.md</span>
+          <span>Slide 08 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 09: MODEL DISCLOSURE & PRIVACY                                -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="9">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="meta-tag">08 · Model Transparency &amp; Privacy</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">08</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">Every model call disclosed. Zero logs stored.</h2>
+            <div class="caption-row">
+              Built strictly under BharatGen Embeddathon 2026 rules: <strong>param2-embedding</strong> is the only AI model used anywhere in the system.
+            </div>
+          </div>
+
+          <div class="artifact-grid">
+            <div class="module">
+              <div class="meta-tag">Offline Indexing</div>
+              <div class="module-title" style="margin-top: 8px">Cards &amp; Statutes</div>
+              <p class="module-copy">1,440 situations + 90 passages + 3,627 official statutory chunks embedded once with <code>param2-embedding</code> (2048-dim).</p>
+            </div>
+            <div class="module">
+              <div class="meta-tag">Runtime Search</div>
+              <div class="module-title" style="margin-top: 8px">At Most 1 Call / Query</div>
+              <p class="module-copy">Live queries make 1 call to <code>param2-embedding</code>. Saved examples, clarification chips, and Action Sheets use 0 calls.</p>
+            </div>
+            <div class="module-dark">
+              <div class="meta-tag" style="color: var(--signal)">Privacy by Design</div>
+              <div class="big-stat" style="color: #ffffff; margin-top: 8px">0 Logs</div>
+              <p class="module-copy" style="margin-top: 8px">User query text is never persisted to disk, databases, or logs. Only anonymous card-ID feedback is optional.</p>
+            </div>
+            <div class="module-signal">
+              <div class="meta-tag">Honest Abstention</div>
+              <div class="module-title" style="margin-top: 8px">NALSA 15100 Handoff</div>
+              <p class="module-copy" style="color: var(--ink)">Queries below <code>T = 0.59</code> refuse cleanly instead of guessing, routing users to free legal aid.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>Mandatory Model Disclosure &amp; Citizen Privacy</span>
+          <span>Slide 09 / 10</span>
+        </footer>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 10: ROADMAP & LINKS                                           -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="10">
+        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+        <header class="slide-header">
+          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
+          <span class="signal-tag">Thank You · Q&amp;A</span>
+        </header>
+
+        <div class="spread">
+          <div>
+            <div class="giant-num">09</div>
+            <h2 class="h2-swiss" style="margin-top: 24px">Where NyayaSetu goes next.</h2>
+            <div class="caption-row">
+              Ready for live jury walkthroughs, open-source auditing, and deployment with district legal-aid clinics.
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 20px">
+            <div class="module">
+              <div class="meta-tag">Roadmap · Phase Next</div>
+              <div class="module-title" style="margin-top: 8px">All 28 States + Verified Regional Action Sheets</div>
+              <p class="module-copy">Expand state-isolated modules (Rent, Municipal, Agricultural) across all 28 states, add offline voice-to-query input for rural clinics, and partner with DLSA / NALSA volunteers.</p>
+            </div>
+            <div class="module-signal">
+              <div class="meta-tag">Public GitHub Repository</div>
+              <div class="module-title" style="margin-top: 8px">github.com/AbhimanRajCoder/NyayaSetu</div>
+              <p class="module-copy" style="color: var(--ink)">Includes FastAPI backend, Next.js SaaS frontend, 90 Legal Cards, 23 Central Acts, and all 3 evaluation benchmarks.</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="slide-footer">
+          <span>NyayaSetu · BharatGen Embeddathon 2026</span>
+          <span>Slide 10 / 10</span>
+        </footer>
+      </section>
+    </main>
+
+    <div class="nav-bar">
+      <button onclick="scrollSlide(-1)">← Prev</button>
+      <span id="slide-indicator">10 Slides · Use ← / → or Print to PDF</span>
+      <button onclick="scrollSlide(1)">Next →</button>
+    </div>
+
+    <script>
+      let current = 0;
+      const slides = Array.from(document.querySelectorAll(".slide"));
+      function scrollSlide(delta) {
+        current = Math.max(0, Math.min(slides.length - 1, current + delta));
+        slides[current].scrollIntoView({ behavior: "smooth", block: "center" });
+        document.getElementById("slide-indicator").textContent = `Slide ${current + 1} / ${slides.length}`;
+      }
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === "PageDown") scrollSlide(1);
+        if (e.key === "ArrowLeft" || e.key === "PageUp") scrollSlide(-1);
+      });
+    </script>
+  </body>
+</html>
