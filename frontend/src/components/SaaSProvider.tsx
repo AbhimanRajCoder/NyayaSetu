@@ -2,9 +2,6 @@
 
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import { ActionSheetModal } from "@/components/ActionSheetModal";
-import { AnnouncementBar } from "@/components/AnnouncementBar";
-import { Footer } from "@/components/Footer";
-import { TopNav } from "@/components/TopNav";
 import { fetchHealth, fetchMeta } from "@/lib/api";
 import type { DetectedLanguage, HealthResponse, MetaResponse, UILanguage } from "@/lib/types";
 
@@ -90,11 +87,8 @@ export function SaaSProvider({ children }: { children: React.ReactNode }) {
     <SaaSContext.Provider
       value={{ uiLang, setUiLang, stateCode, setStateCode, meta, health, openActionSheet }}
     >
-      <div id="top" className="flex min-h-screen flex-col bg-bone text-ink">
-        <AnnouncementBar uiLang={uiLang} />
-        <TopNav uiLang={uiLang} onToggleUiLang={setUiLang} />
-        <main className="flex-1">{children}</main>
-        <Footer uiLang={uiLang} />
+      <div className="min-h-screen bg-bone text-ink">
+        {children}
         <ActionSheetModal
           cardId={modalCardId}
           uiLang={uiLang}
