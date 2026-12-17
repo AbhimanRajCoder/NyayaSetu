@@ -7,36 +7,34 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,700&display=swap"
       rel="stylesheet"
     />
     <style>
       :root {
-        --page: #f5f4f0;
+        --bone: #f5f4f0;
         --paper: #ffffff;
-        --ink: #001f1f;
-        --body: #1c1c1c;
+        --forest: #001f1f;
+        --ink: #1c1c1c;
         --muted: #5c7070;
         --rule: #d2cec6;
-        --signal: #dbf570;
+        --chartreuse: #dbf570;
         --meadow: #cdface;
         --mint: #e4f7f9;
         --lavender: #e1e1fa;
+        --butter: #fff3c2;
         --crimson-bg: #fef2f2;
         --crimson-ink: #991b1b;
-        --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
-        --font-serif: "Newsreader", Georgia, serif;
+        --teal-text: #cde2e2;
+        --font-head: "Newsreader", Georgia, serif;
+        --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
       }
 
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
 
       body {
         background: #141818;
-        font-family: var(--font-sans);
+        font-family: var(--font-body);
         color: var(--ink);
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
@@ -46,758 +44,634 @@
         display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 32px;
-        padding: 32px 0 84px;
+        gap: 28px;
+        padding: 28px 0 80px;
       }
 
       .slide {
         position: relative;
         width: 1920px;
         height: 1080px;
-        background: var(--page);
+        background: var(--bone);
         overflow: hidden;
-        padding: 72px 96px 64px;
+        padding: 54px 96px 52px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        border: 1px solid #d2cec6;
-        transform-origin: top center;
       }
 
-      /* 12-column Swiss grid lines (subtle structural hairlines) */
-      .swiss-grid-bg {
-        position: absolute;
-        inset: 0 96px;
-        display: grid;
-        grid-template-columns: repeat(12, 1fr);
-        gap: 24px;
-        pointer-events: none;
-        opacity: 0.42;
-      }
-      .swiss-grid-bg div {
-        border-left: 1px solid #e4e0d8;
-        border-right: 1px solid #e4e0d8;
+      .slide-dark {
+        background: var(--forest);
+        color: var(--paper);
       }
 
-      .slide-header {
-        position: relative;
-        z-index: 2;
+      .chrome-top {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding-bottom: 20px;
-        border-bottom: 1.5px solid var(--ink);
+        padding-bottom: 16px;
+        border-bottom: 2px solid var(--forest);
       }
 
-      .brand-lockup {
-        font-family: var(--font-serif);
-        font-size: 28px;
-        font-weight: 400;
+      .brand {
+        font-family: var(--font-head);
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--forest);
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 20px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        background: var(--chartreuse);
+        color: var(--forest);
+      }
+
+      .pill-sm {
+        padding: 6px 14px;
+        font-size: 12px;
+        align-self: flex-start;
+      }
+
+      .slide-heading {
+        margin-top: 22px;
+      }
+      .slide-heading h2 {
+        font-family: var(--font-head);
+        font-size: 46px;
+        font-weight: 700;
+        color: var(--forest);
         letter-spacing: -0.02em;
       }
-
-      .meta-tag {
-        font-size: 16px;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
+      .slide-heading p {
+        margin-top: 8px;
+        font-size: 22px;
         color: var(--muted);
       }
 
-      .signal-tag {
-        display: inline-block;
-        background: var(--signal);
-        color: var(--ink);
-        padding: 8px 18px;
-        font-size: 15px;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-      }
-
-      .spread {
-        position: relative;
-        z-index: 2;
-        display: grid;
-        grid-template-columns: 5fr 7fr;
-        gap: 48px;
-        align-items: start;
+      .content {
         flex: 1;
-        padding-top: 48px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px 0;
       }
 
-      .giant-num {
-        font-size: 132px;
-        font-weight: 600;
-        letter-spacing: -0.05em;
-        line-height: 0.88;
-        color: var(--ink);
-      }
-
-      .h1-swiss {
-        font-size: 72px;
-        font-weight: 500;
-        letter-spacing: -0.035em;
-        line-height: 1.02;
-        color: var(--ink);
-      }
-
-      .h2-swiss {
-        font-size: 54px;
-        font-weight: 500;
-        letter-spacing: -0.03em;
-        line-height: 1.06;
-        color: var(--ink);
-      }
-
-      .lead {
-        margin-top: 22px;
-        font-size: 24px;
-        line-height: 1.45;
-        color: var(--muted);
-      }
-
-      .caption-row {
-        margin-top: 28px;
-        padding-top: 14px;
-        border-top: 1px solid var(--ink);
-        font-size: 19px;
-        font-weight: 500;
-        line-height: 1.45;
-        color: var(--body);
-      }
-
-      .artifact-grid {
+      .grid-2 {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
       }
 
-      .module {
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+      }
+
+      .grid-5 {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 18px;
+      }
+
+      .card {
         background: var(--paper);
-        border: 1.5px solid var(--ink);
-        padding: 28px 30px;
+        border: 1.5px solid var(--forest);
+        border-radius: 16px;
+        padding: 26px 28px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
       }
 
-      .module-signal {
-        background: var(--signal);
-        border: 1.5px solid var(--ink);
-        padding: 28px 30px;
+      .card h3 {
+        font-family: var(--font-head);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--forest);
+        line-height: 1.15;
       }
 
-      .module-dark {
-        background: var(--ink);
-        color: #ffffff;
-        padding: 28px 30px;
-      }
-
-      .module-title {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.02em;
-        margin-bottom: 10px;
-      }
-
-      .module-copy {
+      .card p {
         font-size: 19px;
-        line-height: 1.45;
+        line-height: 1.48;
         color: var(--muted);
       }
 
-      .module-dark .module-copy {
-        color: #cde2e2;
-      }
-
-      .big-stat {
-        font-family: var(--font-serif);
-        font-size: 76px;
-        font-weight: 400;
-        letter-spacing: -0.04em;
-        line-height: 1;
-      }
-
-      table.swiss-table {
-        width: 100%;
-        border-collapse: collapse;
-        background: var(--paper);
-        border: 1.5px solid var(--ink);
-        font-size: 19px;
-      }
-      table.swiss-table th {
-        text-align: left;
-        padding: 16px 20px;
-        background: var(--ink);
-        color: #ffffff;
-        font-size: 15px;
-        font-weight: 600;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-      }
-      table.swiss-table td {
-        padding: 16px 20px;
-        border-top: 1px solid var(--rule);
-      }
-      table.swiss-table tr.highlight td {
-        background: var(--meadow);
-        font-weight: 600;
-      }
-
-      .slide-footer {
-        position: relative;
-        z-index: 2;
+      .chrome-bottom {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding-top: 16px;
-        border-top: 1px solid var(--rule);
+        padding-top: 14px;
+        border-top: 1.5px solid var(--rule);
         font-size: 16px;
         color: var(--muted);
       }
 
-      /* Screen preview scaling & floating nav */
-      @media screen {
-        .slide {
-          zoom: 0.56;
-          box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
-        }
+      table.eval {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--paper);
+        border: 1.5px solid var(--forest);
+        font-size: 20px;
+      }
+      table.eval th {
+        background: var(--forest);
+        color: var(--paper);
+        text-align: left;
+        padding: 18px 22px;
+        font-size: 16px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      table.eval td {
+        padding: 18px 22px;
+        border-top: 1px solid var(--rule);
+        color: var(--forest);
+      }
+      table.eval tr.hl td {
+        background: var(--meadow);
+        font-weight: 600;
       }
 
-      .nav-bar {
-        position: fixed;
-        bottom: 18px;
-        left: 50%;
-        transform: translateX(-50%);
-        background: #001f1f;
-        color: #f5f4f0;
-        padding: 10px 22px;
-        border-radius: 999px;
-        display: flex;
-        gap: 18px;
-        align-items: center;
-        font-size: 15px;
-        z-index: 100;
-        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
-      }
-      .nav-bar button {
-        background: #dbf570;
-        color: #001f1f;
-        border: none;
-        padding: 6px 14px;
-        border-radius: 999px;
-        font-weight: 600;
-        cursor: pointer;
+      @media screen {
+        .slide { zoom: 0.56; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
       }
 
       @media print {
-        @page {
-          size: 1920px 1080px;
-          margin: 0;
-        }
-        body {
-          background: var(--page);
-        }
-        .deck {
-          padding: 0;
-          gap: 0;
-        }
-        .slide {
-          zoom: 1;
-          border: none;
-          box-shadow: none;
-          page-break-after: always;
-          break-after: page;
-        }
-        .nav-bar {
-          display: none !important;
-        }
+        @page { size: 1920px 1080px; margin: 0; }
+        body { background: var(--bone); }
+        .deck { padding: 0; gap: 0; }
+        .slide { zoom: 1; page-break-after: always; break-after: page; }
       }
     </style>
   </head>
   <body>
-    <main class="deck" id="deck">
-      <!-- =================================================================== -->
-      <!-- SLIDE 01: COVER                                                     -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="1">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="signal-tag">BharatGen Embeddathon 2026</span>
-        </header>
-
-        <div style="position: relative; z-index: 2; padding: 60px 0">
-          <div class="meta-tag" style="margin-bottom: 24px">Single-Model Multilingual Indian Legal Router</div>
-          <h1 class="h1-swiss" style="font-size: 104px; max-width: 1580px">
-            One semantic embedding model.<br />
-            <span style="background: var(--signal); padding: 0 14px">Verified Indian law</span> in seconds.
+    <main class="deck">
+      <!-- SLIDE 1: TITLE PAGE -->
+      <section class="slide slide-dark">
+        <div>
+          <span class="pill">BharatGen Embeddathon 2026</span>
+          <h1 style="margin-top: 44px; font-family: var(--font-head); font-size: 86px; color: #ffffff; letter-spacing: -0.03em">
+            NyayaSetu · न्यायसेतु
           </h1>
-          <p class="lead" style="max-width: 1180px; font-size: 28px">
-            Connecting all 22 Eighth Schedule Indian languages + Hinglish to 90 verified legal cards, 23 active Central Acts, deterministic safety gates, and actionable EN/HI demand notices — with zero LLMs and zero hallucination.
+          <p style="margin-top: 18px; font-family: var(--font-head); font-size: 46px; color: var(--chartreuse); line-height: 1.15">
+            One Semantic Embedding Model. Verified Indian Law in Seconds.
+          </p>
+          <p style="margin-top: 26px; font-size: 25px; color: var(--teal-text); max-width: 1380px; line-height: 1.5">
+            A multilingual Indian legal information, safety-gate, and action-sheet platform powered solely by BharatGen Param 2 Embedding (2048-dim) — zero LLMs, zero hallucination.
           </p>
         </div>
 
-        <footer class="slide-footer">
-          <span>github.com/AbhimanRajCoder/NyayaSetu</span>
-          <span>Slide 01 / 10</span>
-        </footer>
-      </section>
-
-      <!-- =================================================================== -->
-      <!-- SLIDE 02: THE PROBLEM                                               -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="2">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">01 · Problem Statement</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">01</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">Everyday legal problems don&apos;t come with section numbers.</h2>
-            <div class="caption-row">
-              Citizens describe emergencies in Hinglish, Tamil, Bengali, or Marathi — while keyword search fails across scripts (9.1% recall) and generic chatbots hallucinate repealed laws.
-            </div>
+        <div class="grid-4" style="margin-top: 30px">
+          <div style="background: #0a3333; border: 1.5px solid var(--chartreuse); border-radius: 16px; padding: 24px">
+            <div style="font-family: var(--font-head); font-size: 34px; font-weight: 700; color: var(--chartreuse)">1 Model</div>
+            <div style="margin-top: 8px; font-size: 18px; color: #ffffff">param2-embedding only</div>
           </div>
-
-          <div class="artifact-grid">
-            <div class="module">
-              <div class="meta-tag" style="color: var(--ink)">22 Scheduled Languages</div>
-              <div class="module-title" style="margin-top: 10px">Cross-Script Barrier</div>
-              <p class="module-copy">A Tamil consumer query has zero lexical overlap with English statutory text (CPA 2019), causing keyword search to miss 20 of 22 regional queries.</p>
-            </div>
-            <div class="module-signal">
-              <div class="meta-tag">2024–2025 Legal Overhaul</div>
-              <div class="module-title" style="margin-top: 10px">Repealed Laws Trap</div>
-              <p class="module-copy" style="color: var(--ink)">IPC → BNS, CrPC → BNSS, and 1936–1972 Labour Acts → 2020 Codes (w.e.f. 21-11-2025). Old-law queries need active-law routing.</p>
-            </div>
-            <div class="module" style="background: var(--crimson-bg); border-color: var(--crimson-ink)">
-              <div class="meta-tag" style="color: var(--crimson-ink)">Golden-Hour Emergencies</div>
-              <div class="module-title" style="margin-top: 10px; color: var(--crimson-ink)">Cyber Fraud &amp; Safety</div>
-              <p class="module-copy" style="color: #7f1d1d">“Digital arrest” scams and physical danger require instant 1930 / 112 / 181 / 1098 helplines before generic search.</p>
-            </div>
-            <div class="module">
-              <div class="meta-tag">Zero Hallucination</div>
-              <div class="module-title" style="margin-top: 10px">Why Not an LLM?</div>
-              <p class="module-copy">Citizens need exact, verifiable statutory rights, deadlines, and official portals — never invented section numbers.</p>
-            </div>
+          <div style="background: #0a3333; border: 1.5px solid var(--chartreuse); border-radius: 16px; padding: 24px">
+            <div style="font-family: var(--font-head); font-size: 34px; font-weight: 700; color: var(--chartreuse)">22 Languages</div>
+            <div style="margin-top: 8px; font-size: 18px; color: #ffffff">+ Hinglish native input</div>
+          </div>
+          <div style="background: #0a3333; border: 1.5px solid var(--chartreuse); border-radius: 16px; padding: 24px">
+            <div style="font-family: var(--font-head); font-size: 34px; font-weight: 700; color: var(--chartreuse)">90 Cards + 23 Acts</div>
+            <div style="margin-top: 8px; font-size: 18px; color: #ffffff">2,766 unique sections</div>
+          </div>
+          <div style="background: #0a3333; border: 1.5px solid var(--chartreuse); border-radius: 16px; padding: 24px">
+            <div style="font-family: var(--font-head); font-size: 34px; font-weight: 700; color: var(--chartreuse)">90.9% / 100%</div>
+            <div style="margin-top: 8px; font-size: 18px; color: #ffffff">Unseen Rank-1 / OOS refusal</div>
           </div>
         </div>
 
-        <footer class="slide-footer">
-          <span>Problem → Solution</span>
-          <span>Slide 02 / 10</span>
-        </footer>
+        <div style="font-size: 18px; color: var(--teal-text); border-top: 1px solid rgba(255,255,255,0.16); padding-top: 16px; display: flex; justify-content: space-between">
+          <span>GitHub: github.com/AbhimanRajCoder/NyayaSetu</span>
+          <span>Team: Abhiman Raj  •  Slide 01 / 10</span>
+        </div>
       </section>
 
-      <!-- =================================================================== -->
-      <!-- SLIDE 03: ARCHITECTURE                                              -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="3">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">02 · Single-Model Architecture</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">02</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">1 AI Model.<br />Zero LLMs.<br />Zero Re-rankers.</h2>
-            <div class="caption-row">
-              <strong>param2-embedding (2048-dim)</strong> is the sole AI model in the entire product. Every safety rule, state filter, crosswalk, and notice template is 100% deterministic.
-            </div>
+      <!-- SLIDE 2: THE PROBLEM -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">01 · The Problem</span>
           </div>
-
-          <div style="display: flex; flex-direction: column; gap: 18px">
-            <div class="module-dark">
-              <div class="meta-tag" style="color: var(--signal)">Step 1 · Pre-Search Gate (0 AI Calls)</div>
-              <div class="module-title" style="margin-top: 6px">Unicode Script Detection + Emergency Safety Gate + Old-Law Guard</div>
-              <p class="module-copy">Detects all 22 languages deterministically; triggers 112/181/1098/1930 on danger; flags repealed IPC/CrPC/Labour Acts.</p>
+          <div class="slide-heading">
+            <h2>The Problem: Everyday Legal Distress vs. Complex Indian Law</h2>
+            <p>Citizens describe real emergencies in everyday regional language — not in statutory Act and section numbers.</p>
+          </div>
+        </div>
+        <div class="content">
+          <div class="grid-2" style="height: 620px">
+            <div class="card">
+              <span class="pill pill-sm" style="background: var(--mint)">Language Barrier</span>
+              <h3>22 Scheduled Languages + Hinglish</h3>
+              <p>Over 90% of citizens cannot phrase problems in legal English. Simple keyword search fails completely across scripts (9.1% Top-3 recall across 22 languages).</p>
             </div>
-            <div class="module-signal">
-              <div class="meta-tag">Step 2 · Single Semantic Embedding Call (Max 1 AI Call / Query)</div>
-              <div class="module-title" style="margin-top: 6px">Hybrid Two-Layer Retrieval (0.7 &times; situations + 0.3 &times; passage)</div>
-              <p class="module-copy" style="color: var(--ink)">Matches 1,440 everyday situations across 90 cards, then verifies domain-filtered statutory chunks (2,766 unique sections).</p>
+            <div class="card" style="background: var(--butter)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">2024–2025 Reforms</span>
+              <h3>Repealed Laws Trap (IPC / Labour Acts)</h3>
+              <p style="color: var(--ink)">IPC→BNS, CrPC→BNSS (2024) and legacy Labour Acts→2020 Codes (w.e.f. 21-11-2025). Outdated blogs and AI chatbots still cite repealed 1936–1972 Acts.</p>
             </div>
-            <div class="module">
-              <div class="meta-tag">Step 3 · Deterministic Action Output (0 AI Calls)</div>
-              <div class="module-title" style="margin-top: 6px">Threshold Refusal (T = 0.59) + Action Sheet + EN/HI Notice</div>
-              <p class="module-copy">Refuses off-topic queries to NALSA 15100; renders verified evidence checklists, deadlines, and copyable demand notices.</p>
+            <div class="card" style="background: var(--lavender)">
+              <span class="pill pill-sm" style="background: var(--forest); color: #ffffff">Chatbot Hallucination</span>
+              <h3>Why Generic LLMs Fail in Law</h3>
+              <p style="color: var(--ink)">Generative chatbots invent plausible-sounding section numbers, omit statutory deadlines, and leak state-specific rent rules into wrong jurisdictions.</p>
+            </div>
+            <div class="card" style="background: var(--crimson-bg); border-color: var(--crimson-ink)">
+              <span class="pill pill-sm" style="background: var(--crimson-ink); color: #ffffff">Urgent Emergencies</span>
+              <h3 style="color: var(--crimson-ink)">Golden-Hour Cyber &amp; Physical Danger</h3>
+              <p style="color: var(--crimson-ink)">In UPI fraud or fake CBI “digital arrest” scams, waiting through generic search delays dialing 1930 (Cyber Freeze) or 112/181/1098.</p>
             </div>
           </div>
         </div>
-
-        <footer class="slide-footer">
-          <span>Architecture · FastAPI + NumPy Vector Store</span>
-          <span>Slide 03 / 10</span>
-        </footer>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 02 / 10</strong>
+        </div>
       </section>
 
-      <!-- =================================================================== -->
-      <!-- SLIDE 04: CORPUS & LEGAL ACCURACY                                   -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="4">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">03 · Legal Corpus &amp; State Isolation</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">03</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">90 Verified Cards.<br />23 Active Acts.</h2>
-            <div class="caption-row">
-              Every card is grounded in active post-reform Indian law (BNS 2023, BNSS 2023, BSA 2023, and 2019–2020 Labour Codes) with strict state-jurisdiction isolation.
-            </div>
+      <!-- SLIDE 3: OUR SOLUTION -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">02 · Our Solution</span>
           </div>
-
-          <div class="artifact-grid">
-            <div class="module">
-              <div class="big-stat">90</div>
-              <div class="module-title" style="margin-top: 8px">Everyday Legal Cards</div>
-              <p class="module-copy">1,440 curated everyday Hinglish, English &amp; regional situations across 9 citizen domains.</p>
+          <div class="slide-heading">
+            <h2>Our Solution: Single-Model Deterministic Legal Routing</h2>
+            <p>NyayaSetu pairs BharatGen Param 2 Embedding with 100% deterministic legal rules — zero LLMs, zero translation APIs.</p>
+          </div>
+        </div>
+        <div class="content">
+          <div class="grid-3" style="height: 620px">
+            <div class="card" style="background: var(--forest)">
+              <span class="pill pill-sm">Step 1 · Input &amp; Safety Gate</span>
+              <h3 style="color: #ffffff">22 Languages + Safety First</h3>
+              <p style="color: var(--teal-text)">Deterministic Unicode script detection identifies all 22 languages.<br /><br />Before any search runs, Safety Gates trigger 112, 181, 1098, or 1930 on danger, and Old-Law Guard flags repealed IPC/CrPC/Labour Acts.</p>
             </div>
-            <div class="module" style="background: var(--mint)">
-              <div class="big-stat">2,766</div>
-              <div class="module-title" style="margin-top: 8px">Unique Active Sections</div>
-              <p class="module-copy" style="color: #003d3d">3,627 domain-filtered statutory chunks indexed from 23 official Central Acts.</p>
+            <div class="card" style="background: var(--chartreuse)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">Step 2 · Param 2 Retrieval</span>
+              <h3>90 Cards + 23 Active Acts</h3>
+              <p style="color: var(--ink)">A single call to param2-embedding (2048-dim) scores 1,440 everyday situations (0.7 weight) + 90 summaries (0.3 weight).<br /><br />Domain-filtered Layer 2 verifies matches across 3,627 statutory chunks (2,766 unique active sections).</p>
             </div>
-            <div class="module" style="background: var(--lavender)">
-              <div class="big-stat">0</div>
-              <div class="module-title" style="margin-top: 8px">State-Isolation Leaks</div>
-              <p class="module-copy" style="color: var(--body)">Maharashtra Rent Control Act cards never leak into Delhi or Karnataka queries.</p>
-            </div>
-            <div class="module-signal">
-              <div class="big-stat">2025</div>
-              <div class="module-title" style="margin-top: 8px">Old-Law Crosswalk</div>
-              <p class="module-copy" style="color: var(--ink)">Deterministic mapping from IPC / CrPC / 1936–1972 Labour Acts to active Codes.</p>
+            <div class="card">
+              <span class="pill pill-sm" style="background: var(--meadow)">Step 3 · Verified Output</span>
+              <h3>Action Sheet &amp; Draft Notice</h3>
+              <p>Queries below T=0.59 honestly refuse and route to NALSA 15100.<br /><br />In-scope matches render in reviewed EN/HI with evidence checklists, statutory deadlines, official portal links, and copyable legal notices.</p>
             </div>
           </div>
         </div>
-
-        <footer class="slide-footer">
-          <span>Corpus &amp; Legal Integrity</span>
-          <span>Slide 04 / 10</span>
-        </footer>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 03 / 10</strong>
+        </div>
       </section>
 
-      <!-- =================================================================== -->
-      <!-- SLIDE 05: SAFETY GATE                                               -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="5">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">04 · Deterministic Safety Gate</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">04</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">Safety fires before search runs.</h2>
-            <div class="caption-row">
-              Embeddings should never stand between a citizen in danger and an emergency helpline. Deterministic gates inspect every query first.
-            </div>
+      <!-- SLIDE 4: USP -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">03 · USP</span>
           </div>
-
-          <div class="artifact-grid">
-            <div class="module" style="background: var(--crimson-bg); border-color: var(--crimson-ink)">
-              <div class="big-stat" style="color: var(--crimson-ink)">1930</div>
-              <div class="module-title" style="margin-top: 8px; color: var(--crimson-ink)">Cyber Golden-Hour Freeze</div>
-              <p class="module-copy" style="color: #7f1d1d">Triggers on UPI fraud or fake CBI “digital arrest” calls; clarifies digital arrest is illegal and drafts an urgent bank freeze notice.</p>
+          <div class="slide-heading">
+            <h2>Our USP: Why NyayaSetu Stands Apart</h2>
+            <p>Built specifically to solve hackathon constraints and real-world Indian legal edge cases without generative risk.</p>
+          </div>
+        </div>
+        <div class="content">
+          <div class="grid-3" style="height: 620px">
+            <div class="card" style="background: var(--chartreuse)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">USP 1 · Single Model</span>
+              <h3>Zero Hallucination by Design</h3>
+              <p style="color: var(--ink)">Uses only param2-embedding (max 1 AI call/query). Every right, section, and notice comes from human-verified data.</p>
             </div>
-            <div class="module">
-              <div class="big-stat">112</div>
-              <div class="module-title" style="margin-top: 8px">National Emergency</div>
-              <p class="module-copy">Surfaces immediately for physical threat, assault, or urgent police intervention.</p>
+            <div class="card" style="background: var(--mint)">
+              <span class="pill pill-sm">USP 2 · All 22 Languages</span>
+              <h3>22 Scripts In → Reviewed EN/HI Out</h3>
+              <p style="color: var(--ink)">Native cross-script retrieval (95.5% Rank-1) with zero translation APIs; outputs stay in reviewed EN or HI.</p>
             </div>
-            <div class="module">
-              <div class="big-stat">181</div>
-              <div class="module-title" style="margin-top: 8px">Women Helpline</div>
-              <p class="module-copy">Surfaces on domestic violence, workplace harassment, or stalking queries.</p>
+            <div class="card" style="background: var(--meadow)">
+              <span class="pill pill-sm">USP 3 · Safety &amp; Honesty</span>
+              <h3>Pre-Search Safety Gate + Refusal</h3>
+              <p style="color: var(--ink)">112 / 181 / 1098 / 1930 fire before search. Out-of-scope queries refuse 100% cleanly with NALSA 15100 handoff.</p>
             </div>
-            <div class="module" style="background: var(--meadow)">
-              <div class="big-stat">1098</div>
-              <div class="module-title" style="margin-top: 8px">Childline · 15100 NALSA</div>
-              <p class="module-copy" style="color: #003d3d">Immediate child-safety routing and free NALSA legal-aid handoff for out-of-scope topics.</p>
+            <div class="card" style="background: var(--lavender)">
+              <span class="pill pill-sm">USP 4 · Legal Precision</span>
+              <h3>State Isolation + 2025 Crosswalk</h3>
+              <p style="color: var(--ink)">Strict jurisdiction filtering (0 state leaks) plus deterministic IPC→BNS and old Labour Acts→2020 Codes mapping.</p>
+            </div>
+            <div class="card">
+              <span class="pill pill-sm">USP 5 · Actionable UX</span>
+              <h3>Ready-to-Use Action Sheets</h3>
+              <p>Delivers evidence checklists, limitation deadlines, official portals (Samadhan, e-Daakhil), and bilingual notices.</p>
+            </div>
+            <div class="card" style="background: var(--forest)">
+              <span class="pill pill-sm">USP 6 · Privacy First</span>
+              <h3 style="color: var(--chartreuse)">Zero Query Logs Stored</h3>
+              <p style="color: var(--teal-text)">User query text is never persisted to disk, logs, or databases. Safe for sensitive domestic and workplace matters.</p>
             </div>
           </div>
         </div>
-
-        <footer class="slide-footer">
-          <span>Deterministic Safety &amp; Honest Abstention</span>
-          <span>Slide 05 / 10</span>
-        </footer>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 04 / 10</strong>
+        </div>
       </section>
 
-      <!-- =================================================================== -->
-      <!-- SLIDE 06: ALL 22 LANGUAGES                                          -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="6">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">05 · All 22 Eighth Schedule Languages</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">05</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">22 Languages In.<br />Verified EN / HI Out.</h2>
-            <div class="caption-row">
-              <strong>95.5% (21/22) Rank-1</strong> and <strong>100.0% (22/22) Top-3 Recall</strong> across all 22 scheduled languages — vs 9.1% Keyword Baseline — with zero translation APIs.
-            </div>
+      <!-- SLIDE 5: USE CASES -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">04 · Use Cases</span>
           </div>
-
-          <div style="display: flex; flex-direction: column; gap: 20px">
-            <div class="module-signal">
-              <div class="meta-tag">Live Example · Native Tamil → CPA 2019</div>
-              <div class="module-title" style="margin-top: 8px">“ஆன்லைனில் வாங்கிய போன் உடைந்து வந்தது, பணம் தர மறுக்கிறார்கள்.”</div>
-              <p class="module-copy" style="color: var(--ink)">Unicode script detection identifies Tamil → Param 2 scores <strong>0.7633</strong> on <code>consumer-defective-goods</code> (Keyword score: 0.0).</p>
+          <div class="slide-heading">
+            <h2>Real-World Use Cases Across India</h2>
+            <p>Four everyday citizen scenarios showing cross-script retrieval, Old-Law Guard, Golden-Hour safety, and state isolation.</p>
+          </div>
+        </div>
+        <div class="content">
+          <div class="grid-2" style="height: 620px">
+            <div class="card">
+              <span class="pill pill-sm">Use Case 1 · Hinglish Wages</span>
+              <h3>Unpaid Salary (2 Months)</h3>
+              <p style="color: var(--ink)"><strong>Query:</strong> “Boss pichle 2 mahine se tankhwah rok kar baithe hain”<br /><br /><strong>Output:</strong> Matches Code on Wages, 2019 Sec 17(1). Old-Law Guard warns 1936 Act was replaced. Generates Samadhan link + EN/HI notice.</p>
             </div>
-            <div class="module">
-              <div class="meta-tag">Tested Across All 22 Scheduled Languages</div>
-              <p class="module-copy" style="margin-top: 12px; color: var(--ink); font-weight: 500; line-height: 1.7">
-                Assamese · Bengali · Bodo · Dogri · Gujarati · Hindi · Kannada · Kashmiri · Konkani · Maithili · Malayalam · Manipuri (Meitei) · Marathi · Nepali · Odia · Punjabi · Sanskrit · Santali · Sindhi · Tamil · Telugu · Urdu
-              </p>
+            <div class="card" style="background: var(--mint)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">Use Case 2 · Native Tamil</span>
+              <h3>Defective Phone &amp; Refund Refused</h3>
+              <p style="color: var(--ink)"><strong>Query:</strong> “ஆன்லைனில் வாங்கிய போன் உடைந்து வந்தது, பணம் தர மறுக்கிறார்கள்.”<br /><br /><strong>Output:</strong> Script detector identifies Tamil → Param 2 scores 0.7633 on Consumer Protection Act, 2019 (Keyword: 0.0). Opens e-Daakhil checklist.</p>
             </div>
-            <div class="module" style="background: var(--mint)">
-              <div class="meta-tag" style="color: #003d3d">Strict Output Policy</div>
-              <p class="module-copy" style="margin-top: 6px; color: #003d3d">To prevent unverified legal mistranslation, all Action Sheets and Draft Notices render strictly in reviewed <strong>English or Hindi</strong>.</p>
+            <div class="card" style="background: var(--crimson-bg); border-color: var(--crimson-ink)">
+              <span class="pill pill-sm" style="background: var(--crimson-ink); color: #ffffff">Use Case 3 · Cyber Emergency</span>
+              <h3 style="color: var(--crimson-ink)">Fake CBI “Digital Arrest” Scam</h3>
+              <p style="color: var(--crimson-ink)"><strong>Query:</strong> “Fake CBI officer on Skype video call claiming digital arrest”<br /><br /><strong>Output:</strong> Safety Gate fires immediately with 1930 Cyber Helpline, clarifies “digital arrest” does not exist in Indian law, and drafts a bank freeze notice.</p>
+            </div>
+            <div class="card" style="background: var(--butter)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">Use Case 4 · State Isolation</span>
+              <h3>Maharashtra Rent vs Delhi / KA</h3>
+              <p style="color: var(--ink)"><strong>Query:</strong> Landlord harassment / eviction threat with State = DL or KA vs MH.<br /><br /><strong>Output:</strong> Maharashtra Rent Control Act cards remain strictly isolated to MH queries (0 state leaks), preventing wrong-state legal advice.</p>
             </div>
           </div>
         </div>
-
-        <footer class="slide-footer">
-          <span>Multilingual Retrieval · Zero Translation APIs</span>
-          <span>Slide 06 / 10</span>
-        </footer>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 05 / 10</strong>
+        </div>
       </section>
 
-      <!-- =================================================================== -->
-      <!-- SLIDE 07: ACTION SHEETS & WORKFLOW                                  -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="7">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">06 · Action Sheets &amp; SaaS Workspace</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">06</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">Not just search results — ready legal action.</h2>
-            <div class="caption-row">
-              Dedicated Next.js SaaS routes (<code>/dashboard</code>, <code>/domains</code>, <code>/crosswalk</code>, <code>/helplines</code>, <code>/benchmarks</code>) turn matches into concrete steps.
+      <!-- SLIDE 6: ARCHITECTURE -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">05 · Architecture</span>
+          </div>
+          <div class="slide-heading">
+            <h2>System Architecture: FastAPI + NumPy Vector Store + Next.js</h2>
+            <p>Lightweight, sub-second, deterministic pipeline running cleanly on CPU with a single BharatGen embedding endpoint.</p>
+          </div>
+        </div>
+        <div class="content" style="gap: 28px">
+          <div class="grid-5" style="height: 290px">
+            <div class="card" style="padding: 22px">
+              <span class="pill pill-sm">1. Input</span>
+              <h3 style="font-size: 24px">Next.js UI<br />22 Languages<br />+ State Filter</h3>
+            </div>
+            <div class="card" style="padding: 22px; background: var(--crimson-bg); border-color: var(--crimson-ink)">
+              <span class="pill pill-sm" style="background: var(--crimson-ink); color: #fff">2. Pre-Gate</span>
+              <h3 style="font-size: 24px; color: var(--crimson-ink)">Safety Gate<br />112/181/1930<br />Old-Law Guard</h3>
+            </div>
+            <div class="card" style="padding: 22px; background: var(--chartreuse)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">3. Embed</span>
+              <h3 style="font-size: 24px">Param 2 API<br />2048-dim<br />(1 Call Max)</h3>
+            </div>
+            <div class="card" style="padding: 22px; background: var(--mint)">
+              <span class="pill pill-sm">4. Retrieve</span>
+              <h3 style="font-size: 24px">90 Cards (L1)<br />23 Acts (L2)<br />T=0.59 Cutoff</h3>
+            </div>
+            <div class="card" style="padding: 22px; background: var(--meadow)">
+              <span class="pill pill-sm">5. Action</span>
+              <h3 style="font-size: 24px">Clarify Chips<br />Checklists<br />EN/HI Notice</h3>
             </div>
           </div>
-
-          <div class="artifact-grid">
-            <div class="module">
-              <div class="meta-tag">1 · Clarification</div>
-              <div class="module-title" style="margin-top: 8px">One-Tap Refinement</div>
-              <p class="module-copy">When top cards are within 0.05 margin, deterministic chips disambiguate (e.g., active employee vs resigned) with 0 extra AI calls.</p>
+          <div class="grid-2" style="height: 270px">
+            <div class="card">
+              <span class="pill pill-sm">FastAPI Backend</span>
+              <h3>Precomputed NumPy Vector Index</h3>
+              <p>In-memory cosine similarity over L2-normalized float32 embeddings (data/embeddings.npz + statutes.npz). Zero external vector DB overhead.</p>
             </div>
-            <div class="module">
-              <div class="meta-tag">2 · Preparation</div>
-              <div class="module-title" style="margin-top: 8px">Evidence &amp; Deadlines</div>
-              <p class="module-copy">Actionable document checklist (offer letter, bank trail, screenshots) plus statutory limitation windows.</p>
-            </div>
-            <div class="module-signal">
-              <div class="meta-tag">3 · Escalation</div>
-              <div class="module-title" style="margin-top: 8px">Bilingual Draft Notice</div>
-              <p class="module-copy" style="color: var(--ink)">Generates a structured EN or HI demand notice / complaint ready to copy, print, or submit.</p>
-            </div>
-            <div class="module">
-              <div class="meta-tag">4 · Official Portals</div>
-              <div class="module-title" style="margin-top: 8px">Verified Filing Links</div>
-              <p class="module-copy">100% of cards link directly to official portals (Samadhan, e-Daakhil, cybercrime.gov.in, CPGRAMS).</p>
+            <div class="card" style="background: var(--forest)">
+              <span class="pill pill-sm">Next.js SaaS Frontend</span>
+              <h3 style="color: #ffffff">5 Dedicated Workspace Routes</h3>
+              <p style="color: var(--teal-text)">/dashboard (Live Router), /dashboard/domains (90 Cards), /dashboard/crosswalk (IPC→BNS), /dashboard/helplines, /dashboard/benchmarks.</p>
             </div>
           </div>
         </div>
-
-        <footer class="slide-footer">
-          <span>End-to-End Product Workflow</span>
-          <span>Slide 07 / 10</span>
-        </footer>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 06 / 10</strong>
+        </div>
       </section>
 
-      <!-- =================================================================== -->
-      <!-- SLIDE 08: MEASURED BENCHMARKS                                       -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="8">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">07 · Reproducible Evaluation</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">07</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">Measured quality across 3 suites.</h2>
-            <div class="caption-row">
-              Evaluated with frozen threshold <strong>T = 0.59</strong> on fresh unseen queries, all 22 scheduled languages, and the 70-query calibration set.
-            </div>
+      <!-- SLIDE 7: PRODUCT WORKSPACES -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">06 · Product Demo</span>
           </div>
-
-          <div style="display: flex; flex-direction: column; gap: 24px">
-            <table class="swiss-table">
-              <thead>
-                <tr>
-                  <th>Benchmark Suite</th>
-                  <th>Keyword Baseline</th>
-                  <th>Param 2 Embedding</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr class="highlight">
-                  <td>25 Unseen Held-Out Queries (Rank-1 · T=0.59 frozen)</td>
-                  <td>90.9%</td>
-                  <td>90.9% (95.5% Top-3)</td>
-                </tr>
-                <tr>
-                  <td>25 Unseen Out-of-Scope Refusal (3 OOS queries)</td>
-                  <td>33.3% (1/3)</td>
-                  <td>100.0% (3/3)</td>
-                </tr>
-                <tr class="highlight">
-                  <td>All 22 Scheduled Languages (Rank-1 / Top-3 Recall)</td>
-                  <td>9.1% Top-3 (2/22)</td>
-                  <td>95.5% Rank-1 · 100.0% Top-3</td>
-                </tr>
-                <tr>
-                  <td>70 Calibration Queries (Acceptable Rank-1 / MRR)</td>
-                  <td>74.1% · 0.7989</td>
-                  <td>100.0% · 1.0000</td>
-                </tr>
-                <tr>
-                  <td>70 Calibration Out-of-Scope Refusal (12 OOS queries)</td>
-                  <td>58.3%</td>
-                  <td>100.0%</td>
-                </tr>
-              </tbody>
-            </table>
+          <div class="slide-heading">
+            <h2>Dedicated SaaS Workspaces for Citizens &amp; Legal-Aid Volunteers</h2>
+            <p>Every route is uncluttered, task-focused, and backed by verified statutory metadata.</p>
           </div>
         </div>
-
-        <footer class="slide-footer">
-          <span>evaluation/unseen_test_results.json · multilingual_results.json · eval_report.md</span>
-          <span>Slide 08 / 10</span>
-        </footer>
-      </section>
-
-      <!-- =================================================================== -->
-      <!-- SLIDE 09: MODEL DISCLOSURE & PRIVACY                                -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="9">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="meta-tag">08 · Model Transparency &amp; Privacy</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">08</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">Every model call disclosed. Zero logs stored.</h2>
-            <div class="caption-row">
-              Built strictly under BharatGen Embeddathon 2026 rules: <strong>param2-embedding</strong> is the only AI model used anywhere in the system.
+        <div class="content">
+          <div class="grid-2" style="height: 620px">
+            <div class="card" style="background: var(--chartreuse)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">/dashboard</span>
+              <h3>Solve a Legal Problem</h3>
+              <p style="color: var(--ink)">Natural-language input in 22 languages + Hinglish, one-tap deterministic clarification chips, Action Sheet, and bilingual EN/HI demand notice.</p>
             </div>
-          </div>
-
-          <div class="artifact-grid">
-            <div class="module">
-              <div class="meta-tag">Offline Indexing</div>
-              <div class="module-title" style="margin-top: 8px">Cards &amp; Statutes</div>
-              <p class="module-copy">1,440 situations + 90 passages + 3,627 official statutory chunks embedded once with <code>param2-embedding</code> (2048-dim).</p>
+            <div class="card" style="background: var(--mint)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">/dashboard/domains</span>
+              <h3>9 Legal Domains (90 Cards)</h3>
+              <p style="color: var(--ink)">Browse Wages, Consumer, Cyber, Police/FIR, Tenant, Family, RTI, Banking, and Traffic with strict MH/DL/KA state filtering.</p>
             </div>
-            <div class="module">
-              <div class="meta-tag">Runtime Search</div>
-              <div class="module-title" style="margin-top: 8px">At Most 1 Call / Query</div>
-              <p class="module-copy">Live queries make 1 call to <code>param2-embedding</code>. Saved examples, clarification chips, and Action Sheets use 0 calls.</p>
+            <div class="card" style="background: var(--butter)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">/dashboard/crosswalk</span>
+              <h3>2024–2025 Law Crosswalk</h3>
+              <p style="color: var(--ink)">Instant lookup from repealed IPC, CrPC, Evidence Act &amp; 1936–1972 Labour Acts to BNS, BNSS, BSA &amp; 2020 Labour Codes.</p>
             </div>
-            <div class="module-dark">
-              <div class="meta-tag" style="color: var(--signal)">Privacy by Design</div>
-              <div class="big-stat" style="color: #ffffff; margin-top: 8px">0 Logs</div>
-              <p class="module-copy" style="margin-top: 8px">User query text is never persisted to disk, databases, or logs. Only anonymous card-ID feedback is optional.</p>
-            </div>
-            <div class="module-signal">
-              <div class="meta-tag">Honest Abstention</div>
-              <div class="module-title" style="margin-top: 8px">NALSA 15100 Handoff</div>
-              <p class="module-copy" style="color: var(--ink)">Queries below <code>T = 0.59</code> refuse cleanly instead of guessing, routing users to free legal aid.</p>
+            <div class="card" style="background: var(--lavender)">
+              <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">/helplines &amp; /benchmarks</span>
+              <h3>Helplines &amp; Transparency</h3>
+              <p style="color: var(--ink)">Verified 112/181/1098/1930/15100 directory plus live reproducible benchmark tables and mandatory AI call disclosure.</p>
             </div>
           </div>
         </div>
-
-        <footer class="slide-footer">
-          <span>Mandatory Model Disclosure &amp; Citizen Privacy</span>
-          <span>Slide 09 / 10</span>
-        </footer>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 07 / 10</strong>
+        </div>
       </section>
 
-      <!-- =================================================================== -->
-      <!-- SLIDE 10: ROADMAP & LINKS                                           -->
-      <!-- =================================================================== -->
-      <section class="slide" data-slide="10">
-        <div class="swiss-grid-bg"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
-        <header class="slide-header">
-          <div class="brand-lockup">NyayaSetu · न्यायसेतु</div>
-          <span class="signal-tag">Thank You · Q&amp;A</span>
-        </header>
-
-        <div class="spread">
-          <div>
-            <div class="giant-num">09</div>
-            <h2 class="h2-swiss" style="margin-top: 24px">Where NyayaSetu goes next.</h2>
-            <div class="caption-row">
-              Ready for live jury walkthroughs, open-source auditing, and deployment with district legal-aid clinics.
-            </div>
+      <!-- SLIDE 8: EVALUATION -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">07 · Evaluation</span>
           </div>
+          <div class="slide-heading">
+            <h2>Evaluation: Param 2 Embedding vs. Keyword Baseline</h2>
+            <p>Measured across 3 disjoint benchmark suites with frozen threshold T = 0.59 (no retuning on the unseen test set).</p>
+          </div>
+        </div>
+        <div class="content">
+          <table class="eval">
+            <thead>
+              <tr>
+                <th>Benchmark Suite</th>
+                <th>Keyword Baseline</th>
+                <th>Param 2 Embedding</th>
+                <th>Key Takeaway</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>25 Unseen Held-Out (Rank-1 · T=0.59)</td>
+                <td>90.9%</td>
+                <td><strong>90.9% (95.5% Top-3)</strong></td>
+                <td>Zero retuning on fresh queries</td>
+              </tr>
+              <tr class="hl">
+                <td>25 Unseen Out-of-Scope Refusal (3 OOS)</td>
+                <td>33.3% (1/3)</td>
+                <td><strong>100.0% (3/3)</strong></td>
+                <td>No false legal advice on OOS</td>
+              </tr>
+              <tr class="hl">
+                <td>All 22 Scheduled Languages</td>
+                <td>9.1% Top-3 (2/22)</td>
+                <td><strong>95.5% Rank-1 · 100% Top-3</strong></td>
+                <td>Cross-script semantic win</td>
+              </tr>
+              <tr>
+                <td>70 Calibration Set (Acceptable Rank-1)</td>
+                <td>74.1% · 0.7989 MRR</td>
+                <td><strong>100.0% · 1.0000 MRR</strong></td>
+                <td>Perfect calibration ranking</td>
+              </tr>
+              <tr>
+                <td>70 Calibration OOS Refusal (12 OOS)</td>
+                <td>58.3%</td>
+                <td><strong>100.0%</strong></td>
+                <td>Clean NALSA 15100 handoff</td>
+              </tr>
+              <tr>
+                <td>State Isolation (MH vs DL/KA)</td>
+                <td>0 leaks</td>
+                <td><strong>0 leaks</strong></td>
+                <td>Strict jurisdiction boundary</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 08 / 10</strong>
+        </div>
+      </section>
 
-          <div style="display: flex; flex-direction: column; gap: 20px">
-            <div class="module">
-              <div class="meta-tag">Roadmap · Phase Next</div>
-              <div class="module-title" style="margin-top: 8px">All 28 States + Verified Regional Action Sheets</div>
-              <p class="module-copy">Expand state-isolated modules (Rent, Municipal, Agricultural) across all 28 states, add offline voice-to-query input for rural clinics, and partner with DLSA / NALSA volunteers.</p>
+      <!-- SLIDE 9: DISCLOSURE & PRIVACY -->
+      <section class="slide">
+        <div>
+          <div class="chrome-top">
+            <div class="brand">NyayaSetu | न्यायसेतु</div>
+            <span class="pill">08 · Disclosure &amp; Privacy</span>
+          </div>
+          <div class="slide-heading">
+            <h2>Mandatory Model Call Disclosure &amp; Privacy by Design</h2>
+            <p>Every call to BharatGen Param 2 Embedding is explicitly documented; zero hidden AI models or query logs exist.</p>
+          </div>
+        </div>
+        <div class="content">
+          <div class="grid-3" style="height: 620px">
+            <div class="card">
+              <span class="pill pill-sm">Offline Indexing</span>
+              <h3>Precomputed Embeddings</h3>
+              <p>• 90 Legal Cards: 1,440 situations + 90 passages + 6 demo examples.<br /><br />• 23 Active Acts: 3,627 statutory chunks across 2,766 unique sections.<br /><br />Embedded once via param2-embedding (2048-dim).</p>
             </div>
-            <div class="module-signal">
-              <div class="meta-tag">Public GitHub Repository</div>
-              <div class="module-title" style="margin-top: 8px">github.com/AbhimanRajCoder/NyayaSetu</div>
-              <p class="module-copy" style="color: var(--ink)">Includes FastAPI backend, Next.js SaaS frontend, 90 Legal Cards, 23 Central Acts, and all 3 evaluation benchmarks.</p>
+            <div class="card" style="background: var(--mint)">
+              <span class="pill pill-sm">Runtime Search</span>
+              <h3>At Most 1 Call / Query</h3>
+              <p style="color: var(--ink)">• Live custom query: 1 call to param2-embedding.<br /><br />• Precomputed demo chips, one-tap clarification, and Action Sheets: 0 AI calls.<br /><br />• Evaluation: 70 calibration + 25 unseen + 22 language queries.</p>
+            </div>
+            <div class="card" style="background: var(--forest)">
+              <span class="pill pill-sm">Citizen Privacy</span>
+              <h3 style="color: var(--chartreuse)">0 Query Logs Stored</h3>
+              <p style="color: var(--teal-text)">• Raw user query text is never logged to stdout, files, or databases.<br /><br />• Only anonymous card-ID helpfulness counts are optionally saved.<br /><br />• Safe for sensitive legal emergencies.</p>
             </div>
           </div>
         </div>
+        <div class="chrome-bottom">
+          <span>BharatGen Embeddathon 2026 • github.com/AbhimanRajCoder/NyayaSetu</span>
+          <strong>Slide 09 / 10</strong>
+        </div>
+      </section>
 
-        <footer class="slide-footer">
-          <span>NyayaSetu · BharatGen Embeddathon 2026</span>
-          <span>Slide 10 / 10</span>
-        </footer>
+      <!-- SLIDE 10: ROADMAP & THANK YOU -->
+      <section class="slide slide-dark">
+        <div>
+          <span class="pill">Future Roadmap &amp; Q&amp;A</span>
+          <h2 style="margin-top: 28px; font-family: var(--font-head); font-size: 62px; color: #ffffff">
+            Where NyayaSetu Goes Next
+          </h2>
+        </div>
+
+        <div class="grid-3" style="height: 390px">
+          <div class="card" style="background: var(--chartreuse)">
+            <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">Phase 1 · All 28 States</span>
+            <h3>State-Specific Acts Expansion</h3>
+            <p style="color: var(--ink)">Add state-isolated Rent, Municipal, and Revenue modules for all 28 States &amp; 8 UTs.</p>
+          </div>
+          <div class="card" style="background: var(--meadow)">
+            <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">Phase 2 · Voice Access</span>
+            <h3>Regional Voice-to-Query</h3>
+            <p style="color: var(--ink)">Enable spoken queries in rural legal-aid clinics and CSCs for citizens who cannot type.</p>
+          </div>
+          <div class="card" style="background: var(--mint)">
+            <span class="pill pill-sm" style="background: var(--forest); color: var(--chartreuse)">Phase 3 · Legal Aid</span>
+            <h3>NALSA &amp; DLSA Integration</h3>
+            <p style="color: var(--ink)">Direct case-handoff packets for District Legal Services Authorities (15100) and law-school clinics.</p>
+          </div>
+        </div>
+
+        <div style="background: #0a3333; border: 1.5px solid var(--chartreuse); border-radius: 16px; padding: 28px 34px">
+          <div style="font-family: var(--font-head); font-size: 32px; font-weight: 700; color: var(--chartreuse)">
+            Thank You! — NyayaSetu (न्यायसेतु)
+          </div>
+          <div style="margin-top: 10px; font-size: 20px; color: #ffffff">
+            GitHub Repo: github.com/AbhimanRajCoder/NyayaSetu  •  Evaluation: evaluation/README.md  •  Demo Video: nyayasetu_saas_demo_final.mp4
+          </div>
+        </div>
       </section>
     </main>
-
-    <div class="nav-bar">
-      <button onclick="scrollSlide(-1)">← Prev</button>
-      <span id="slide-indicator">10 Slides · Use ← / → or Print to PDF</span>
-      <button onclick="scrollSlide(1)">Next →</button>
-    </div>
-
-    <script>
-      let current = 0;
-      const slides = Array.from(document.querySelectorAll(".slide"));
-      function scrollSlide(delta) {
-        current = Math.max(0, Math.min(slides.length - 1, current + delta));
-        slides[current].scrollIntoView({ behavior: "smooth", block: "center" });
-        document.getElementById("slide-indicator").textContent = `Slide ${current + 1} / ${slides.length}`;
-      }
-      window.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowRight" || e.key === "PageDown") scrollSlide(1);
-        if (e.key === "ArrowLeft" || e.key === "PageUp") scrollSlide(-1);
-      });
-    </script>
   </body>
 </html>
