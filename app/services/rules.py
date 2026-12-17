@@ -250,6 +250,61 @@ _OLD_LAW_PATTERNS: list[tuple[re.Pattern[str], str, str, str, LocalizedText]] = 
             hi="CrPC धारा 451/457 (जब्त संपत्ति सुपुर्दगी) अब BNSS धारा 497 व 503 हैं।",
         ),
     ),
+    (
+        re.compile(
+            r"\b(?:epf\s*(?:&|and)?\s*mp\s*act|provident\s*fund\s*act)\b",
+            re.IGNORECASE,
+        ),
+        "EPF & MP Act, 1952",
+        "Code on Social Security, 2020 — Chapter III (Sec 14–23 & Sec 133)",
+        "2025-11-21",
+        LocalizedText(
+            en=(
+                "EPF & MP Act, 1952 is subsumed under the Code on Social Security, 2020 "
+                "(effective 21 Nov 2025)."
+            ),
+            hi="EPF अधिनियम, 1952 की जगह 21 नवंबर 2025 से सामाजिक सुरक्षा संहिता, 2020 लागू है।",
+        ),
+    ),
+    (
+        re.compile(r"\bpayment\s+of\s+gratuity\s+act\b", re.IGNORECASE),
+        "Payment of Gratuity Act, 1972",
+        "Code on Social Security, 2020 — Chapter V (Sections 53–58)",
+        "2025-11-21",
+        LocalizedText(
+            en=(
+                "Payment of Gratuity Act, 1972 is subsumed under Chapter V of the "
+                "Code on Social Security, 2020 (effective 21 Nov 2025)."
+            ),
+            hi="ग्रेच्युटी भुगतान अधिनियम, 1972 की जगह सामाजिक सुरक्षा संहिता, 2020 (अध्याय V) लागू है।",
+        ),
+    ),
+    (
+        re.compile(r"\bmaternity\s+benefit\s+act\b", re.IGNORECASE),
+        "Maternity Benefit Act, 1961",
+        "Code on Social Security, 2020 — Chapter VI (Sections 59–69)",
+        "2025-11-21",
+        LocalizedText(
+            en=(
+                "Maternity Benefit Act, 1961 is subsumed under Chapter VI of the "
+                "Code on Social Security, 2020 (effective 21 Nov 2025)."
+            ),
+            hi="मातृत्व लाभ अधिनियम, 1961 की जगह सामाजिक सुरक्षा संहिता, 2020 (अध्याय VI) लागू है।",
+        ),
+    ),
+    (
+        re.compile(r"\bindustrial\s+disputes\s+act\b", re.IGNORECASE),
+        "Industrial Disputes Act, 1947",
+        "Industrial Relations Code, 2020 — Chapter IX (Sections 67–70)",
+        "2025-11-21",
+        LocalizedText(
+            en=(
+                "Industrial Disputes Act, 1947 is subsumed under the "
+                "Industrial Relations Code, 2020 (effective 21 Nov 2025)."
+            ),
+            hi="औद्योगिक विवाद अधिनियम, 1947 की जगह औद्योगिक संबंध संहिता, 2020 लागू है।",
+        ),
+    ),
 ]
 
 

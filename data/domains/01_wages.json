@@ -632,25 +632,29 @@
       ]
     },
     "source": {
-      "act": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
-      "section": "Section 14 & Para 38 EPF Scheme",
+      "act": "Code on Social Security, 2020",
+      "section": "Chapter III (Sections 14–23 & 133)",
       "passage": "The employer shall, before paying the member his wages in respect of any period, deduct his contribution from his wages and pay the same together with his own contribution to the Fund within fifteen days of the close of every month; default or non-payment after deduction constitutes criminal breach of trust.",
       "url": "https://www.epfindia.gov.in/"
     },
     "plain": {
-      "en": "Deducting EPF from an employee's wages and failing to deposit it with EPFO within 15 days of month-end is both a statutory default under the EPF Act and criminal breach of trust under BNS Section 316. You can file an online grievance on EPFiGMS.",
-      "hi": "वेतन से पीएफ काटकर महीने के अंत के 15 दिनों के भीतर EPFO में जमा न करना EPF अधिनियम के तहत उल्लंघन और BNS धारा 316 के तहत अमानत में खयानत है। आप EPFiGMS पोर्टल पर ऑनलाइन शिकायत दर्ज कर सकते हैं।"
+      "en": "Under Chapter III of the Code on Social Security, 2020 (subsuming the EPF & MP Act, 1952), deducting employee PF and failing to deposit it with EPFO within 15 days of month-end is both a statutory offence (Sec 133) and criminal breach of trust (BNS Sec 316).",
+      "hi": "सामाजिक सुरक्षा संहिता, 2020 के अध्याय III (जिसने EPF अधिनियम, 1952 का स्थान लिया) के तहत वेतन से पीएफ काटकर 15 दिनों में EPFO में जमा न करना वैधानिक अपराध और BNS धारा 316 के तहत अमानत में खयानत है।"
     },
     "limits": {
       "en": "Applies to establishments covered under the EPF Act (generally 20+ employees or voluntarily covered). Does not compute exact interest or penal damages.",
       "hi": "यह EPF अधिनियम के दायरे में आने वाले संस्थानों पर लागू होता है और सटीक ब्याज या जुर्माने की गणना नहीं करता।"
     },
     "status": {
-      "is_replaced_law_alert": false,
-      "replaces": null,
-      "effective_from": null,
+      "is_replaced_law_alert": true,
+      "replaces": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
+      "effective_from": "2025-11-21",
       "checked_on": "2026-12-17",
-      "reviewed_by": "NyayaSetu Team"
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The Code on Social Security, 2020 (effective 21 Nov 2025) subsumed the EPF & MP Act, 1952, while preserving EPFO schemes and pending/continuing obligations under transitional provisions.",
+        "hi": "सामाजिक सुरक्षा संहिता, 2020 (21 नवंबर 2025 से प्रभावी) ने पुराने EPF अधिनियम, 1952 का स्थान लिया है और मौजूदा EPFO योजनाओं की निरंतरता बनाए रखी है।"
+      }
     },
     "evidence": {
       "en": [
@@ -731,25 +735,29 @@
       ]
     },
     "source": {
-      "act": "Payment of Gratuity Act, 1972",
-      "section": "Sections 4 & 7",
+      "act": "Code on Social Security, 2020",
+      "section": "Chapter V (Sections 53–58)",
       "passage": "Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years, on superannuation, retirement or resignation. The employer shall arrange to pay the amount of gratuity within thirty days from the date it becomes payable.",
       "url": "https://www.indiacode.nic.in/"
     },
     "plain": {
-      "en": "If your establishment had 10 or more employees and you completed 5 years of continuous service (courts also treat 4 years + 240 days in the 5th year as continuous service under Section 2A), gratuity is payable even on resignation within 30 days, with interest on delay.",
-      "hi": "यदि संस्थान में 10 या अधिक कर्मचारी रहे हैं और आपने 5 वर्ष की निरंतर सेवा पूरी की है (धारा 2A के तहत 5वें वर्ष में 240 दिन पूरे होने पर भी पात्रता मानी जाती है), तो इस्तीफे पर भी 30 दिनों के भीतर ग्रेच्युटी मिलनी चाहिए, अन्यथा ब्याज सहित भुगतान देय होता है।"
+      "en": "Under Chapter V (Sections 53–58) of the Code on Social Security, 2020 (replacing the Payment of Gratuity Act, 1972), employees in covered establishments (10+ workers) with 5 years continuous service (or 1 year for fixed-term employees) are entitled to gratuity within 30 days of exit.",
+      "hi": "सामाजिक सुरक्षा संहिता, 2020 के अध्याय V (धारा 53–58, जिसने 1972 के ग्रेच्युटी अधिनियम का स्थान लिया) के तहत 5 वर्ष की सेवा (तथा फिक्स्ड-टर्म कर्मचारियों के लिए 1 वर्ष) के बाद 30 दिनों में ग्रेच्युटी देय होती है।"
     },
     "limits": {
       "en": "Applies to establishments with 10+ employees; forfeiture is restricted to specific misconduct cases under Section 4(6). Does not compute exact last-drawn wage formula.",
       "hi": "यह 10 या अधिक कर्मचारियों वाले संस्थानों पर लागू होता है और सटीक राशि की गणना नहीं करता।"
     },
     "status": {
-      "is_replaced_law_alert": false,
-      "replaces": null,
-      "effective_from": null,
+      "is_replaced_law_alert": true,
+      "replaces": "Payment of Gratuity Act, 1972",
+      "effective_from": "2025-11-21",
       "checked_on": "2026-12-17",
-      "reviewed_by": "NyayaSetu Team"
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The Code on Social Security, 2020 (effective 21 Nov 2025) replaced the Payment of Gratuity Act, 1972 while retaining the 5-year continuous service rule (and fixed-term 1-year gratuity under Sec 53).",
+        "hi": "सामाजिक सुरक्षा संहिता, 2020 (21 नवंबर 2025 से प्रभावी) ने ग्रेच्युटी भुगतान अधिनियम, 1972 का स्थान लिया है।"
+      }
     },
     "evidence": {
       "en": [
@@ -834,25 +842,29 @@
       ]
     },
     "source": {
-      "act": "Maternity Benefit Act, 1961 (as amended 2017)",
-      "section": "Sections 5 & 12",
+      "act": "Code on Social Security, 2020",
+      "section": "Chapter VI (Sections 59–69, esp. Sec 60 & 65)",
       "passage": "Every woman who has worked in an establishment for at least eighty days in the twelve months immediately preceding the expected delivery date is entitled to 26 weeks of paid maternity benefit; when a woman absents herself in accordance with the Act, it shall be unlawful for her employer to discharge or dismiss her during or on account of such absence.",
       "url": "https://www.indiacode.nic.in/"
     },
     "plain": {
-      "en": "Women employees who worked at least 80 days in the preceding 12 months at an eligible establishment (10+ employees) are entitled to 26 weeks paid maternity leave (12 weeks for a third or subsequent child). Dismissal or adverse service changes during pregnancy/leave are illegal under Section 12.",
-      "hi": "पिछले 12 महीनों में कम से कम 80 दिन काम करने वाली महिला कर्मचारी (10+ कर्मचारियों वाले संस्थान में) 26 सप्ताह के सवेतन मातृत्व अवकाश की हकदार हैं। धारा 12 के तहत गर्भावस्था या मातृत्व अवकाश के कारण नौकरी से निकालना गैरकानूनी है।"
+      "en": "Under Chapter VI (Sections 59–69) of the Code on Social Security, 2020 (replacing the Maternity Benefit Act, 1961), women who worked 80+ days in the preceding 12 months are entitled to 26 weeks paid maternity benefit, and dismissal during pregnancy/maternity absence is unlawful under Section 65.",
+      "hi": "सामाजिक सुरक्षा संहिता, 2020 के अध्याय VI (धारा 59–69, जिसने 1961 के मातृत्व लाभ अधिनियम का स्थान लिया) के तहत 80+ दिन काम करने वाली महिलाएं 26 सप्ताह के सवेतन अवकाश की हकदार हैं और धारा 65 के तहत इस दौरान बर्खास्तगी अवैध है।"
     },
     "limits": {
       "en": "Applies to establishments covered under the Maternity Benefit Act (10+ employees) or ESIC-covered establishments. Does not adjudicate disputed misconduct grounds.",
       "hi": "यह 10+ कर्मचारियों वाले संस्थानों या ESIC दायरे में लागू होता है।"
     },
     "status": {
-      "is_replaced_law_alert": false,
-      "replaces": null,
-      "effective_from": null,
+      "is_replaced_law_alert": true,
+      "replaces": "Maternity Benefit Act, 1961",
+      "effective_from": "2025-11-21",
       "checked_on": "2026-12-17",
-      "reviewed_by": "NyayaSetu Team"
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The Code on Social Security, 2020 (effective 21 Nov 2025) replaced the Maternity Benefit Act, 1961 while preserving 26 weeks paid maternity leave and protection against dismissal.",
+        "hi": "सामाजिक सुरक्षा संहिता, 2020 (21 नवंबर 2025 से प्रभावी) ने मातृत्व लाभ अधिनियम, 1961 का स्थान लिया है।"
+      }
     },
     "evidence": {
       "en": [
@@ -933,25 +945,29 @@
       ]
     },
     "source": {
-      "act": "Industrial Disputes Act, 1947 (Sec 25F) & State Shops & Establishments Acts",
-      "section": "Section 25F / Contract Notice Clause",
+      "act": "Industrial Relations Code, 2020 & State Shops & Establishments Acts",
+      "section": "Chapter IX (Sections 67–70)",
       "passage": "No workman employed in any industry who has been in continuous service for not less than one year shall be retrenched by that employer until the workman has been given one month's notice in writing or wages in lieu of such notice, and retrenchment compensation equivalent to fifteen days' average pay for every completed year of continuous service.",
       "url": "https://samadhan.labour.gov.in/"
     },
     "plain": {
-      "en": "Whether you are protected as a 'workman' under Section 25F of the Industrial Disputes Act (1+ year continuous service -> 1 month notice/pay + 15 days pay per year) or governed by your State Shops & Establishments Act and appointment contract, sudden firing without contractual/statutory notice pay or coerced resignation can be challenged before the Labour Commissioner.",
-      "hi": "यदि आपने 1+ वर्ष निरंतर कार्य किया है (Industrial Disputes Act धारा 25F) या राज्य के Shops & Establishments कानून के अंतर्गत आते हैं, तो बिना नोटिस अवधि के वेतन या जबरन इस्तीफे के खिलाफ श्रम आयुक्त या सिविल न्यायालय में दावा किया जा सकता है।"
+      "en": "Under Chapter IX (Sections 67–70) of the Industrial Relations Code, 2020 (replacing the Industrial Disputes Act, 1947) and applicable State Shops & Establishments Acts, a worker with 1+ year continuous service cannot be retrenched without 1 month notice/pay and 15 days average pay per completed year.",
+      "hi": "औद्योगिक संबंध संहिता, 2020 के अध्याय IX (धारा 67–70, जिसने 1947 के औद्योगिक विवाद अधिनियम का स्थान लिया) और राज्य के Shops & Establishments कानून के तहत बिना नोटिस वेतन या जबरन इस्तीफे को श्रम आयुक्त के समक्ष चुनौती दी जा सकती है।"
     },
     "limits": {
       "en": "Statutory 'workman' classification depends on actual job duties rather than designation alone; this tool does not evaluate individual contract clauses or misconduct inquiries.",
       "hi": "कर्मचारी श्रेणी ('workman') वास्तविक कार्य की प्रकृति पर निर्भर करती है; यह अनुबंध की जांच नहीं करता।"
     },
     "status": {
-      "is_replaced_law_alert": false,
-      "replaces": null,
-      "effective_from": null,
+      "is_replaced_law_alert": true,
+      "replaces": "Industrial Disputes Act, 1947",
+      "effective_from": "2025-11-21",
       "checked_on": "2026-12-17",
-      "reviewed_by": "NyayaSetu Team"
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The Industrial Relations Code, 2020 (effective 21 Nov 2025) subsumed the Industrial Disputes Act, 1947 while retaining retrenchment notice pay and compensation protections.",
+        "hi": "औद्योगिक संबंध संहिता, 2020 (21 नवंबर 2025 से प्रभावी) ने औद्योगिक विवाद अधिनियम, 1947 का स्थान लिया है।"
+      }
     },
     "evidence": {
       "en": [

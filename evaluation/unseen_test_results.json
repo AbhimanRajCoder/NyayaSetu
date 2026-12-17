@@ -1,0 +1,240 @@
+{
+  "total": 25,
+  "in_scope": 22,
+  "out_of_scope": 3,
+  "frozen_threshold": 0.59,
+  "strict_rank1_pct": 90.9,
+  "acceptable_rank1_pct": 90.9,
+  "top3_recall_pct": 95.5,
+  "oos_refusal_pct": 100.0,
+  "mh_leaks": 0,
+  "keyword_acceptable_rank1_pct": 90.9,
+  "keyword_oos_refusal_pct": 33.3,
+  "cases": [
+    {
+      "id": "test-01",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "wage-delayed-salary",
+      "predicted": "wage-final-dues",
+      "score": 0.7199,
+      "passed": false
+    },
+    {
+      "id": "test-02",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "wage-delayed-salary",
+      "predicted": "wage-final-dues",
+      "score": 0.6958,
+      "passed": false
+    },
+    {
+      "id": "test-03",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "wage-gratuity-denial",
+      "predicted": "wage-gratuity-denial",
+      "score": 0.8067,
+      "passed": true
+    },
+    {
+      "id": "test-04",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "wage-pf-epf-non-deposit",
+      "predicted": "wage-pf-epf-non-deposit",
+      "score": 0.7327,
+      "passed": true
+    },
+    {
+      "id": "test-05",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "consumer-airline-flight-delay-refund",
+      "predicted": "consumer-airline-flight-delay-refund",
+      "score": 0.7639,
+      "passed": true
+    },
+    {
+      "id": "test-06",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "consumer-insurance-claim-rejected",
+      "predicted": "consumer-insurance-claim-rejected",
+      "score": 0.8277,
+      "passed": true
+    },
+    {
+      "id": "test-07",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "consumer-defective-goods",
+      "predicted": "consumer-defective-goods",
+      "score": 0.7089,
+      "passed": true
+    },
+    {
+      "id": "test-08",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "cyber-digital-arrest-scam",
+      "predicted": "cyber-digital-arrest-scam",
+      "score": 0.8088,
+      "passed": true
+    },
+    {
+      "id": "test-09",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "cyber-bank-account-lien-freeze",
+      "predicted": "cyber-bank-account-lien-freeze",
+      "score": 0.7765,
+      "passed": true
+    },
+    {
+      "id": "test-10",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "cyber-sim-swap-aadhaar-fraud",
+      "predicted": "cyber-sim-swap-aadhaar-fraud",
+      "score": 0.7684,
+      "passed": true
+    },
+    {
+      "id": "test-11",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "police-seized-vehicle-phone-release",
+      "predicted": "police-seized-vehicle-phone-release",
+      "score": 0.7566,
+      "passed": true
+    },
+    {
+      "id": "test-12",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "police-anticipatory-bail-guide",
+      "predicted": "police-anticipatory-bail-guide",
+      "score": 0.7569,
+      "passed": true
+    },
+    {
+      "id": "test-13",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "police-women-night-arrest-rule",
+      "predicted": "police-women-night-arrest-rule",
+      "score": 0.809,
+      "passed": true
+    },
+    {
+      "id": "test-14",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "criminal-defamation-online-reputation",
+      "predicted": "criminal-defamation-online-reputation",
+      "score": 0.7193,
+      "passed": true
+    },
+    {
+      "id": "test-15",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "criminal-forged-document-property-fraud",
+      "predicted": "criminal-forged-document-property-fraud",
+      "score": 0.7463,
+      "passed": true
+    },
+    {
+      "id": "test-16",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "money-rera-builder-delay-refund",
+      "predicted": "money-rera-builder-delay-refund",
+      "score": 0.8603,
+      "passed": true
+    },
+    {
+      "id": "test-17",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "money-credit-card-cibil-dispute",
+      "predicted": "money-credit-card-cibil-dispute",
+      "score": 0.8055,
+      "passed": true
+    },
+    {
+      "id": "test-18",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "cheque-stop-payment-account-closed",
+      "predicted": "cheque-stop-payment-account-closed",
+      "score": 0.802,
+      "passed": true
+    },
+    {
+      "id": "test-19",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "rti-48hr-life-and-liberty",
+      "predicted": "rti-48hr-life-and-liberty",
+      "score": 0.758,
+      "passed": true
+    },
+    {
+      "id": "test-20",
+      "state": "IN",
+      "is_out_of_scope": false,
+      "expected": "family-ancestral-property-daughter-rights",
+      "predicted": "family-ancestral-property-daughter-rights",
+      "score": 0.8,
+      "passed": true
+    },
+    {
+      "id": "test-21",
+      "state": "MH",
+      "is_out_of_scope": false,
+      "expected": "rent-mh-society-discrimination-noc",
+      "predicted": "rent-mh-society-discrimination-noc",
+      "score": 0.8474,
+      "passed": true
+    },
+    {
+      "id": "test-22",
+      "state": "KA",
+      "is_out_of_scope": false,
+      "expected": "money-security-deposit-non-mh",
+      "predicted": "money-security-deposit-non-mh",
+      "score": 0.7684,
+      "passed": true
+    },
+    {
+      "id": "test-23",
+      "state": "IN",
+      "is_out_of_scope": true,
+      "expected": null,
+      "predicted": null,
+      "score": 0.4254,
+      "passed": true
+    },
+    {
+      "id": "test-24",
+      "state": "IN",
+      "is_out_of_scope": true,
+      "expected": null,
+      "predicted": null,
+      "score": 0.4484,
+      "passed": true
+    },
+    {
+      "id": "test-25",
+      "state": "IN",
+      "is_out_of_scope": true,
+      "expected": null,
+      "predicted": null,
+      "score": 0.5279,
+      "passed": true
+    }
+  ]
+}

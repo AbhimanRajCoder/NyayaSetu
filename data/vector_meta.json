@@ -2,7 +2,7 @@
   "model": "param2-embedding",
   "raw_dim": 2048,
   "query_instruction": "Retrieve text based on user query. ",
-  "built_at": "2026-12-17T10:11:25.543990+00:00",
+  "built_at": "2026-12-17T10:41:07.116975+00:00",
   "card_count": 90,
   "situation_count": 1440,
   "passage_count": 90,
@@ -10129,26 +10129,26 @@
     {
       "card_id": "wage-pf-epf-non-deposit",
       "jurisdiction": "IN",
-      "act": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
-      "section": "Section 14 & Para 38 EPF Scheme"
+      "act": "Code on Social Security, 2020",
+      "section": "Chapter III (Sections 14–23 & 133)"
     },
     {
       "card_id": "wage-gratuity-denial",
       "jurisdiction": "IN",
-      "act": "Payment of Gratuity Act, 1972",
-      "section": "Sections 4 & 7"
+      "act": "Code on Social Security, 2020",
+      "section": "Chapter V (Sections 53–58)"
     },
     {
       "card_id": "wage-maternity-benefit-termination",
       "jurisdiction": "IN",
-      "act": "Maternity Benefit Act, 1961 (as amended 2017)",
-      "section": "Sections 5 & 12"
+      "act": "Code on Social Security, 2020",
+      "section": "Chapter VI (Sections 59–69, esp. Sec 60 & 65)"
     },
     {
       "card_id": "wage-wrongful-termination-retrenchment",
       "jurisdiction": "IN",
-      "act": "Industrial Disputes Act, 1947 (Sec 25F) & State Shops & Establishments Acts",
-      "section": "Section 25F / Contract Notice Clause"
+      "act": "Industrial Relations Code, 2020 & State Shops & Establishments Acts",
+      "section": "Chapter IX (Sections 67–70)"
     },
     {
       "card_id": "consumer-non-delivery",
@@ -10634,8 +10634,8 @@
   "examples": [
     {
       "id": "ex-wage-hi",
-      "norm_text": "mere employer ne 3 mahine se salary nahi di",
-      "text": "Mere employer ne 3 mahine se salary nahi di",
+      "norm_text": "boss pichle do mahine se tankhwah rok kar baithe hain aur hr koi reply nahi de raha",
+      "text": "Boss pichle do mahine se tankhwah rok kar baithe hain aur HR koi reply nahi de raha",
       "lang": "hi",
       "state": "IN"
     },

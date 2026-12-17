@@ -10,7 +10,7 @@ Ready-to-paste copy for every field is in [`extra/SUBMISSION_FORM_ANSWERS.md`](e
 
 - [x] **Project name:** `NyayaSetu`
 - [x] **Use case & example:** Wage, consumer, cyber/UPI, FIR, cheque bounce, RTI, family/senior, and MH rent disputes with real EN/HI/Hinglish examples (`extra/SUBMISSION_FORM_ANSWERS.md`)
-- [x] **What it does:** Two-layer Param 2 semantic retrieval (90 Action Cards / 1,440 situations + 3,853 Central Statute sections across 26 Acts) + deterministic safety, state isolation, crosswalk, abstention, deadlines, and notice builder (`README.md`)
+- [x] **What it does:** Two-layer Param 2 semantic retrieval (90 Action Cards / 1,440 situations + 3,627 chunks across 2,766 unique sections in 23 active Central Acts) + deterministic safety, state isolation, 2024/2025 crosswalk, abstention, deadlines, and notice builder (`README.md`)
 - [x] **Who it's for:** Documented in `README.md` Section 0 (everyday Indian citizens + legal-aid volunteers/NGOs)
 - [x] **Future plans / vision:** Documented in `README.md` Section 5 (22 languages, more states, full IndiaCode + DLSA, offline NGO kiosk)
 - [x] **Languages tested on:** `All 22` (plus English & Hinglish) empirically benchmarked (`21/22` Rank-1 = `95.5%`, `22/22` Top-3 = `100.0%` vs `9.1%` keyword baseline) & documented in `README.md` Section 3

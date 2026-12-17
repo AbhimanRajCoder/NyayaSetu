@@ -214,5 +214,41 @@
     "effective_from": "2020-07-20",
     "topic": "Consumer complaint filing (home jurisdiction) and 2-year limit",
     "related_card_id": "consumer-how-to-file"
+  },
+  {
+    "old_act": "EPF & MP Act, 1952",
+    "old_section": "Sec 14",
+    "new_act": "Code on Social Security, 2020",
+    "new_section": "Ch. III (Sec 14–23 & 133)",
+    "effective_from": "2025-11-21",
+    "topic": "Provident Fund deduction & non-deposit",
+    "related_card_id": "wage-pf-epf-non-deposit"
+  },
+  {
+    "old_act": "Payment of Gratuity Act, 1972",
+    "old_section": "Sec 4 & 7",
+    "new_act": "Code on Social Security, 2020",
+    "new_section": "Ch. V (Sec 53–58)",
+    "effective_from": "2025-11-21",
+    "topic": "Gratuity eligibility & 30-day payment",
+    "related_card_id": "wage-gratuity-denial"
+  },
+  {
+    "old_act": "Maternity Benefit Act, 1961",
+    "old_section": "Sec 5 & 12",
+    "new_act": "Code on Social Security, 2020",
+    "new_section": "Ch. VI (Sec 59–69)",
+    "effective_from": "2025-11-21",
+    "topic": "26-week paid maternity leave & dismissal bar",
+    "related_card_id": "wage-maternity-benefit-termination"
+  },
+  {
+    "old_act": "Industrial Disputes Act, 1947",
+    "old_section": "Sec 25F",
+    "new_act": "Industrial Relations Code, 2020",
+    "new_section": "Ch. IX (Sec 67–70)",
+    "effective_from": "2025-11-21",
+    "topic": "Retrenchment notice pay & compensation",
+    "related_card_id": "wage-wrongful-termination-retrenchment"
   }
 ]

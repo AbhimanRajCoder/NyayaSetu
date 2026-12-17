@@ -157,8 +157,8 @@ export const DOMAIN_SPECS: DomainSpec[] = [
 
 export const UI_COPY = {
   announcement: {
-    en: "NyayaSetu · Powered solely by BharatGen Param 2 Embedding · 90 Citizen Legal Cards + 3,853 Central Statute Sections ·",
-    hi: "न्यायसेतु · केवल BharatGen Param 2 Embedding द्वारा संचालित · 90 नागरिक कानूनी कार्ड व 3,853 केंद्रीय धाराएं ·",
+    en: "NyayaSetu · Powered solely by BharatGen Param 2 Embedding · 90 Citizen Legal Cards + 23 Active Central Acts ·",
+    hi: "न्यायसेतु · केवल BharatGen Param 2 Embedding द्वारा संचालित · 90 नागरिक कानूनी कार्ड व 23 केंद्रीय अधिनियम ·",
   },
   announcementLink: {
     en: "Explore Benchmarks →",
@@ -192,8 +192,8 @@ export const UI_COPY = {
     primaryCta: { en: "Find Your Law →", hi: "कानून खोजें →" },
     secondaryCta: { en: "Browse 9 Domains", hi: "9 विषय देखें" },
     trustLine: {
-      en: "90 Action Cards · 3,853 Central Statute Sections · Tested on All 22 Indian Languages",
-      hi: "90 एक्शन कार्ड · 3,853 केंद्रीय धाराएं · सभी 22 भारतीय भाषाओं पर परीक्षित",
+      en: "90 Action Cards · 23 Active Central Acts (3,627 chunks) · Tested on All 22 Indian Languages",
+      hi: "90 एक्शन कार्ड · 23 सक्रिय केंद्रीय अधिनियम · सभी 22 भारतीय भाषाओं पर परीक्षित",
     },
   },
   console: {

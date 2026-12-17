@@ -7,16 +7,13 @@ interface BenchmarksBandProps {
 }
 
 const EVAL_ROWS = [
-  { metric: "Correct card at rank 1 (70 EN/HI/Hinglish)", kw: "75.9%", p2: "98.3%" },
-  { metric: "Acceptable card at rank 1 (70 eval)", kw: "77.6%", p2: "100.0%" },
-  { metric: "Acceptable card in top 3 (70 eval)", kw: "86.2%", p2: "100.0%" },
-  { metric: "Mean Reciprocal Rank (MRR)", kw: "0.819", p2: "1.000" },
-  { metric: "Same top card for EN & HI pairs", kw: "55.6%", p2: "96.3%" },
-  { metric: "Out-of-scope queries refused", kw: "58.3%", p2: "100.0%" },
-  { metric: "All 22 Scheduled Languages (Rank-1)", kw: "n/a", p2: "95.5% (21/22)" },
-  { metric: "All 22 Scheduled Languages (Top-3)", kw: "9.1% (2/22)", p2: "100.0% (22/22)" },
+  { metric: "Unseen Held-Out Test (25 fresh, no retuning)", kw: "—", p2: "90.9% (20/22)" },
+  { metric: "Unseen OOS Refusal (T=0.59 frozen)", kw: "—", p2: "100.0% (3/3)" },
+  { metric: "Calibration Set Rank-1 Acceptable (70 eval)", kw: "74.1%", p2: "100.0%" },
+  { metric: "Calibration Set OOS Refusal (70 eval)", kw: "58.3%", p2: "100.0%" },
+  { metric: "Same top card for EN & HI pairs", kw: "44.4%", p2: "92.6%" },
+  { metric: "All 22 Scheduled Languages (Rank-1 / Top-3)", kw: "n/a / 9.1%", p2: "95.5% / 100%" },
   { metric: "Maharashtra (MH) state leaks", kw: "0", p2: "0" },
-  { metric: "Verified official links", kw: "n/a", p2: "100.0%" },
 ];
 
 export function BenchmarksBand({ uiLang }: BenchmarksBandProps) {
@@ -94,14 +91,14 @@ export function BenchmarksBand({ uiLang }: BenchmarksBandProps) {
                   demo examples.
                 </li>
                 <li>
-                  <strong>Offline Statutes:</strong> Param 2 embeds 3,853 Central Act sections.
+                  <strong>Offline Statutes:</strong> Param 2 embeds 3,627 chunks across 2,766 unique sections (23 active Central Acts).
                 </li>
                 <li>
                   <strong>Runtime Search:</strong> At most 1 Param 2 call per query (0 on saved
                   examples or fallback).
                 </li>
                 <li>
-                  <strong>Evaluation:</strong> Param 2 embeds 70 held-out EN/HI queries + 22 queries across all Eighth Schedule languages.
+                  <strong>Evaluation:</strong> Param 2 embeds 70 calibration queries, 25 unseen test queries, and 22 Eighth Schedule language queries.
                 </li>
               </ol>
               <p className="mt-3 text-[12px] text-fossil">

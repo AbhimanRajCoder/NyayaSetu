@@ -42,8 +42,65 @@ COVERED_TOPICS_SUMMARY = [
     "RTI & Public Services (RTI Act, 2005 — Pan-India)",
     "Family, Women & Senior Citizens (PWDVA / BNSS 144 / POSH / 1098 — Pan-India)",
     "Rent & Housing (Maharashtra Rent Control Act, 1999 — Maharashtra only)",
-    "Official Indian Central Statutes Reference (26 Bare Acts including BNS, BNSS, BSA, RERA, MVA)",
+    "Official Indian Central Statutes Reference (23 Active Acts: BNS, BNSS, BSA, RERA, MVA)",
 ]
+
+DOMAIN_ALLOWED_ACTS: dict[str, set[str]] = {
+    "wages": {
+        "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+        "Indian Contract Act, 1872",
+        "Limitation Act, 1963",
+    },
+    "consumer": {
+        "Consumer Protection Act, 2019",
+        "Indian Contract Act, 1872",
+        "Limitation Act, 1963",
+        "Arbitration and Conciliation Act, 1996",
+    },
+    "cyber": {
+        "Information Technology Act, 2000",
+        "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+        "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+        "Bharatiya Sakshya Adhiniyam, 2023 (BSA)",
+    },
+    "police": {
+        "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+        "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+        "Bharatiya Sakshya Adhiniyam, 2023 (BSA)",
+    },
+    "criminal": {
+        "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+        "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+        "Bharatiya Sakshya Adhiniyam, 2023 (BSA)",
+        "Motor Vehicles Act, 1988",
+    },
+    "cheque_money": {
+        "Negotiable Instruments Act, 1881",
+        "Indian Contract Act, 1872",
+        "Real Estate (Regulation and Development) Act, 2016 (RERA)",
+        "Banning of Unregulated Deposit Schemes Act, 2019",
+        "Limitation Act, 1963",
+        "Arbitration and Conciliation Act, 1996",
+    },
+    "rti": {"Right to Information Act, 2005"},
+    "family_women": {
+        "Protection of Women from Domestic Violence Act, 2005",
+        "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+        "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+        "Dowry Prohibition Act, 1961",
+        "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+        "POSH Act, 2013",
+        "Juvenile Justice (Care and Protection of Children) Act, 2015",
+        "Protection of Children from Sexual Offences (POCSO) Act, 2012",
+        "Hindu Marriage Act, 1955",
+        "Special Marriage Act, 1954",
+    },
+    "rent": {
+        "Transfer of Property Act, 1882",
+        "Indian Contract Act, 1872",
+        "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    },
+}
 
 _TOKEN_RE = re.compile(
     r"[\w\u0600-\u06FF\u0900-\u0DFF\u1C50-\u1C7F\uABC0-\uABFF]+", re.UNICODE
@@ -147,6 +204,7 @@ def score_statutes_against_store(
     threshold: float,
     strong_threshold: float,
     top_k: int = 3,
+    allowed_acts: set[str] | None = None,
 ) -> list[StatuteReference]:
     """Search Layer 2 Bare-Act statutory sections using the same Param 2 query vector."""
     if store.statute_vectors is None or not store.statute_meta:
@@ -157,6 +215,7 @@ def score_statutes_against_store(
         i
         for i, chunk in enumerate(store.statute_meta)
         if is_card_eligible_for_state(chunk["jurisdiction"], norm_state)
+        and (allowed_acts is None or chunk["act_name"] in allowed_acts)
     ]
     if not valid_indices:
         return []
@@ -379,6 +438,9 @@ class RetrievalService:
                 w_sit=self._settings.situation_weight,
                 w_pas=self._settings.passage_weight,
             )
+            top_category = (
+                scored[0].card.category if (scored and scored[0].score >= threshold) else None
+            )
             statute_refs = score_statutes_against_store(
                 q_vec,
                 self._store,
@@ -386,6 +448,7 @@ class RetrievalService:
                 threshold=self._settings.statute_threshold,
                 strong_threshold=self._settings.strong_threshold,
                 top_k=3,
+                allowed_acts=DOMAIN_ALLOWED_ACTS.get(top_category) if top_category else None,
             )
         else:
             scored = keyword_fallback_search(cleaned, self._store, state=norm_state)
