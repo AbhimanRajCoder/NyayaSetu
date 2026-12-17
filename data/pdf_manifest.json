@@ -1,0 +1,123 @@
+[
+  {
+    "id": "code-on-wages-2019",
+    "filename": "code_on_wages_2019.pdf",
+    "act_name": "Code on Wages, 2019",
+    "year": 2019,
+    "jurisdiction": "IN",
+    "replaces": "Payment of Wages Act, 1936; Minimum Wages Act, 1948; Payment of Bonus Act, 1965; Equal Remuneration Act, 1976",
+    "effective_from": "2025-11-21",
+    "official_url": "https://labour.gov.in/sites/default/files/the_code_on_wages_2019_no._29_of_2019.pdf",
+    "search_query": "Code on Wages, 2019"
+  },
+  {
+    "id": "cpa-2019",
+    "filename": "consumer_protection_act_2019.pdf",
+    "act_name": "Consumer Protection Act, 2019",
+    "year": 2019,
+    "jurisdiction": "IN",
+    "replaces": "Consumer Protection Act, 1986",
+    "effective_from": "2020-07-20",
+    "official_url": "https://www.indiacode.nic.in/",
+    "search_query": "Consumer Protection Act, 2019"
+  },
+  {
+    "id": "it-act-2000",
+    "filename": "it_act_2000.pdf",
+    "act_name": "Information Technology Act, 2000",
+    "year": 2000,
+    "jurisdiction": "IN",
+    "replaces": null,
+    "effective_from": "2000-10-17",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/1999/3/A2000-21.pdf",
+    "search_query": "Information Technology Act, 2000"
+  },
+  {
+    "id": "bns-2023",
+    "filename": "bns_2023.pdf",
+    "act_name": "Bharatiya Nyaya Sanhita, 2023",
+    "year": 2023,
+    "jurisdiction": "IN",
+    "replaces": "Indian Penal Code, 1860 (IPC)",
+    "effective_from": "2024-07-01",
+    "official_url": "https://www.indiacode.nic.in/handle/123456789/21011",
+    "search_query": "Bharatiya Nyaya Sanhita, 2023"
+  },
+  {
+    "id": "bnss-2023",
+    "filename": "bnss_2023.pdf",
+    "act_name": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+    "year": 2023,
+    "jurisdiction": "IN",
+    "replaces": "Code of Criminal Procedure, 1973 (CrPC)",
+    "effective_from": "2024-07-01",
+    "official_url": "https://www.indiacode.nic.in/",
+    "search_query": "Bharatiya Nagarik Suraksha Sanhita, 2023"
+  },
+  {
+    "id": "bsa-2023",
+    "filename": "bsa_2023.pdf",
+    "act_name": "Bharatiya Sakshya Adhiniyam, 2023",
+    "year": 2023,
+    "jurisdiction": "IN",
+    "replaces": "Indian Evidence Act, 1872",
+    "effective_from": "2024-07-01",
+    "official_url": "https://www.indiacode.nic.in/",
+    "search_query": "Bharatiya Sakshya Adhiniyam, 2023"
+  },
+  {
+    "id": "rti-act-2005",
+    "filename": "rti_act_2005.pdf",
+    "act_name": "Right to Information Act, 2005",
+    "year": 2005,
+    "jurisdiction": "IN",
+    "replaces": null,
+    "effective_from": "2005-10-12",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/2057/1/A2005-22.pdf",
+    "search_query": "Right to Information Act, 2005"
+  },
+  {
+    "id": "ni-act-1881",
+    "filename": "ni_act_1881.pdf",
+    "act_name": "Negotiable Instruments Act, 1881",
+    "year": 1881,
+    "jurisdiction": "IN",
+    "replaces": null,
+    "effective_from": "1882-03-01",
+    "official_url": "https://www.indiacode.nic.in/",
+    "search_query": "Negotiable Instruments Act, 1881"
+  },
+  {
+    "id": "pwdva-2005",
+    "filename": "pwdva_2005.pdf",
+    "act_name": "Protection of Women from Domestic Violence Act, 2005",
+    "year": 2005,
+    "jurisdiction": "IN",
+    "replaces": null,
+    "effective_from": "2006-10-26",
+    "official_url": "https://www.indiacode.nic.in/",
+    "search_query": "Protection of Women from Domestic Violence Act, 2005"
+  },
+  {
+    "id": "posh-act-2013",
+    "filename": "posh_act_2013.pdf",
+    "act_name": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+    "year": 2013,
+    "jurisdiction": "IN",
+    "replaces": null,
+    "effective_from": "2013-12-09",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/2104/1/A2013-14.pdf",
+    "search_query": "Sexual Harassment of Women at Workplace"
+  },
+  {
+    "id": "mrc-act-1999",
+    "filename": "maharashtra_rent_control_act_1999.pdf",
+    "act_name": "Maharashtra Rent Control Act, 1999",
+    "year": 1999,
+    "jurisdiction": "MH",
+    "replaces": null,
+    "effective_from": "2000-03-31",
+    "official_url": "https://www.indiacode.nic.in/bitstream/123456789/15817/1/maharashtra_rent_control_act.pdf",
+    "search_query": "Maharashtra Rent Control Act, 1999"
+  }
+]

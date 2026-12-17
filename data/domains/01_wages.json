@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "wage-delayed-salary",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Monthly Salary Delayed or Unpaid While Employed",
+      "hi": "नौकरी में रहते हुए वेतन में देरी या सैलरी न मिलना"
+    },
+    "situations": {
+      "en": [
+        "My employer has not paid my salary for the last two months",
+        "Company keeps delaying my monthly salary beyond the 10th of every month",
+        "I am still working at the firm but my wages are pending for 3 months",
+        "Boss says funds are tight and refuses to pay monthly salary on time",
+        "Our factory workers have not received wages for last month",
+        "Salary is stuck for 6 weeks even though I attend office daily",
+        "Contractor has not paid my weekly wages on time",
+        "Employer is holding back my monthly pay without any written reason"
+      ],
+      "hi": [
+        "मेरी कंपनी ने पिछले 3 महीने से सैलरी नहीं दी है",
+        "मालिक हर महीने वेतन देने में देरी करता है और 7 तारीख के बाद भी पैसा नहीं आता",
+        "मैं अभी भी काम कर रहा हूं लेकिन दो महीने की तनख्वाह रुकी हुई है",
+        "Mere employer ne 3 mahine se salary nahi di",
+        "company har mahine salary late deti hai aur abhi tak paisa nahi aaya",
+        "office ja raha hu par 2 month ki pagar nahi mili",
+        "thekedar ne hafte ki majdoori nahi di abhi tak",
+        "boss bolta hai baad me denge lekin salry pending hai"
+      ]
+    },
+    "source": {
+      "act": "Code on Wages, 2019",
+      "section": "Section 17(1)",
+      "passage": "The employer shall pay or cause to be paid wages to the employees, engaged on daily basis at the end of the shift, weekly basis on the last working day of the week, fortnightly basis before the end of the second day after the end of the fortnight, and monthly basis before the expiry of the seventh day of the succeeding month.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "If you are paid monthly, your employer must pay your wages before the 7th day of the next month. Weekly and daily workers have even shorter timelines. State rules and specific establishment rules may add procedural details.",
+      "hi": "यदि आपको मासिक वेतन मिलता है, तो नियोक्ता को अगले महीने की 7 तारीख से पहले वेतन देना अनिवार्य है। साप्ताहिक और दैनिक मजदूरों के लिए समयसीमा और कम है। राज्य के नियमों के अनुसार प्रक्रिया में थोड़ा अंतर हो सकता है।"
+    },
+    "limits": {
+      "en": "Provides general legal information, not legal advice. Does not calculate exact dues or confirm whether an individual qualifies as an employee under specific contracts.",
+      "hi": "यह केवल सामान्य कानूनी जानकारी है, कानूनी सलाह नहीं। यह आपके बकाया की सटीक गणना या अनुबंध की जांच नहीं करता।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Payment of Wages Act, 1936",
+      "effective_from": "2025-11-21",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The Code on Wages, 2019 is in force from 21 Nov 2025 and replaced the Payment of Wages Act, 1936 along with three other wage laws.",
+        "hi": "वेतन संहिता, 2019 (21 नवंबर 2025 से प्रभावी) ने पुराने वेतन भुगतान अधिनियम, 1936 सहित चार पुराने कानूनों की जगह ले ली है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Offer letter, appointment letter, or employment ID card",
+        "Attendance logs, work emails, or shift messages",
+        "Previous payslips and bank account statement showing missed credits",
+        "Written WhatsApp or email reminders asking for salary"
+      ],
+      "hi": [
+        "नियुक्ति पत्र (Offer/Appointment letter) या कंपनी का आईडी कार्ड",
+        "हाजिरी रजिस्टर, ईमेल या काम के व्हाट्सएप मैसेज",
+        "पिछली सैलरी स्लिप और बैंक स्टेटमेंट जिसमें वेतन न आना दिखे",
+        "वेतन मांगने के लिए भेजे गए ईमेल या व्हाट्सएप मैसेज"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a polite written demand by email or registered post stating the unpaid months and exact amount.",
+        "Keep a dated copy of your payslips and bank statement showing non-payment.",
+        "If unpaid after 7–15 days, file a wage claim online on the Samadhan portal or before the Assistant Labour Commissioner."
+      ],
+      "hi": [
+        "कंपनी/नियोक्ता को ईमेल या लिखित पत्र भेजकर बकाया महीनों और राशि की मांग करें।",
+        "पिछली सैलरी स्लिप और बैंक स्टेटमेंट की कॉपी सुरक्षित रखें।",
+        "7-15 दिन में भुगतान न होने पर श्रम आयुक्त (Labour Commissioner) या समाधान पोर्टल पर शिकायत दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Assistant Labour Commissioner / Ministry of Labour Samadhan Portal",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "सहायक श्रम आयुक्त / श्रम मंत्रालय समाधान पोर्टल",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Overdue Monthly Salary under Section 17(1), Code on Wages, 2019\n\nTo [Employer / HR Name],\n\nI, [Your Name], employed as [Designation], have not received my monthly wages for [Month(s) & Year] amounting to INR [Amount]. Under Section 17(1) of the Code on Wages, 2019, monthly wages are payable before the 7th day of the succeeding month.\n\nKindly clear the pending salary of INR [Amount] within 7 days to my bank account, failing which I will be constrained to file a claim before the Labour Authority.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: वेतन संहिता, 2019 की धारा 17(1) के अंतर्गत बकाया मासिक वेतन के भुगतान की मांग\n\nसेवा में [नियोक्ता / एचआर का नाम],\n\nमैं [आपका नाम], पद [पद का नाम], को [महीना और वर्ष] का मासिक वेतन रुपये [राशि] अभी तक प्राप्त नहीं हुआ है। वेतन संहिता, 2019 की धारा 17(1) के अनुसार मासिक वेतन अगले महीने की 7 तारीख से पहले देय है।\n\nकृपया 7 दिनों के भीतर रुपये [राशि] का भुगतान करें, अन्यथा मुझे श्रम विभाग में दावा दायर करना होगा।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    }
+  },
+  {
+    "id": "wage-final-dues",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Full and Final Settlement Not Paid After Leaving or Removal",
+      "hi": "नौकरी छोड़ने या हटाए जाने के बाद फुल एंड फाइनल (FnF) पैसा न मिलना"
+    },
+    "situations": {
+      "en": [
+        "I resigned and my company has not paid my last salary and full and final dues",
+        "Employer terminated me abruptly and refused to clear pending wages",
+        "It has been 45 days since my last working day and FnF is still unpaid",
+        "Company closed down and left workers without their final settlement",
+        "HR is delaying my final dues after I completed my notice period",
+        "I was fired last month and they are holding my last 20 days pay",
+        "Ex-employer stopped replying after I handed over laptop and resigned",
+        "Factory laid me off and did not pay final wages within two working days"
+      ],
+      "hi": [
+        "मैंने नौकरी छोड़ दी लेकिन कंपनी ने अभी तक फुल एंड फाइनल पैसा नहीं दिया",
+        "कंपनी ने मुझे निकाल दिया और आखिरी महीने की तनख्वाह रोक ली",
+        "इस्तीफा दिए दो महीने हो गए फिर भी FnF सेटलमेंट नहीं मिला",
+        "job chhodne ke baad last salary aur fnf nahi mila",
+        "company ne fire kar diya aur baki paisa nahi de rahi",
+        "notice period poora karne ke baad bhi final settlement atka hua hai",
+        "resign kiye 1 mahina ho gaya HR phone nahi utha raha",
+        "naukri se nikal diya aur aakhri dinon ki pagar rok li"
+      ]
+    },
+    "source": {
+      "act": "Code on Wages, 2019",
+      "section": "Section 17(2)",
+      "passage": "Where an employee has been removed or dismissed from service, or retrenched or has resigned from service, or became unemployed due to closure of the establishment, the wages payable to him shall be paid within two working days of his removal, dismissal, retrenchment or, as the case may be, his resignation.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "When an employee resigns, is dismissed, retrenched, or loses work due to closure, due wages must be paid within two working days. Employers cannot arbitrarily hold earned wages indefinitely as leverage after exit.",
+      "hi": "जब कोई कर्मचारी इस्तीफा देता है, उसे हटाया जाता है या संस्थान बंद होता है, तो उसका बकाया वेतन दो कार्यदिवसों (2 working days) के भीतर दिया जाना आवश्यक है। कंपनी बिना कारण अंतिम वेतन अनिश्चित समय तक नहीं रोक सकती।"
+    },
+    "limits": {
+      "en": "Provides general legal information only. Does not adjudicate disputed notice-period buyouts, asset damage claims, or non-wage bonus components.",
+      "hi": "यह केवल सामान्य कानूनी जानकारी है। यह नोटिस पीरियड विवाद या कंपनी संपत्ति के नुकसान से जुड़े दावों का फैसला नहीं करता।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Payment of Wages Act, 1936",
+      "effective_from": "2025-11-21",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Code on Wages, 2019 (in force 21 Nov 2025) replaced the Payment of Wages Act, 1936 and strictly mandates the 2-working-day exit payment rule.",
+        "hi": "वेतन संहिता, 2019 (21 नवंबर 2025 से लागू) ने 1936 के कानून की जगह ली है और नौकरी छोड़ने पर 2 कार्यदिवसों में भुगतान का नियम लागू किया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Resignation email/letter or termination letter",
+        "Asset handover / no-dues clearance email or receipt",
+        "Appointment letter and last 3 payslips",
+        "Bank statement showing non-receipt after last working day"
+      ],
+      "hi": [
+        "इस्तीफे का ईमेल/पत्र या बर्खास्तगी (Termination) पत्र",
+        "लैपटॉप/सामान वापसी और नो-ड्यूज क्लीयरेंस का सबूत",
+        "नियुक्ति पत्र और पिछली 3 सैलरी स्लिप",
+        "बैंक स्टेटमेंट जिसमें अंतिम भुगतान न आना दिखे"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Email HR and management citing your last working day and asking for your FnF statement and payment.",
+        "Attach proof of asset handover and no-dues clearance.",
+        "If unpaid, file a claim before the Labour Commissioner or on the Samadhan portal within 3 years."
+      ],
+      "hi": [
+        "एचआर और प्रबंधन को अंतिम कार्यदिवस का हवाला देते हुए FnF विवरण और भुगतान के लिए ईमेल भेजें।",
+        "सामान वापसी और नो-ड्यूज क्लीयरेंस का प्रमाण संलग्न करें।",
+        "भुगतान न मिलने पर श्रम आयुक्त या समाधान पोर्टल पर 3 वर्ष के भीतर दावा दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Assistant Labour Commissioner / Samadhan Portal",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "सहायक श्रम आयुक्त / समाधान पोर्टल",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "time_limit_note": {
+      "en": "Employer must pay within 2 working days of exit; formal claim may be filed within 3 years.",
+      "hi": "नियोक्ता को 2 कार्यदिवसों में भुगतान करना होता है; दावा दायर करने की सीमा 3 वर्ष है।"
+    },
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Full & Final Wages under Section 17(2), Code on Wages, 2019\n\nDear [Employer / HR Name],\n\nMy employment ended on [Last Working Day] and all company assets were returned on [Handover Date]. Under Section 17(2) of the Code on Wages, 2019, due wages must be paid within two working days.\n\nPlease remit my pending dues of INR [Amount] within 7 days, failing which I will initiate a claim before the Labour Authority.\n\nSincerely,\n[Your Name]\n[Date]",
+      "hi": "विषय: वेतन संहिता, 2019 की धारा 17(2) के तहत बकाया FnF वेतन की मांग\n\nप्रिय [एचआर / नियोक्ता],\n\nमेरी सेवा [अंतिम कार्यदिवस] को समाप्त हुई थी और सभी सामान जमा किए जा चुके हैं। धारा 17(2) के अनुसार बकाया वेतन 2 कार्यदिवसों में देय है।\n\nकृपया 7 दिनों के भीतर रुपये [राशि] का भुगतान करें।\n\nभवदीय,\n[आपका नाम]"
+    }
+  },
+  {
+    "id": "wage-illegal-deductions",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Illegal or Excessive Deductions from Salary",
+      "hi": "सैलरी से अवैध या मनमानी कटौती"
+    },
+    "situations": {
+      "en": [
+        "My employer cut half my salary as a random penalty without explanation",
+        "Company deducted 70 percent of my wages for an alleged mistake",
+        "Boss is cutting money from salary for uniform or electricity without agreement",
+        "HR deducted arbitrary fine without giving me any show-cause opportunity",
+        "More than 50 percent of my monthly wages was deducted by employer",
+        "Employer cut salary for customer dispute even though it was not my fault",
+        "Company is deducting training cost or security deposit illegally from monthly pay",
+        "They cut 10 days pay for taking 2 days approved sick leave"
+      ],
+      "hi": [
+        "कंपनी ने बिना किसी कारण के मेरी आधी सैलरी काट ली",
+        "मालिक ने गलती का बहाना बनाकर वेतन से 60 प्रतिशत पैसा काट लिया",
+        "बिना नोटिस या सुनवाई के सैलरी से भारी जुर्माना काटा गया है",
+        "meri salary se galat tarike se paisa kaat liya gaya hai",
+        "boss ne bina bataye half salary deduct kar li",
+        "company training bond ya fine ke naam par 50 percent se zyada katoti kar rahi hai",
+        "approved chhutti lene par bhi 10 din ki pagar kaat li",
+        "bina kisi proof ke salary me deduction laga diya"
+      ]
+    },
+    "source": {
+      "act": "Code on Wages, 2019",
+      "section": "Section 18",
+      "passage": "Notwithstanding anything contained in any other law for the time being in force, there shall be no deductions from the wages of the employee, except those as are authorised under this Code. The total amount of deductions which may be made in any wage period from the wages of an employee shall not exceed fifty per cent of such wages.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Employers can only make deductions specifically permitted by the Code (such as PF, statutory taxes, authorized absence, or approved damage/fines after due process). Even permitted deductions cannot exceed 50% of your wages in a wage period.",
+      "hi": "नियोक्ता केवल कानून में अनुमत कटौतियां (जैसे पीएफ, टैक्स, या उचित प्रक्रिया के बाद तय जुर्माना) ही कर सकता है। सभी कटौतियों को मिलाकर भी किसी वेतन अवधि में कुल वेतन के 50% से अधिक नहीं काटा जा सकता।"
+    },
+    "limits": {
+      "en": "Provides general information only. Authorized deductions for housing, advances, or proven wilful damage depend on written records.",
+      "hi": "यह केवल सामान्य जानकारी है। एडवांस, आवास या सिद्ध नुकसान की कटौती लिखित रिकॉर्ड पर निर्भर करती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Payment of Wages Act, 1936",
+      "effective_from": "2025-11-21",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Replaced Section 7 of the Payment of Wages Act, 1936 with a uniform 50% deduction cap under Section 18(3) of the Code on Wages, 2019.",
+        "hi": "वेतन संहिता, 2019 की धारा 18 ने पुराने कानून की जगह लेकर कुल कटौती की सीमा 50% तय की है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Payslip showing the exact deduction line item",
+        "Offer letter / CTC breakup and leave approval screenshots",
+        "Bank statement showing reduced net credit",
+        "Written protest or email questioning the deduction"
+      ],
+      "hi": [
+        "सैलरी स्लिप जिसमें कटौती साफ दिखाई दे रही हो",
+        "ऑफर लेटर और छुट्टी मंजूरी के स्क्रीनशॉट",
+        "कम पैसा आने का बैंक स्टेटमेंट",
+        "कटौती पर आपत्ति जताते हुए भेजा गया ईमेल"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Request a written breakdown of the deduction and the rule under which it was made.",
+        "Object in writing via email if no show-cause notice was given or if total deductions exceed 50%.",
+        "File a claim for wrongful deduction plus compensation before the Labour Authority."
+      ],
+      "hi": [
+        "कंपनी से कटौती का लिखित विवरण और उसका आधार मांगें।",
+        "यदि बिना सुनवाई या 50% से अधिक कटौती हुई है तो ईमेल पर लिखित आपत्ति दर्ज करें।",
+        "राहत न मिलने पर श्रम प्राधिकरण के समक्ष अवैध कटौती का दावा दाखिल करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Assistant Labour Commissioner / Samadhan Portal",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "सहायक श्रम आयुक्त / समाधान पोर्टल",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ]
+  },
+  {
+    "id": "wage-minimum-overtime",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Paid Below Minimum Wage or Denied Overtime Pay",
+      "hi": "न्यूनतम मजदूरी से कम वेतन या ओवरटाइम का पैसा न मिलना"
+    },
+    "situations": {
+      "en": [
+        "I work 12 hours a day in a shop and get paid less than minimum wage",
+        "Employer makes us work extra hours daily with zero overtime pay",
+        "Factory pays below the state government minimum wage rate",
+        "Security guard working 12-hour shifts without double overtime wages",
+        "My boss refuses to pay overtime rate for Sunday and holiday work",
+        "I am getting Rs 6000 per month for full-time helper work",
+        "Overtime hours are logged on biometric machine but not paid",
+        "Contractor pays lower than legal minimum wage in our state"
+      ],
+      "hi": [
+        "मुझसे रोज 12 घंटे काम कराया जाता है लेकिन न्यूनतम मजदूरी से भी कम पैसा मिलता है",
+        "कंपनी ओवरटाइम करवाती है लेकिन अतिरिक्त घंटों का पैसा नहीं देती",
+        "दुकान या फैक्ट्री में सरकार द्वारा तय न्यूनतम वेतन से कम तनख्वाह मिल रही है",
+        "12 ghante kaam karate hain par overtime ka paisa nahi milta",
+        "minimum wage se kam salary de raha hai malik",
+        "sunday aur chhutti ke din kaam karne par extra paisa nahi mila",
+        "security guard duty me double overtime nahi de rahe",
+        "majdoori sarkari rate se bahut kam mil rahi hai"
+      ]
+    },
+    "source": {
+      "act": "Code on Wages, 2019",
+      "section": "Sections 5 & 14",
+      "passage": "No employer shall pay to any employee wages less than the minimum rate of wages notified by the appropriate Government. Where an employee whose minimum rate of wages has been fixed works on any day in excess of the number of hours constituting a normal working day, the employer shall pay him for every hour or part of an hour so worked in excess, at the overtime rate which shall not be less than twice the normal rate of wages.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Every worker is legally entitled to at least the applicable government-notified minimum wage (which varies by state, skill level, and industry). Work beyond normal daily working hours attracts overtime pay at least twice the normal hourly wage.",
+      "hi": "हर कामगार को राज्य/केंद्र सरकार द्वारा तय न्यूनतम मजदूरी पाने का कानूनी अधिकार है। सामान्य कार्य घंटों से अधिक काम करने पर सामान्य दर से कम से कम दोगुनी दर (2x) से ओवरटाइम वेतन देय है।"
+    },
+    "limits": {
+      "en": "Minimum wage rates differ across states and skill categories (unskilled, semi-skilled, skilled). Always verify the current notification for your state.",
+      "hi": "न्यूनतम मजदूरी की दरें हर राज्य और कौशल श्रेणी के अनुसार अलग होती हैं; अपने राज्य की ताजा अधिसूचना जरूर जांचें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Minimum Wages Act, 1948",
+      "effective_from": "2025-11-21",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Code on Wages, 2019 replaced the Minimum Wages Act, 1948 and applies across all employments, organized and unorganized.",
+        "hi": "वेतन संहिता, 2019 ने न्यूनतम मजदूरी अधिनियम, 1948 की जगह ली है और संगठित व असंगठित दोनों क्षेत्रों पर लागू होती है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Shift roster, biometric punch log, or WhatsApp duty instructions",
+        "Bank transfers or cash vouchers showing actual wages paid",
+        "Current state minimum wage notification for your category",
+        "Co-worker witness details or ID card"
+      ],
+      "hi": [
+        "शिफ्ट चार्ट, बायोमेट्रिक लॉग या ड्यूटी के व्हाट्सएप मैसेज",
+        "बैंक ट्रांसफर या वाउचर जिसमें कम वेतन मिलना दिखे",
+        "आपके राज्य की वर्तमान न्यूनतम मजदूरी सूची",
+        "सहकर्मी का विवरण या कार्यस्थल का आईडी कार्ड"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Check the latest minimum wage notification on your State Labour Department website.",
+        "Maintain a daily diary/photo log of your shift timings and actual pay received.",
+        "File a complaint with the Labour Inspector-cum-Facilitator or on the Samadhan portal."
+      ],
+      "hi": [
+        "अपने राज्य के श्रम विभाग की वेबसाइट पर न्यूनतम मजदूरी दर जांचें।",
+        "अपनी ड्यूटी के समय और मिले हुए वेतन का दैनिक रिकॉर्ड रखें।",
+        "श्रम निरीक्षक (Inspector-cum-Facilitator) या समाधान पोर्टल पर शिकायत दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "State Labour Department / Samadhan Portal",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "राज्य श्रम विभाग / समाधान पोर्टल",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ]
+  },
+  {
+    "id": "wage-claim-limitation",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Where and How Long You Have to Claim Unpaid Wages",
+      "hi": "बकाया वेतन का दावा कहां और कितने समय में करें"
+    },
+    "situations": {
+      "en": [
+        "How do I file an official case against my employer for unpaid salary",
+        "Where do I complain if my boss is not paying my wages",
+        "My salary has been pending for 18 months can I still claim it",
+        "What is the time limit to file a wage claim in labour court",
+        "How to use Samadhan portal to recover pending salary",
+        "Can I get compensation along with my unpaid salary from employer",
+        "Is two years too late to claim old unpaid wages from my previous job",
+        "Which government office handles unpaid salary complaints in India"
+      ],
+      "hi": [
+        "बकाया सैलरी के लिए लेबर कोर्ट या सरकारी ऑफिस में शिकायत कैसे करें",
+        "पुरानी सैलरी 1 साल से बाकी है क्या अभी भी केस कर सकते हैं",
+        "वेतन का दावा करने की अधिकतम समय सीमा कितनी होती है",
+        "unpaid salary ki complaint kahan aur kaise darj kare",
+        "samadhan portal par salary claim kaise file karte hain",
+        "purani company ka 2 saal purana paisa ab mil sakta hai kya",
+        "kya unpaid salary ke sath muavza bhi milta hai",
+        "labour commissioner ke paas shikayat ka process kya hai"
+      ]
+    },
+    "source": {
+      "act": "Code on Wages, 2019",
+      "section": "Section 45(1) & 45(6)",
+      "passage": "The appropriate Government may appoint one or more authorities to hear and determine the claims which arises under the provisions of this Code. Any application before the authority may be filed within a period of three years from the date on which claims arises.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "You can file a wage claim before the notified Labour Authority (or online via the Samadhan portal) within 3 years from the date the wage became due. The authority can award both the unpaid amount and statutory compensation.",
+      "hi": "वेतन देय होने की तारीख से 3 वर्ष के भीतर आप श्रम प्राधिकरण या समाधान पोर्टल पर दावा दायर कर सकते हैं। प्राधिकरण बकाया राशि के साथ-साथ मुआवजा भी दिला सकता है।"
+    },
+    "limits": {
+      "en": "Claims older than 3 years require showing sufficient cause for delay. Central establishments (railways, banks, telecom, mines) go to the Central Labour Commissioner; others go to the State Labour Commissioner.",
+      "hi": "3 वर्ष से पुराने दावों में देरी का उचित कारण बताना होता है। केंद्रीय प्रतिष्ठानों (बैंक, रेलवे आदि) के लिए केंद्र और अन्य के लिए राज्य श्रम आयुक्त के पास जाएं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Payment of Wages Act, 1936 (Section 15 - 12 months limit)",
+      "effective_from": "2025-11-21",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The Code on Wages, 2019 increased the claim limitation period from 12 months (under the old 1936 Act) to 3 years.",
+        "hi": "वेतन संहिता, 2019 ने दावा करने की सीमा पुराने कानून के 12 महीने से बढ़ाकर 3 वर्ष कर दी है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Written calculation sheet of unpaid months and amount",
+        "Appointment letter, payslips, and bank statements",
+        "Copy of demand email or legal notice sent to employer"
+      ],
+      "hi": [
+        "बकाया महीनों और कुल राशि का लिखित हिसाब",
+        "नियुक्ति पत्र, सैलरी स्लिप और बैंक स्टेटमेंट",
+        "नियोक्ता को भेजे गए मांग पत्र या ईमेल की प्रति"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Calculate exact due dates and total unpaid salary.",
+        "Register on samadhan.labour.gov.in (for central sphere) or your state labour portal and upload supporting documents.",
+        "Attend conciliation/hearing dates or contact NALSA 15100 for free legal aid assistance."
+      ],
+      "hi": [
+        "देय तारीख और कुल बकाया राशि का हिसाब तैयार करें।",
+        "केंद्रीय क्षेत्र के लिए samadhan.labour.gov.in या अपने राज्य के श्रम पोर्टल पर आवेदन अपलोड करें।",
+        "सुनवाई में शामिल हों या निःशुल्क सहायता के लिए नालसा हेल्पलाइन 15100 पर कॉल करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Appointed Claims Authority / Labour Commissioner (Samadhan)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "श्रम आयुक्त / दावा प्राधिकरण (समाधान पोर्टल)",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ]
+  },
+  {
+    "id": "wage-equal-pay-bonus",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Unequal Pay for Same Work or Unpaid Statutory Bonus",
+      "hi": "समान काम के लिए कम वेतन (भेदभाव) या बोनस न मिलना"
+    },
+    "situations": {
+      "en": [
+        "Female workers at our workplace are paid less than men for the exact same work",
+        "Company pays male colleagues higher salary for identical role and shift",
+        "Employer refused annual statutory bonus even though our factory has 30 workers",
+        "I worked for 8 months this year and they denied me proportionate bonus",
+        "Discrimination in wages based on gender at our office",
+        "Annual Diwali bonus guaranteed under law was not paid by employer",
+        "Women workers get lower daily wage than men doing same packing work",
+        "Company excluded me from bonus calculation without valid reason"
+      ],
+      "hi": [
+        "हमारे यहां महिलाओं को पुरुषों के बराबर काम करने पर भी कम वेतन दिया जाता है",
+        "एक ही काम और पद के लिए लिंग के आधार पर कम सैलरी मिल रही है",
+        "कंपनी ने सालाना वैधानिक बोनस देने से मना कर दिया है",
+        "ek hi kaam ke liye mahilaon ko kam pagar milti hai",
+        "company ne diwali annual bonus nahi diya jabki 25 se zyada staff hai",
+        "same role me ladko ko zyada salary aur ladkiyon ko kam mil rahi hai",
+        "bonus ke layak hone par bhi malik ne bonus rok liya",
+        "factory me equal pay nahi mil raha"
+      ]
+    },
+    "source": {
+      "act": "Code on Wages, 2019",
+      "section": "Sections 3 & 26",
+      "passage": "There shall be no discrimination in an establishment or any unit thereof among employees on the ground of gender in matters relating to wages by the same employer, in respect of the same work or work of a similar nature done by any employee. Every employee receiving wages not exceeding the notified threshold who has worked at least thirty days in an accounting year shall be entitled to annual bonus.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Employers cannot pay lower wages on the basis of gender for the same or similar work. Separately, eligible employees in establishments with 20 or more workers (within notified wage ceilings) who worked at least 30 days in an accounting year are entitled to annual statutory bonus.",
+      "hi": "समान या एक जैसे काम के लिए नियोक्ता लिंग के आधार पर वेतन में भेदभाव नहीं कर सकता। इसके अलावा, योग्य प्रतिष्ठानों (20+ कर्मचारी) में तय वेतन सीमा के भीतर काम करने वाले पात्र कर्मचारियों को वार्षिक बोनस का अधिकार है।"
+    },
+    "limits": {
+      "en": "Statutory bonus eligibility depends on headcount (20+ employees), notified monthly wage ceiling, and accounting-year rules. Performance/discretionary bonuses depend on contract terms.",
+      "hi": "वैधानिक बोनस की पात्रता कर्मचारी संख्या (20+), तय मासिक वेतन सीमा और लेखा वर्ष के नियमों पर निर्भर करती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Equal Remuneration Act, 1976 & Payment of Bonus Act, 1965",
+      "effective_from": "2025-11-21",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Code on Wages, 2019 subsumed both the Equal Remuneration Act, 1976 and the Payment of Bonus Act, 1965.",
+        "hi": "वेतन संहिता, 2019 ने समान पारिश्रमिक अधिनियम, 1976 और बोनस भुगतान अधिनियम, 1965 को समाहित कर लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Payslips or salary records showing pay disparity for identical work",
+        "Job description, shift schedule, or attendance record for at least 30 days",
+        "Proof of establishment employee count (20 or more workers for bonus claims)"
+      ],
+      "hi": [
+        "समान काम के लिए वेतन अंतर दर्शाने वाली सैलरी स्लिप",
+        "कार्य विवरण, शिफ्ट शेड्यूल या कम से कम 30 दिन की उपस्थिति का रिकॉर्ड",
+        "संस्थान में 20 से अधिक कर्मचारियों के होने का प्रमाण (बोनस दावे हेतु)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Document the identical nature of work or your 30+ days of service in the accounting year.",
+        "Raise a written request with HR citing Section 3 (equal pay) or Section 26 (bonus).",
+        "File a complaint with the Labour Commissioner / Samadhan portal if unresolved."
+      ],
+      "hi": [
+        "समान कार्य या वर्ष में 30+ दिन काम करने के दस्तावेज एकत्र करें।",
+        "एचआर को धारा 3 (समान वेतन) या धारा 26 (बोनस) का हवाला देते हुए लिखित आवेदन दें।",
+        "समाधान न होने पर श्रम आयुक्त या समाधान पोर्टल पर शिकायत दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Assistant Labour Commissioner / Samadhan Portal",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "सहायक श्रम आयुक्त / समाधान पोर्टल",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ]
+  },
+  {
+    "id": "wage-pf-epf-non-deposit",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "PF Deducted From Salary But Not Deposited in EPFO",
+      "hi": "सैलरी से PF कटने के बाद भी EPFO खाते में जमा न होना"
+    },
+    "situations": {
+      "en": [
+        "Company is deducting PF on my payslip every month but EPFO passbook shows zero deposit",
+        "Employer has not deposited my provident fund contribution for several months",
+        "HR is refusing to share my UAN or blocking my PF withdrawal KYC approval",
+        "Boss deducted EPF from salary without paying it to EPFO",
+        "My EPF passbook has missing employer contributions for a year",
+        "Former company is not approving my PF transfer or exit date on UAN portal",
+        "Employer refuses to link Aadhaar or update date of exit in EPFO",
+        "PF money cut from salary slip is missing from my passbook"
+      ],
+      "hi": [
+        "मेरी सैलरी स्लिप से हर महीने पीएफ कटता है लेकिन EPFO पासबुक में पैसा जमा नहीं हुआ",
+        "कंपनी ने मेरा प्रॉविडेंट फंड कई महीनों से जमा नहीं किया है",
+        "एचआर मेरा यूएएन नंबर नहीं दे रहा और पीएफ निकासी की केवाईसी रोक रखी है",
+        "company ne salary se PF kaat liya par EPFO account me jama nahi kiya",
+        "employer PF withdrawal aur date of exit approve nahi kar raha hai",
+        "नौकरी छोड़ने के बाद कंपनी EPFO में एग्जिट डेट अपडेट नहीं कर रही",
+        "पीएफ का पैसा वेतन से कटा पर खाते में नहीं आया",
+        "meri PF passbook me pichle 6 mahine ka contribution missing hai"
+      ]
+    },
+    "source": {
+      "act": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
+      "section": "Section 14 & Para 38 EPF Scheme",
+      "passage": "The employer shall, before paying the member his wages in respect of any period, deduct his contribution from his wages and pay the same together with his own contribution to the Fund within fifteen days of the close of every month; default or non-payment after deduction constitutes criminal breach of trust.",
+      "url": "https://www.epfindia.gov.in/"
+    },
+    "plain": {
+      "en": "Deducting EPF from an employee's wages and failing to deposit it with EPFO within 15 days of month-end is both a statutory default under the EPF Act and criminal breach of trust under BNS Section 316. You can file an online grievance on EPFiGMS.",
+      "hi": "वेतन से पीएफ काटकर महीने के अंत के 15 दिनों के भीतर EPFO में जमा न करना EPF अधिनियम के तहत उल्लंघन और BNS धारा 316 के तहत अमानत में खयानत है। आप EPFiGMS पोर्टल पर ऑनलाइन शिकायत दर्ज कर सकते हैं।"
+    },
+    "limits": {
+      "en": "Applies to establishments covered under the EPF Act (generally 20+ employees or voluntarily covered). Does not compute exact interest or penal damages.",
+      "hi": "यह EPF अधिनियम के दायरे में आने वाले संस्थानों पर लागू होता है और सटीक ब्याज या जुर्माने की गणना नहीं करता।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Monthly payslips showing PF deduction lines",
+        "EPFO Member Passbook screenshot showing missing months",
+        "UAN number, offer letter, and bank salary credit statements",
+        "Emails sent to HR requesting UAN, KYC, or date-of-exit approval"
+      ],
+      "hi": [
+        "मासिक सैलरी स्लिप जिसमें पीएफ कटौती दिख रही हो",
+        "EPFO मेंबर पासबुक का स्क्रीनशॉट जिसमें बकाया महीने दिखें",
+        "UAN नंबर, अपॉइंटमेंट लेटर और बैंक स्टेटमेंट",
+        "एचआर को केवाईसी या एग्जिट डेट अपडेट के लिए भेजे गए ईमेल"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Download your EPF Member Passbook from passbook.epfindia.gov.in to confirm missing months.",
+        "Lodge a complaint on EPFiGMS (epfigms.gov.in) attaching payslips and passbook proof.",
+        "If employer deducted PF without depositing, escalate to the Regional PF Commissioner (Section 7A inquiry) or file a police complaint."
+      ],
+      "hi": [
+        "passbook.epfindia.gov.in से अपनी EPF पासबुक डाउनलोड करके बकाया महीने जांचें।",
+        "epfigms.gov.in (EPFiGMS) पर सैलरी स्लिप और पासबुक के साथ ऑनलाइन शिकायत दर्ज करें।",
+        "पीएफ काटकर जमा न करने पर क्षेत्रीय भविष्य निधि आयुक्त (RPFC) या पुलिस में शिकायत करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Employees' Provident Fund Organisation (EPFiGMS) / Regional PF Commissioner",
+        "helpline": "1800-118-005 / 15100",
+        "url": "https://epfigms.gov.in/"
+      },
+      "hi": {
+        "authority": "कर्मचारी भविष्य निधि संगठन (EPFiGMS) / क्षेत्रीय पीएफ आयुक्त",
+        "helpline": "1800-118-005 / 15100",
+        "url": "https://epfigms.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Deposit of Deducted EPF Contributions / UAN Exit Update\n\nTo [Employer / HR Name],\n\nMy monthly EPF contributions were deducted from my wages for [Month(s) & Year] under UAN [UAN Number], but the same have not been credited to my EPFO Member Passbook within the statutory 15-day period. Kindly deposit the pending dues / update my KYC or exit date within 7 days, failing which I will file a formal complaint on EPFiGMS and before the Regional PF Commissioner.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: वेतन से काटे गए EPF अंशदान को जमा करने / UAN अपडेट करने की मांग\n\nसेवा में [नियोक्ता / एचआर का नाम],\n\nमेरे UAN [UAN नंबर] के अंतर्गत [महीना व वर्ष] की सैलरी से पीएफ काटा गया, लेकिन अभी तक EPFO पासबुक में जमा नहीं हुआ है। कृपया 7 दिनों के भीतर बकाया राशि जमा करें / एग्जिट डेट अपडेट करें, अन्यथा मैं EPFiGMS और क्षेत्रीय पीएफ आयुक्त के समक्ष शिकायत दर्ज करूंगा।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 3.0
+  },
+  {
+    "id": "wage-gratuity-denial",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Gratuity Denied After 5 Years (or 4 Years 240 Days) Service",
+      "hi": "5 वर्ष (या 4 वर्ष 240 दिन) सेवा के बाद ग्रेच्युटी न मिलना"
+    },
+    "situations": {
+      "en": [
+        "Company is refusing to pay gratuity after I worked there for over 5 years",
+        "I worked 4 years and 8 months and employer says I am not eligible for gratuity",
+        "Employer has not paid my gratuity within 30 days of resignation",
+        "HR says resignation disqualifies me from gratuity payout",
+        "Company did not pay gratuity on retirement or resignation after 6 years",
+        "Employer is delaying gratuity payment for months after leaving job",
+        "Boss claims only terminated staff get gratuity, not people who resign",
+        "Gratuity amount calculated by employer is far lower than statutory formula"
+      ],
+      "hi": [
+        "मैंने कंपनी में 5 साल से ज्यादा काम किया फिर भी ग्रेच्युटी देने से मना कर रहे हैं",
+        "मेरी नौकरी को 4 साल 8 महीने हुए हैं और कंपनी ग्रेच्युटी नहीं दे रही",
+        "इस्तीफा देने के 30 दिन बाद भी कंपनी ने ग्रेच्युटी का भुगतान नहीं किया",
+        "5 saal kaam karne ke baad bhi company gratuity nahi de rahi hai",
+        "HR bol raha hai resignation par gratuity nahi milti",
+        "रिटायरमेंट या नौकरी छोड़ने के महीनों बाद भी ग्रेच्युटी अटका रखी है",
+        "कंपनी ने ग्रेच्युटी का हिसाब बहुत कम लगाया है",
+        "4 years 240 days service poori hone par bhi gratuity refuse kar rahe hain"
+      ]
+    },
+    "source": {
+      "act": "Payment of Gratuity Act, 1972",
+      "section": "Sections 4 & 7",
+      "passage": "Gratuity shall be payable to an employee on the termination of his employment after he has rendered continuous service for not less than five years, on superannuation, retirement or resignation. The employer shall arrange to pay the amount of gratuity within thirty days from the date it becomes payable.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "If your establishment had 10 or more employees and you completed 5 years of continuous service (courts also treat 4 years + 240 days in the 5th year as continuous service under Section 2A), gratuity is payable even on resignation within 30 days, with interest on delay.",
+      "hi": "यदि संस्थान में 10 या अधिक कर्मचारी रहे हैं और आपने 5 वर्ष की निरंतर सेवा पूरी की है (धारा 2A के तहत 5वें वर्ष में 240 दिन पूरे होने पर भी पात्रता मानी जाती है), तो इस्तीफे पर भी 30 दिनों के भीतर ग्रेच्युटी मिलनी चाहिए, अन्यथा ब्याज सहित भुगतान देय होता है।"
+    },
+    "limits": {
+      "en": "Applies to establishments with 10+ employees; forfeiture is restricted to specific misconduct cases under Section 4(6). Does not compute exact last-drawn wage formula.",
+      "hi": "यह 10 या अधिक कर्मचारियों वाले संस्थानों पर लागू होता है और सटीक राशि की गणना नहीं करता।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Appointment letter and relieving/experience letter showing joining and exit dates",
+        "Last 3 months' payslips showing Basic + Dearness Allowance",
+        "Form I (written application for gratuity) with email or post proof",
+        "Resignation acceptance and 30-day non-payment bank statement"
+      ],
+      "hi": [
+        "जॉइनिंग और रिलीविंग लेटर जिसमें कार्यकाल की तारीखें हों",
+        "अंतिम 3 महीनों की सैलरी स्लिप (Basic + DA)",
+        "ग्रेच्युटी आवेदन (Form I) और भेजने का ईमेल/डाक प्रमाण",
+        "इस्तीफा स्वीकृति और भुगतान न होने का बैंक स्टेटमेंट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Submit Form I in writing to your employer by email and registered post within 30 days of exit.",
+        "Wait 30 days; if unpaid or disputed, apply in Form N before the Controlling Authority (Assistant Labour Commissioner).",
+        "Claim simple interest on delayed gratuity under Section 7(3A)."
+      ],
+      "hi": [
+        "नौकरी छोड़ने के बाद लिखित रूप में (Form I) नियोक्ता को ईमेल/पंजीकृत डाक से ग्रेच्युटी मांग भेजें।",
+        "30 दिन में भुगतान न होने पर नियंत्रक प्राधिकारी (सहायक श्रम आयुक्त) के समक्ष Form N दायर करें।",
+        "धारा 7(3A) के अंतर्गत देरी पर ब्याज की मांग भी करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Controlling Authority under Payment of Gratuity Act (Assistant Labour Commissioner) / Samadhan",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "नियंत्रक प्राधिकारी (सहायक श्रम आयुक्त) / समाधान पोर्टल",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "left_or_removed",
+      "still_employed"
+    ],
+    "notice_template": {
+      "en": "Subject: Application (Form I Notice) for Payment of Gratuity under Section 7, Payment of Gratuity Act, 1972\n\nTo [Employer / HR Name],\n\nI, [Your Name], joined on [Joining Date] and separated on [Exit Date] after completing [Years] years of continuous service. My last drawn Basic + DA was INR [Amount]. Kindly arrange payment of my statutory gratuity within 30 days along with applicable interest for any delay under Section 7(3A).\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: ग्रेच्युटी भुगतान अधिनियम, 1972 की धारा 7 के तहत ग्रेच्युटी भुगतान की मांग\n\nसेवा में [नियोक्ता / एचआर का नाम],\n\nमैं [आपका नाम], दिनांक [जॉइनिंग तारीख] से [छोड़ने की तारीख] तक निरंतर सेवा में रहा/रही हूं। मेरा अंतिम Basic + DA रुपये [राशि] था। कृपया 30 दिनों के भीतर मेरी वैधानिक ग्रेच्युटी का भुगतान करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 1.0,
+    "time_limit_note": {
+      "en": "Apply in Form I within 30 days; Form N claim before Controlling Authority ordinarily within 90 days of dispute (delay condonable).",
+      "hi": "30 दिनों में Form I भेजें और विवाद पर 90 दिनों के भीतर Form N दायर करें।"
+    }
+  },
+  {
+    "id": "wage-maternity-benefit-termination",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Fired While Pregnant or Denied 26-Week Paid Maternity Leave",
+      "hi": "गर्भावस्था के दौरान नौकरी से निकालना या 26 सप्ताह का मातृत्व अवकाश रोकना"
+    },
+    "situations": {
+      "en": [
+        "Company fired me as soon as I informed HR about my pregnancy",
+        "Employer is forcing me to resign instead of giving paid maternity leave",
+        "HR says my firm only gives 12 weeks unpaid leave instead of 26 weeks paid maternity leave",
+        "Boss terminated my contract during maternity leave period",
+        "Employer refused maternity benefit salary and medical bonus",
+        "Company demoted or cut my salary after I applied for maternity leave",
+        "HR claims probation employees cannot get maternity leave",
+        "Pregnant woman dismissed after submitting medical certificate"
+      ],
+      "hi": [
+        "प्रेग्नेंसी की जानकारी देने पर कंपनी ने मुझे नौकरी से निकाल दिया",
+        "एचआर पेड मैटरनिटी लीव देने के बजाय इस्तीफा देने का दबाव बना रहा है",
+        "कंपनी 26 हफ्ते के पेड मातृत्व अवकाश से मना कर रही है",
+        "pregnancy batane par company ne mujhe fire kar diya",
+        "maternity leave ke dauran HR ne salary rok di ya terminate kar diya",
+        "मातृत्व अवकाश मांगने पर मेरा वेतन काट दिया या पद घटा दिया",
+        "प्रसूति अवकाश के दौरान महिला कर्मचारी को नौकरी से हटाना",
+        "company 26 week paid maternity leave dene se inkaar kar rahi hai"
+      ]
+    },
+    "source": {
+      "act": "Maternity Benefit Act, 1961 (as amended 2017)",
+      "section": "Sections 5 & 12",
+      "passage": "Every woman who has worked in an establishment for at least eighty days in the twelve months immediately preceding the expected delivery date is entitled to 26 weeks of paid maternity benefit; when a woman absents herself in accordance with the Act, it shall be unlawful for her employer to discharge or dismiss her during or on account of such absence.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Women employees who worked at least 80 days in the preceding 12 months at an eligible establishment (10+ employees) are entitled to 26 weeks paid maternity leave (12 weeks for a third or subsequent child). Dismissal or adverse service changes during pregnancy/leave are illegal under Section 12.",
+      "hi": "पिछले 12 महीनों में कम से कम 80 दिन काम करने वाली महिला कर्मचारी (10+ कर्मचारियों वाले संस्थान में) 26 सप्ताह के सवेतन मातृत्व अवकाश की हकदार हैं। धारा 12 के तहत गर्भावस्था या मातृत्व अवकाश के कारण नौकरी से निकालना गैरकानूनी है।"
+    },
+    "limits": {
+      "en": "Applies to establishments covered under the Maternity Benefit Act (10+ employees) or ESIC-covered establishments. Does not adjudicate disputed misconduct grounds.",
+      "hi": "यह 10+ कर्मचारियों वाले संस्थानों या ESIC दायरे में लागू होता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Offer letter, appointment proof, and 80+ days attendance or payslips",
+        "Doctor's certificate / expected delivery date note submitted to HR",
+        "Written maternity leave email and any termination/forced-resignation message",
+        "Bank statements showing non-payment of maternity salary"
+      ],
+      "hi": [
+        "नियुक्ति पत्र और पिछले 80+ दिनों की हाजिरी या सैलरी स्लिप",
+        "डॉक्टर का प्रमाण पत्र / डिलीवरी की संभावित तिथि का नोट",
+        "मातृत्व अवकाश का ईमेल और नौकरी से निकालने या दबाव का मैसेज",
+        "मातृत्व वेतन न आने का बैंक स्टेटमेंट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a formal written notice citing Sections 5 and 12 of the Maternity Benefit Act via email; do not sign a forced resignation.",
+        "File a complaint before the Inspector appointed under the Maternity Benefit Act / Labour Commissioner and on SHe-Box or NCW if harassed.",
+        "If covered under ESIC, check ESIC maternity benefit claim status at esic.gov.in."
+      ],
+      "hi": [
+        "धारा 5 व 12 का हवाला देते हुए ईमेल से लिखित मांग भेजें और दबाव में इस्तीफा न दें।",
+        "श्रम आयुक्त / मातृत्व लाभ निरीक्षक तथा राष्ट्रीय महिला आयोग (NCW) में शिकायत दर्ज करें।",
+        "यदि ESIC लागू है, तो esic.gov.in पर मातृत्व लाभ क्लेम जांचें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Labour Commissioner / Maternity Benefit Inspector / NCW (7827170170)",
+        "helpline": "181 / 7827170170 / 15100",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "श्रम आयुक्त / मातृत्व लाभ निरीक्षक / राष्ट्रीय महिला आयोग (7827170170)",
+        "helpline": "181 / 7827170170 / 15100",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "still_employed",
+      "left_or_removed"
+    ],
+    "notice_template": {
+      "en": "Subject: Unlawful Dismissal / Denial of Paid Maternity Benefit under Sections 5 & 12, Maternity Benefit Act, 1961\n\nTo [Employer / HR Name],\n\nI have worked for more than 80 days in the preceding 12 months and duly notified the company of my pregnancy/maternity leave. Under Section 12 of the Maternity Benefit Act, 1961, dismissal or discharge on account of pregnancy or maternity absence is unlawful, and Section 5 entitles me to 26 weeks of paid maternity benefit. Kindly revoke the termination and release due benefits within 7 days.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: मातृत्व लाभ अधिनियम, 1961 की धारा 5 व 12 के तहत अवैध बर्खास्तगी / सवेतन अवकाश की मांग\n\nसेवा में [नियोक्ता / एचआर का नाम],\n\nमैंने पिछले 12 महीनों में 80 से अधिक दिन कार्य किया है और गर्भावस्था की सूचना दी थी। धारा 12 के अनुसार इस आधार पर नौकरी से निकालना अवैध है और धारा 5 के तहत मुझे 26 सप्ताह का सवेतन मातृत्व अवकाश देय है। कृपया 7 दिनों में निर्णय वापस लें व भुगतान जारी करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 1.0
+  },
+  {
+    "id": "wage-wrongful-termination-retrenchment",
+    "category": "wages",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Sudden Firing Without Notice Pay or Forced Resignation",
+      "hi": "बिना नोटिस वेतन के अचानक नौकरी से निकालना या जबरन इस्तीफा लेना"
+    },
+    "situations": {
+      "en": [
+        "Company fired me overnight without giving 1 month notice or notice pay",
+        "HR locked me into a room and forced me to sign a resignation email",
+        "Employer terminated me after 2 years without retrenchment compensation",
+        "Boss fired me verbally on WhatsApp and refused notice period salary",
+        "Company laid off staff without notice pay or written termination letter",
+        "HR says if I don't resign today they will ruin my relieving letter",
+        "Terminated abruptly without any disciplinary inquiry or notice",
+        "Employer removed me in layoff and refuses notice pay compensation"
+      ],
+      "hi": [
+        "कंपनी ने बिना एक महीने का नोटिस या नोटिस पे दिए अचानक नौकरी से निकाल दिया",
+        "एचआर ने दबाव डालकर जबरन इस्तीफा लिखवा लिया",
+        "बिना किसी जांच या कारण के अचानक व्हाट्सएप पर नौकरी से हटा दिया",
+        "company ne bina notice pay diye overnight terminate kar diya",
+        "HR bol raha hai resign karo warna relieving letter kharab kar denge",
+        "लेऑफ में बिना छंटनी मुआवजे और नोटिस सैलरी के बाहर कर दिया",
+        "दो साल काम करने के बाद बिना नोटिस वेतन के हटाया गया",
+        "forced resignation ke baad company notice pay dene se mana kar rahi hai"
+      ]
+    },
+    "source": {
+      "act": "Industrial Disputes Act, 1947 (Sec 25F) & State Shops & Establishments Acts",
+      "section": "Section 25F / Contract Notice Clause",
+      "passage": "No workman employed in any industry who has been in continuous service for not less than one year shall be retrenched by that employer until the workman has been given one month's notice in writing or wages in lieu of such notice, and retrenchment compensation equivalent to fifteen days' average pay for every completed year of continuous service.",
+      "url": "https://samadhan.labour.gov.in/"
+    },
+    "plain": {
+      "en": "Whether you are protected as a 'workman' under Section 25F of the Industrial Disputes Act (1+ year continuous service -> 1 month notice/pay + 15 days pay per year) or governed by your State Shops & Establishments Act and appointment contract, sudden firing without contractual/statutory notice pay or coerced resignation can be challenged before the Labour Commissioner.",
+      "hi": "यदि आपने 1+ वर्ष निरंतर कार्य किया है (Industrial Disputes Act धारा 25F) या राज्य के Shops & Establishments कानून के अंतर्गत आते हैं, तो बिना नोटिस अवधि के वेतन या जबरन इस्तीफे के खिलाफ श्रम आयुक्त या सिविल न्यायालय में दावा किया जा सकता है।"
+    },
+    "limits": {
+      "en": "Statutory 'workman' classification depends on actual job duties rather than designation alone; this tool does not evaluate individual contract clauses or misconduct inquiries.",
+      "hi": "कर्मचारी श्रेणी ('workman') वास्तविक कार्य की प्रकृति पर निर्भर करती है; यह अनुबंध की जांच नहीं करता।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Offer/appointment letter showing notice period and termination clauses",
+        "Emails, WhatsApp messages, or recordings showing coercion or sudden removal",
+        "Last 3 payslips, relieving status, and company laptop handover proof",
+        "Immediate protest email stating resignation was coerced (if forced to sign)"
+      ],
+      "hi": [
+        "नियुक्ति पत्र जिसमें नोटिस अवधि और सेवा शर्तें लिखी हों",
+        "जबरन इस्तीफे या अचानक हटाने के ईमेल/व्हाट्सएप सबूत",
+        "अंतिम 3 महीनों की सैलरी स्लिप और काम के प्रमाण",
+        "यदि दबाव में इस्तीफा लिया गया तो तुरंत भेजा गया विरोध ईमेल"
+      ]
+    },
+    "steps": {
+      "en": [
+        "If forced to resign, send an immediate email on the same day stating the resignation was obtained under coercion.",
+        "Demand unpaid notice pay, earned leave encashment, and statutory retrenchment/dues in writing.",
+        "File a conciliation/industrial dispute or Shops & Establishments claim on samadhan.labour.gov.in or before the Labour Commissioner."
+      ],
+      "hi": [
+        "यदि जबरन इस्तीफा लिया गया है, तो उसी दिन ईमेल भेजकर लिखें कि इस्तीफा दबाव में लिया गया था।",
+        "लिखित में बकाया नोटिस वेतन, अर्जित अवकाश और वैधानिक मुआवजे की मांग करें।",
+        "samadhan.labour.gov.in या स्थानीय श्रम आयुक्त के समक्ष शिकायत दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Assistant Labour Commissioner / Labour Court / Samadhan Portal",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      },
+      "hi": {
+        "authority": "सहायक श्रम आयुक्त / श्रम न्यायालय / समाधान पोर्टल",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhan.labour.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "left_or_removed",
+      "still_employed"
+    ],
+    "notice_template": {
+      "en": "Subject: Protest Against Unlawful Termination / Claim for Notice Pay and Statutory Compensation\n\nTo [Employer / HR Name],\n\nMy services were abruptly terminated on [Date] without the mandatory notice / notice pay and without following due procedure [or: my resignation dated [Date] was obtained under coercion]. Kindly release my notice pay of INR [Amount], pending wages, and relieving letter within 7 days, failing which I will initiate proceedings before the Labour Commissioner.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: अवैध बर्खास्तगी का विरोध व नोटिस वेतन / मुआवजे की मांग\n\nसेवा में [नियोक्ता / एचआर का नाम],\n\nदिनांक [तारीख] को बिना अनिवार्य नोटिस वेतन या वैधानिक प्रक्रिया के मेरी सेवाएं समाप्त कर दी गईं [अथवा दबाव में इस्तीफा लिया गया]। कृपया 7 दिनों के भीतर नोटिस वेतन रुपये [राशि] व सभी बकाया राशि जारी करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 3.0
+  }
+]

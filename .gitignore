@@ -1,0 +1,36 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Runtime logs & anonymous feedback store
+*.log
+data/feedback.jsonl
+data/external/
+data/pdfs/
+data/*_ckpt*.npz
+data/*_tmp*.npz
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+*.tsbuildinfo

@@ -1,0 +1,991 @@
+[
+  {
+    "id": "consumer-non-delivery",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Paid Online or in Store, Product or Service Never Delivered",
+      "hi": "पैसे देने के बाद भी सामान या सेवा की डिलीवरी न मिलना"
+    },
+    "situations": {
+      "en": [
+        "I paid in advance for a phone online and it was never delivered",
+        "Seller took full payment via UPI and stopped responding without shipping the order",
+        "E-commerce site marked order delivered when I never received the parcel",
+        "Paid booking amount for furniture three months ago and shop has not delivered",
+        "Courier lost my prepaid order and company refuses to resend or refund",
+        "Ordered laptop online, delivery date passed 3 weeks ago and still nothing",
+        "Paid for home appliance installation and technician never came",
+        "Online store took money for order and cancelled nothing while keeping cash"
+      ],
+      "hi": [
+        "ऑनलाइन सामान के पैसे दे दिए लेकिन डिलीवरी अभी तक नहीं आई",
+        "ऐप पर ऑर्डर डिलीवर दिखा रहा है जबकि मुझे पार्सल मिला ही नहीं",
+        "दुकानदार ने एडवांस पैसे ले लिए और दो महीने से सामान नहीं भेज रहा",
+        "online order ke paise kat gaye par saman deliver nahi hua",
+        "shopping app ne delivered dikha diya par parcel nahi mila",
+        "advance payment karne ke baad seller phone nahi utha raha",
+        "furniture shop ne booking ke paise le liye par delivery nahi di",
+        "prepaid order 1 mahine se latka hua hai"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection Act, 2019",
+      "section": "Sections 2(11) & 35",
+      "passage": "Deficiency means any fault, imperfection, shortcoming or inadequacy in the quality, nature and manner of performance which is required to be maintained by or under any law or undertaken to be performed by a person in pursuance of a contract. A complaint may be filed before a District Commission by the consumer to whom goods are sold or delivered or agreed to be sold or delivered.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Accepting payment and failing to deliver promised goods or services is a clear deficiency in service and unfair trade practice. You can demand delivery or a full refund plus compensation through the National Consumer Helpline or e-Jagriti.",
+      "hi": "पूरा या अग्रिम भुगतान लेने के बाद तय समय में सामान या सेवा न देना 'सेवा में कमी' (Deficiency in Service) है। आप राष्ट्रीय उपभोक्ता हेल्पलाइन (1915) या ई-जागृति पोर्टल से डिलीवरी या पूरा रिफंड और मुआवजा मांग सकते हैं।"
+    },
+    "limits": {
+      "en": "Applies to consumers buying goods/services for personal use (not purely commercial resale). If the seller is a fraudulent scam site rather than a real merchant, also report to cybercrime 1930.",
+      "hi": "यह व्यक्तिगत उपयोग के खरीदारों पर लागू होता है। यदि वेबसाइट पूरी तरह फर्जी या ठग है, तो 1930 साइबर क्राइम पर भी रिपोर्ट करें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Consumer Protection Act, 2019 replaced the 1986 Act and allows filing from where the complainant resides.",
+        "hi": "उपभोक्ता संरक्षण अधिनियम, 2019 ने 1986 के कानून की जगह ली है और अब आप अपने निवास स्थान से भी शिकायत दर्ज कर सकते हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Order invoice, receipt, or booking slip",
+        "UPI / card / bank transaction ID and payment screenshot",
+        "Tracking status screenshots and support chat/email transcripts"
+      ],
+      "hi": [
+        "ऑर्डर इनवॉइस, बिल या बुकिंग रसीद",
+        "यूपीआई/कार्ड भुगतान का ट्रांजैक्शन आईडी और स्क्रीनशॉट",
+        "डिलीवरी ट्रैकिंग और कस्टमर केयर चैट/ईमेल के स्क्रीनशॉट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a formal grievance email to the seller/platform's Grievance Officer demanding delivery or refund within 7 days.",
+        "Lodge a free pre-litigation complaint on 1915 or consumerhelpline.gov.in (NCH).",
+        "If unresolved, file a consumer complaint online on e-Jagriti within 2 years."
+      ],
+      "hi": [
+        "विक्रेता या प्लेटफॉर्म के शिकायत अधिकारी (Grievance Officer) को 7 दिन में रिफंड या डिलीवरी के लिए ईमेल करें।",
+        "1915 पर कॉल करके या consumerhelpline.gov.in पर मुफ्त शिकायत दर्ज करें।",
+        "समाधान न होने पर 2 वर्ष के भीतर ई-जागृति (e-Jagriti) पोर्टल पर केस दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Consumer Helpline (NCH) / District Consumer Commission (e-Jagriti)",
+        "helpline": "1915 (National Consumer Helpline)",
+        "url": "https://consumerhelpline.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय उपभोक्ता हेल्पलाइन / जिला उपभोक्ता आयोग (ई-जागृति)",
+        "helpline": "1915 (राष्ट्रीय उपभोक्ता हेल्पलाइन)",
+        "url": "https://consumerhelpline.gov.in/"
+      }
+    },
+    "time_limit_years": 2.0,
+    "clarify_chips": [
+      "consumer_paid_undelivered",
+      "consumer_defective_refund"
+    ]
+  },
+  {
+    "id": "consumer-defective-goods",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Defective or Broken Product Sold and Replacement Refused",
+      "hi": "खराब या टूटा हुआ सामान मिलना और बदलने से मना करना"
+    },
+    "situations": {
+      "en": [
+        "I bought a smartphone online and it arrived broken, seller refuses replacement",
+        "New washing machine stopped working within two weeks and company won't repair",
+        "Local electronics shop sold me a defective AC and says no return no exchange",
+        "Ordered shoes and got damaged wrong item, app closed my return ticket",
+        "New vehicle has a recurring manufacturing defect and dealer ignores service",
+        "Expired or adulterated food packet sold by supermarket",
+        "Seller sent used refurbished laptop instead of brand new item",
+        "Warranty is valid but service centre refuses to fix the defective TV"
+      ],
+      "hi": [
+        "नया फोन खरीदा था लेकिन खराब निकला और कंपनी बदलने से मना कर रही है",
+        "दुकानदार ने टूटा या पुराना सामान दे दिया और अब वापस नहीं ले रहा",
+        "वॉरंटी में होने के बावजूद सर्विस सेंटर खराब टीवी ठीक नहीं कर रहा",
+        "naya fridge kharida tha 10 din me kharab ho gaya aur replace nahi kar rahe",
+        "online broken item aaya aur return request reject kar di",
+        "dukan wale ne defective saman becha aur bill pe no return likh diya",
+        "warranty ke andar bhi service center repair se mana kar raha hai",
+        "galat aur kharab product bhej diya hai"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection Act, 2019",
+      "section": "Sections 2(10), 2(47) & 84",
+      "passage": "Defect means any fault, imperfection or shortcoming in the quality, quantity, potency, purity or standard which is required to be maintained by or under any law or contract. A product manufacturer or seller shall be liable in a product liability action for harm caused by a defective product or failure to conform to express warranty.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Selling defective goods or refusing to honour a valid warranty or return for damaged goods is actionable under the Consumer Protection Act, 2019. Blank 'no return / no refund' printed on a bill does not override your statutory right against defective goods.",
+      "hi": "खराब सामान बेचना या वैध वॉरंटी/मरम्मत से इनकार करना उपभोक्ता कानून के तहत दंडनीय है। बिल पर 'नो रिटर्न/नो रिफंड' लिखकर कोई दुकानदार खराब सामान की जिम्मेदारी से नहीं बच सकता।"
+    },
+    "limits": {
+      "en": "Physical damage caused by customer misuse after delivery is generally excluded from warranty. Unbox videos and timely complaints strengthen your claim.",
+      "hi": "ग्राहक द्वारा उपयोग में टूट-फूट वॉरंटी में शामिल नहीं होती। अनबॉक्सिंग वीडियो और तुरंत की गई शिकायत दावा मजबूत करती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Consumer Protection Act, 2019 introduced dedicated Product Liability provisions (Chapter VI) against manufacturers, service providers, and sellers.",
+        "hi": "2019 के नए कानून में निर्माता और विक्रेता दोनों के लिए 'प्रोडक्ट लायबिलिटी' (Product Liability) के सख्त नियम जोड़े गए हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Tax invoice/bill and warranty card",
+        "Unboxing video or clear dated photos/videos showing the defect",
+        "Service centre job sheets and email/ticket rejection messages"
+      ],
+      "hi": [
+        "खरीद का पक्का बिल और वॉरंटी कार्ड",
+        "खराबी दिखाने वाले अनबॉक्सिंग वीडियो या फोटो",
+        "सर्विस सेंटर की जॉब शीट और शिकायत अस्वीकार करने वाले मैसेज"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Report the defect immediately via email/app and keep the ticket number.",
+        "Write to the brand's Grievance Officer asking for repair, replacement, or full refund.",
+        "Register the dispute on NCH (1915) and escalate to e-Jagriti if unresolved."
+      ],
+      "hi": [
+        "खराबी की सूचना तुरंत ईमेल/ऐप से दें और टिकट नंबर संभाल कर रखें।",
+        "ब्रांड के शिकायत अधिकारी को रिपेयर, रिप्लेसमेंट या रिफंड के लिए लिखें।",
+        "1915 (NCH) पर शिकायत करें और हल न होने पर ई-जागृति पर मामला दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Consumer Helpline (NCH) / District Consumer Commission (e-Jagriti)",
+        "helpline": "1915",
+        "url": "https://e-jagriti.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय उपभोक्ता हेल्पलाइन / जिला उपभोक्ता आयोग (ई-जागृति)",
+        "helpline": "1915",
+        "url": "https://e-jagriti.gov.in/"
+      }
+    },
+    "time_limit_years": 2.0,
+    "clarify_chips": [
+      "consumer_paid_undelivered",
+      "consumer_defective_refund"
+    ]
+  },
+  {
+    "id": "consumer-refund-refused",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Refund Refused After Valid Cancellation or Unfair Terms",
+      "hi": "सही कैंसिलेशन के बाद भी रिफंड देने से मना करना"
+    },
+    "situations": {
+      "en": [
+        "Airline cancelled my flight and refuses to refund money to my bank account",
+        "Coaching institute took full annual fees and refuses proportionate refund when I left",
+        "Hotel cancelled my booking at last minute and won't return advance amount",
+        "App refunded only store wallet credit instead of actual bank refund for out-of-stock item",
+        "Gym took 1-year fee and closed down without refunding remaining months",
+        "Travel agent kept entire package fee after tour was cancelled",
+        "Returned item within 7-day policy and company still hasn't refunded after 40 days",
+        "Seller forced me into an unfair contract with zero refund even when they cancel"
+      ],
+      "hi": [
+        "फ्लाइट या टिकट रद्द होने के बाद भी कंपनी पैसे वापस नहीं कर रही",
+        "कोचिंग संस्थान ने पूरे साल की फीस ले ली और अब छोड़ने पर रिफंड नहीं दे रहा",
+        "सामान वापस कर दिया फिर भी एक महीने से रिफंड खाते में नहीं आया",
+        "item return kiye 1 mahina ho gaya par refund nahi aaya",
+        "coaching wale fees refund karne se mana kar rahe hain",
+        "flight cancel hui par airline bank me refund nahi de rahi",
+        "app ne order cancel kiya aur paise wallet me daal diye bank me nahi",
+        "booking cancel karne ke baad advance wapas nahi mil raha"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection Act, 2019",
+      "section": "Sections 2(46) & 2(47)",
+      "passage": "Unfair contract means a contract between a manufacturer or trader or service provider and a consumer having such terms which cause significant change in the rights of such consumer, including imposing any penalty on the consumer for the breach of contract thereof which is wholly disproportionate to the loss occurred, or refusing to accept early repayment of debts, or any condition that entitles a party to terminate the contract unilaterally without reasonable cause. Refusing to refund consideration for goods/services not provided constitutes an unfair trade practice.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Forcing one-sided 'no refund' terms when the business itself cancels or fails to deliver, or withholding legitimate refunds beyond reasonable timelines, qualifies as an unfair contract / unfair trade practice. You can claim the refund plus interest and compensation.",
+      "hi": "जब सेवा प्रदाता खुद बुकिंग रद्द करे या सेवा न दे पाए, या वैध वापसी के बाद भी रिफंड रोके, तो यह 'अनुचित व्यापार व्यवहार' (Unfair Trade Practice) है। आप ब्याज और मुआवजे सहित रिफंड मांग सकते हैं।"
+    },
+    "limits": {
+      "en": "Legitimate cancellation charges disclosed clearly before purchase may apply if you cancelled voluntarily, unless disproportionate or prohibited by sectoral rules (e.g., DGCA/UGC guidelines).",
+      "hi": "यदि आपने स्वेच्छा से बुकिंग रद्द की है, तो पहले से बताए गए उचित कैंसिलेशन चार्ज लागू हो सकते हैं (बशर्ते वे अनुचित न हों)।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The 2019 Act explicitly added 'Unfair Contract' (Section 2(46)) so one-sided forfeiture clauses can be struck down.",
+        "hi": "2019 के अधिनियम में 'अनुचित अनुबंध' (Unfair Contract) की नई धारा जोड़ी गई है, जिससे एकतरफा शर्तें रद्द की जा सकती हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Payment receipt and original booking/terms screenshot",
+        "Cancellation confirmation or pickup receipt from courier",
+        "Written refund requests and customer support replies"
+      ],
+      "hi": [
+        "भुगतान की रसीद और बुकिंग/नियमों का स्क्रीनशॉट",
+        "कैंसिलेशन कन्फर्मेशन या कूरियर पिकअप की रसीद",
+        "रिफंड के लिए किए गए ईमेल या चैट के प्रमाण"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a formal refund demand email with transaction ID and bank details.",
+        "If paid by credit/debit card, also request a bank chargeback dispute concurrently.",
+        "File a complaint on 1915 (NCH) and proceed to e-Jagriti if unpaid."
+      ],
+      "hi": [
+        "ट्रांजैक्शन आईडी के साथ रिफंड की मांग करते हुए औपचारिक ईमेल भेजें।",
+        "यदि कार्ड से भुगतान किया था तो बैंक में 'चार्जबैक' (Chargeback) के लिए भी आवेदन करें।",
+        "1915 (NCH) पर शिकायत करें और रिफंड न मिलने पर ई-जागृति पर केस फाइल करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Consumer Helpline / e-Jagriti Consumer Commission",
+        "helpline": "1915",
+        "url": "https://consumerhelpline.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय उपभोक्ता हेल्पलाइन / ई-जागृति उपभोक्ता आयोग",
+        "helpline": "1915",
+        "url": "https://consumerhelpline.gov.in/"
+      }
+    },
+    "time_limit_years": 2.0,
+    "clarify_chips": [
+      "consumer_paid_undelivered",
+      "consumer_defective_refund"
+    ]
+  },
+  {
+    "id": "consumer-service-deficiency",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Deficiency in Service, Hidden Charges, or Poor Workmanship",
+      "hi": "सेवा में भारी कमी, छिपे हुए चार्ज या खराब सर्विस"
+    },
+    "situations": {
+      "en": [
+        "Packers and movers damaged all my furniture and refuse compensation",
+        "Broadband internet has been down for 20 days and company still bills me",
+        "Hospital charged hidden fees over the agreed package without consent",
+        "Insurance company rejected a genuine cashless medical claim unfairly",
+        "Car service centre did shoddy repair work and my engine failed",
+        "Builder delayed flat possession by 2 years with unfinished amenities",
+        "Bank deducted unauthorized annual maintenance charges without informing me",
+        "Wedding photographer took advance and gave blurry incomplete photos"
+      ],
+      "hi": [
+        "पैकर्स एंड मूवर्स ने मेरा सारा सामान तोड़ दिया और हर्जाना नहीं दे रहे",
+        "इंटरनेट बंद होने के बाद भी कंपनी पूरा बिल वसूल रही है",
+        "इंश्योरेंस कंपनी ने बिना सही कारण के मेरा मेडिकल क्लेम रिजेक्ट कर दिया",
+        "insurance claim bina wajah reject kar diya hai",
+        "car service centre ne galat repair karke gaadi aur kharab kar di",
+        "hospital ne bina bataye extra hidden charges bill me jod diye",
+        "broadband 15 din se band hai par bill bhej rahe hain",
+        "bank ne bina consent ke extra charges kaat liye"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection Act, 2019",
+      "section": "Sections 2(11) & 2(42)",
+      "passage": "Service means service of any description which is made available to potential users and includes banking, financing, insurance, transport, processing, supply of electrical or other energy, telecom, boarding or lodging or both, housing construction, entertainment, amusement or the purveying of news or other information, but does not include any service free of charge or under a contract of personal service.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Paid services—including banking, insurance, telecom, transport, repairs, housing construction, and private healthcare—must meet promised quality and transparency. Hidden charges or negligent service can be challenged before Consumer Commissions (and sector ombudsmen like RBI/IRDAI).",
+      "hi": "बैंकिंग, बीमा, टेलीकॉम, परिवहन, मरम्मत, बिल्डर और निजी स्वास्थ्य जैसी सशुल्क सेवाओं में लापरवाही या छिपे शुल्क के खिलाफ आप उपभोक्ता आयोग (और आरबीआई/आईआरडीए लोकपाल) में शिकायत कर सकते हैं।"
+    },
+    "limits": {
+      "en": "Free government services without consideration and employer-employee personal service contracts are excluded from Consumer Commissions.",
+      "hi": "बिना शुल्क वाली मुफ्त सेवाएं और नौकरी के व्यक्तिगत अनुबंध उपभोक्ता कानून के दायरे में नहीं आते।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Telecom and e-commerce were explicitly brought into service definitions under the 2019 Act.",
+        "hi": "2019 के अधिनियम में टेलीकॉम और ई-कॉमर्स सेवाओं को स्पष्ट रूप से शामिल किया गया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Service agreement, estimate, policy copy, or itemized bill",
+        "Before/after photos, call logs, or repair inspection report",
+        "Complaint reference numbers and rejection emails"
+      ],
+      "hi": [
+        "सेवा अनुबंध, एस्टीमेट, पॉलिसी कॉपी या विस्तृत बिल",
+        "नुकसान की फोटो, कॉल लॉग या जांच रिपोर्ट",
+        "शिकायत नंबर और कंपनी के इनकार वाले ईमेल"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Escalate first to the company's Nodal/Grievance Officer (or Insurance/Banking Ombudsman if applicable).",
+        "File on National Consumer Helpline (1915).",
+        "Submit a formal claim on e-Jagriti seeking refund, rectification, and compensation."
+      ],
+      "hi": [
+        "पहले कंपनी के नोडल/शिकायत अधिकारी (या बीमा/बैंकिंग लोकपाल) से शिकायत करें।",
+        "राष्ट्रीय उपभोक्ता हेल्पलाइन 1915 पर मामला दर्ज करें।",
+        "राहत न मिलने पर ई-जागृति पर मुआवजे के लिए दावा दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "NCH (1915) / District Consumer Commission (e-Jagriti)",
+        "helpline": "1915",
+        "url": "https://e-jagriti.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय उपभोक्ता हेल्पलाइन (1915) / ई-जागृति आयोग",
+        "helpline": "1915",
+        "url": "https://e-jagriti.gov.in/"
+      }
+    },
+    "time_limit_years": 2.0,
+    "clarify_chips": [
+      "consumer_paid_undelivered",
+      "consumer_defective_refund"
+    ]
+  },
+  {
+    "id": "consumer-ecommerce-grievance",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "E-Commerce Platform Refuses Accountability or Uses Dark Patterns",
+      "hi": "ई-कॉमर्स ऐप की मनमानी, नकली सामान या छिपे शुल्क (Dark Patterns)"
+    },
+    "situations": {
+      "en": [
+        "Marketplace app says contact the third-party seller and refuses to help",
+        "App automatically added an insurance or donation fee at checkout without consent",
+        "I received a counterfeit branded perfume from an online marketplace",
+        "E-commerce site has no Grievance Officer contact or ignores complaints",
+        "App shows fake countdown timer and hidden convenience fees on final payment",
+        "Marketplace cancelled order after price mistake and won't give compensation",
+        "Food delivery app delivered stale food and closed support chat automatically",
+        "Quick-commerce app charged extra hidden packaging fee after checkout"
+      ],
+      "hi": [
+        "ऑनलाइन शॉपिंग ऐप जिम्मेदारी से पल्ला झाड़कर थर्ड-पार्टी सेलर पर टाल रहा है",
+        "चेकआउट पर ऐप ने बिना पूछे अतिरिक्त चार्ज या बीमा अपने आप जोड़ दिया",
+        "ऑनलाइन मार्केटप्लेस से नकली ब्रांडेड सामान मिला है",
+        "shopping app bol raha hai seller se baat karo hum kuch nahi kar sakte",
+        "online site se fake duplicate product aaya hai",
+        "app ne checkout me chupke se extra charge add kar diya",
+        "customer support chat band kar dete hain aur grievance officer nahi milta",
+        "food delivery app kharab khana bhej kar refund nahi de raha"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection (E-Commerce) Rules, 2020",
+      "section": "Rules 4 & 5",
+      "passage": "Every e-commerce entity shall appoint a grievance officer for consumer grievance redressal, display the name, contact details, and designation of such officer on its platform, acknowledge the receipt of any consumer complaint within forty-eight hours and redress the complaint within one month from the date of receipt of the complaint.",
+      "url": "https://consumeraffairs.gov.in/"
+    },
+    "plain": {
+      "en": "Under the E-Commerce Rules, 2020, every marketplace must publish a Grievance Officer's details, acknowledge complaints within 48 hours, and resolve them within 1 month. Platforms cannot impose hidden charges (dark patterns) or automatically add paid add-ons without explicit consent.",
+      "hi": "ई-कॉमर्स नियम, 2020 के तहत हर प्लेटफॉर्म को शिकायत अधिकारी का विवरण देना होगा, 48 घंटे में शिकायत स्वीकार करनी होगी और 1 महीने में समाधान करना होगा। बिना स्पष्ट सहमति के छिपे शुल्क जोड़ना गैरकानूनी है।"
+    },
+    "limits": {
+      "en": "Marketplace vs inventory-based liability differs slightly depending on whether the platform verified the seller, but grievance redressal within 1 month applies to all e-commerce entities.",
+      "hi": "शिकायत निवारण की 48 घंटे व 1 महीने की समयसीमा सभी ई-कॉमर्स प्लेटफॉर्म्स पर लागू होती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2020-07-23",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Checkout price breakup screenshot showing hidden charges",
+        "Seller details, product listing screenshot, and invoice",
+        "Grievance email timestamp showing 48-hour or 1-month breach"
+      ],
+      "hi": [
+        "चेकआउट बिल का स्क्रीनशॉट जिसमें अतिरिक्त शुल्क दिखे",
+        "विक्रेता का विवरण, प्रोडक्ट पेज स्क्रीनशॉट और बिल",
+        "शिकायत अधिकारी को भेजे ईमेल का समय और तारीख"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Email the platform's published Grievance Officer (mandated under Rule 4(4)).",
+        "Note the 48-hour acknowledgement and 30-day resolution clock.",
+        "Escalate on NCH 1915 / CCPA / e-Jagriti if ignored or if counterfeit goods were sold."
+      ],
+      "hi": [
+        "प्लेटफॉर्म की वेबसाइट पर दिए गए शिकायत अधिकारी (Grievance Officer) को ईमेल करें।",
+        "48 घंटे में पावती और 30 दिन में समाधान की समयसीमा नोट करें।",
+        "कार्रवाई न होने या नकली सामान मिलने पर 1915 (NCH) या ई-जागृति पर रिपोर्ट करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Platform Grievance Officer -> NCH 1915 -> CCPA / e-Jagriti",
+        "helpline": "1915",
+        "url": "https://consumerhelpline.gov.in/"
+      },
+      "hi": {
+        "authority": "प्लेटफॉर्म शिकायत अधिकारी -> NCH 1915 -> ई-जागृति",
+        "helpline": "1915",
+        "url": "https://consumerhelpline.gov.in/"
+      }
+    },
+    "time_limit_years": 2.0,
+    "clarify_chips": [
+      "consumer_paid_undelivered",
+      "consumer_defective_refund"
+    ]
+  },
+  {
+    "id": "consumer-how-to-file",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "How and Where to File a Consumer Court Case Online (e-Jagriti)",
+      "hi": "ऑनलाइन उपभोक्ता अदालत (e-Jagriti) में केस कैसे दर्ज करें"
+    },
+    "situations": {
+      "en": [
+        "How do I file a consumer forum case online without hiring a lawyer",
+        "What is the time limit to file a consumer court complaint in India",
+        "Which consumer commission do I go to District State or National",
+        "How much court fee is required to file a consumer complaint",
+        "Can I file a consumer complaint from my home city against a company in Mumbai",
+        "How does e-Jagriti portal work for consumer cases",
+        "What documents are needed for District Consumer Commission",
+        "Can I claim compensation for mental harassment in consumer court"
+      ],
+      "hi": [
+        "बिना वकील के ऑनलाइन उपभोक्ता फोरम में केस कैसे दर्ज करें",
+        "कंज्यूमर कोर्ट में शिकायत करने की समय सीमा कितने साल है",
+        "क्या मैं अपने शहर से दूसरे शहर की कंपनी पर केस कर सकता हूं",
+        "consumer court me online case kaise file kare",
+        "e-jagriti portal par complaint kaise daalte hain",
+        "consumer forum me kitni fees lagti hai",
+        "consumer complaint karne ki last date ya time limit kya hai",
+        "kya bina lawyer ke consumer case lad sakte hain"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection Act, 2019",
+      "section": "Sections 34, 35 & 69",
+      "passage": "The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen. A complaint may be instituted in a District Commission within the local limits of whose jurisdiction the complainant resides or personally works for gain, where value of goods or services paid as consideration does not exceed fifty lakh rupees.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "You can file a consumer complaint online via e-Jagriti (without needing a lawyer) within 2 years of the dispute, directly from the District Commission where you live (for paid value up to Rs 50 lakh). Complaints up to Rs 5 lakh have zero court filing fee.",
+      "hi": "आप विवाद की तारीख से 2 वर्ष के भीतर ई-जागृति पोर्टल पर अपने शहर के जिला आयोग में ऑनलाइन शिकायत दर्ज कर सकते हैं (50 लाख रुपये तक के भुगतान के लिए)। इसके लिए वकील अनिवार्य नहीं है और 5 लाख रुपये तक के दावों पर कोई कोर्ट फीस नहीं लगती।"
+    },
+    "limits": {
+      "en": "Pecuniary jurisdiction limits (District <= Rs 50 lakh, State > Rs 50 lakh to Rs 2 crore, National > Rs 2 crore) are based on the value actually paid as consideration.",
+      "hi": "आयोग का स्तर (जिला: 50 लाख तक, राज्य: 50 लाख से 2 करोड़, राष्ट्रीय: 2 करोड़ से अधिक) आपके द्वारा चुकाई गई वास्तविक राशि पर तय होता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "The 2019 Act lets consumers file from their home city and uses the unified e-Jagriti online filing portal.",
+        "hi": "2019 कानून ने उपभोक्ता को अपने घर के जिले से केस करने की सुविधा और ऑनलाइन ई-जागृति प्लेटफॉर्म दिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Complaint memo stating facts, dates, and relief sought",
+        "Invoice/payment proof and written notice sent to opposite party",
+        "Index and self-attested copies of all chats/emails"
+      ],
+      "hi": [
+        "तथ्यों, तारीखों और मांगी गई राहत का शिकायत विवरण",
+        "बिल/भुगतान रसीद और कंपनी को भेजे नोटिस की प्रति",
+        "सभी ईमेल/चैट के स्व-सत्यापित दस्तावेज"
+      ]
+    },
+    "steps": {
+      "en": [
+        "First try NCH (1915) or send a 15-day written notice to the seller.",
+        "Register on e-jagriti.gov.in, upload complaint PDF, annexures, and payment proof.",
+        "Track hearing dates online; you may represent yourself or use Legal Aid (15100)."
+      ],
+      "hi": [
+        "पहले 1915 (NCH) पर शिकायत करें या विक्रेता को 15 दिन का लिखित नोटिस भेजें।",
+        "e-jagriti.gov.in पर पंजीकरण करें और शिकायत, बिल व सबूत अपलोड करें।",
+        "ऑनलाइन तारीखें देखें; आप स्वयं पैरवी कर सकते हैं या 15100 से कानूनी मदद ले सकते हैं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "e-Jagriti Consumer Commission Portal / NCH 1915",
+        "helpline": "1915",
+        "url": "https://e-jagriti.gov.in/"
+      },
+      "hi": {
+        "authority": "ई-जागृति उपभोक्ता आयोग पोर्टल / एनसीएच 1915",
+        "helpline": "1915",
+        "url": "https://e-jagriti.gov.in/"
+      }
+    },
+    "time_limit_years": 2.0,
+    "clarify_chips": [
+      "consumer_paid_undelivered",
+      "consumer_defective_refund"
+    ]
+  },
+  {
+    "id": "consumer-airline-flight-delay-refund",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Airline Cancelled Flight, Denied Boarding, or Forced Credit Shell",
+      "hi": "फ्लाइट रद्द होने, बोर्डिंग रोकने या रिफंड की जगह क्रेडिट वाउचर थोपने पर अधिकार"
+    },
+    "situations": {
+      "en": [
+        "Airline cancelled my flight and refuses full refund, offering only travel voucher",
+        "I was denied boarding despite reaching airport on time because flight was overbooked",
+        "Airline lost or damaged my checked luggage and is ignoring my claim",
+        "Flight delayed by over 6 hours and airline gave no meals or alternate refund",
+        "Travel portal and airline blame each other for cancelled ticket refund",
+        "Airline refuses refund even though they cancelled the flight themselves",
+        "Domestic flight rescheduled without consent and refund denied",
+        "Baggage missing at airport and airline refuses compensation"
+      ],
+      "hi": [
+        "एयरलाइन ने खुद फ्लाइट कैंसिल कर दी और पैसे वापस करने के बजाय वाउचर दे रही है",
+        "समय पर एयरपोर्ट पहुंचने के बाद भी ओवरबुकिंग बताकर बोर्डिंग से रोक दिया",
+        "फ्लाइट में मेरा चेक-इन बैग खो गया या टूट गया और मुआवजा नहीं मिल रहा",
+        "flight cancel hone par airline refund nahi de rahi aur credit shell de rahi hai",
+        "6 ghante se zyada flight delay par bhi na khana diya na refund",
+        "एयरलाइन और बुकिंग ऐप एक दूसरे पर टालकर टिकट रिफंड रोक रहे हैं",
+        "सहमति के बिना फ्लाइट का समय बदल दिया और अब रिफंड नहीं दे रहे",
+        "airport par baggage missing hai aur airline claim reject kar rahi hai"
+      ]
+    },
+    "source": {
+      "act": "DGCA Civil Aviation Requirements (CAR Section 3, Series M, Part IV) & Consumer Protection Act, 2019",
+      "section": "DGCA CAR Para 3.2–3.5 & CPA Sec 2(47)",
+      "passage": "When an airline cancels a flight or denies boarding due to overbooking without adequate prior notice, the passenger is entitled to choose between an alternate flight or a full refund of the ticket amount to the original payment mode, plus statutory compensation and meals/accommodation as prescribed.",
+      "url": "https://airsewa.gov.in/"
+    },
+    "plain": {
+      "en": "Under DGCA rules, if an airline cancels a flight or denies boarding, you cannot be forced into a credit shell/voucher—you can demand a full refund to your original payment method plus statutory compensation depending on notice timing and block hours. File on AirSewa and NCH 1915.",
+      "hi": "DGCA नियमों के अनुसार, एयरलाइन द्वारा फ्लाइट रद्द करने या ओवरबुकिंग पर बोर्डिंग रोकने की स्थिति में आप पर क्रेडिट वाउचर थोपा नहीं जा सकता—आप मूल भुगतान माध्यम में पूरा रिफंड व मुआवजा मांग सकते हैं। AirSewa और 1915 पर शिकायत करें।"
+    },
+    "limits": {
+      "en": "Force majeure exceptions (severe weather, ATC closures) exempt monetary compensation but still require refund/re-routing options. Does not compute international Montreal Convention SDR caps.",
+      "hi": "खराब मौसम जैसी अपरिहार्य स्थिति में अतिरिक्त मुआवजा लागू नहीं होता, लेकिन रिफंड/री-रूटिंग विकल्प देय रहते हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Consumer Protection Act, 2019 replaced the 1986 Act and empowers e-Jagriti / CCPA alongside DGCA AirSewa.",
+        "hi": "उपभोक्ता संरक्षण अधिनियम, 2019 ने 1986 अधिनियम का स्थान लिया है और एयरसेवा के साथ e-Jagriti लागू है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "E-ticket, PNR number, and boarding pass / Property Irregularity Report (for lost baggage)",
+        "SMS or email from airline showing flight cancellation or reschedule timestamp",
+        "Bank/card payment receipt and booking portal invoice",
+        "Screenshots of airline refusal or forced credit-shell offer"
+      ],
+      "hi": [
+        "ई-टिकट, PNR नंबर और बोर्डिंग पास / बैग खोने की PIR रिपोर्ट",
+        "एयरलाइन से आया फ्लाइट रद्द या समय बदलने का ईमेल/एसएमएस",
+        "टिकट भुगतान की रसीद और बुकिंग इनवॉइस",
+        "एयरलाइन द्वारा रिफंड मना करने या वाउचर थोपने का स्क्रीनशॉट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Write to the airline's Nodal Officer and Appellate Authority demanding a cash/source-account refund (not credit voucher).",
+        "Lodge a complaint on the Ministry of Civil Aviation's AirSewa portal (airsewa.gov.in) and National Consumer Helpline (1915).",
+        "If unresolved after 30 days, file on e-Jagriti Consumer Commission for refund, compensation, and litigation costs."
+      ],
+      "hi": [
+        "एयरलाइन के नोडल ऑफिसर को ईमेल कर वाउचर के बजाय मूल खाते में पूरा रिफंड मांगें।",
+        "नागरिक उड्डयन मंत्रालय के AirSewa पोर्टल (airsewa.gov.in) और राष्ट्रीय उपभोक्ता हेल्पलाइन 1915 पर शिकायत करें।",
+        "समाधान न होने पर e-Jagriti पोर्टल पर उपभोक्ता आयोग में दावा दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "DGCA AirSewa Portal / National Consumer Helpline / e-Jagriti",
+        "helpline": "1915 / 1800-11-4000",
+        "url": "https://airsewa.gov.in/"
+      },
+      "hi": {
+        "authority": "DGCA एयरसेवा पोर्टल / राष्ट्रीय उपभोक्ता हेल्पलाइन / ई-जागृति",
+        "helpline": "1915 / 1800-11-4000",
+        "url": "https://airsewa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "consumer_defective_refund",
+      "consumer_paid_undelivered"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Full Ticket Refund & DGCA Compensation — PNR [PNR Number]\n\nTo [Airline / Travel Portal Nodal Officer],\n\nMy flight [Flight No.] scheduled on [Date] under PNR [PNR] was cancelled / I was denied boarding. Under DGCA CAR rules, I decline any credit voucher and request a full refund of INR [Amount] to my original payment mode within 7 days along with applicable statutory compensation.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: फ्लाइट रद्द / बोर्डिंग रोकने पर पूर्ण रिफंड व DGCA मुआवजे की मांग — PNR [PNR नंबर]\n\nसेवा में [एयरलाइन नोडल ऑफिसर],\n\nमेरी फ्लाइट [फ्लाइट नंबर], दिनांक [तारीख], PNR [PNR] रद्द कर दी गई / मुझे बोर्डिंग से रोका गया। DGCA नियमों के तहत मुझे वाउचर स्वीकार नहीं है; कृपया 7 दिनों में रुपये [राशि] मूल भुगतान माध्यम में वापस करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 2.0
+  },
+  {
+    "id": "consumer-hospital-medical-negligence",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Hospital Detaining Patient/Body for Bill or Medical Negligence",
+      "hi": "अस्पताल द्वारा बिल के लिए मरीज/शव रोकना या चिकित्सकीय लापरवाही"
+    },
+    "situations": {
+      "en": [
+        "Private hospital is refusing to discharge my father or release dead body until full bill is paid",
+        "Doctor performed wrong surgery or gave wrong injection causing serious harm",
+        "Hospital is overcharging far above agreed package and holding patient hostage",
+        "Clinic refuses to give copies of indoor medical records and treatment bills",
+        "Medical negligence during delivery or operation at private hospital",
+        "Hospital asking lakhs over estimate and blocking discharge",
+        "Doctor left surgical item inside or misdiagnosed critical emergency",
+        "Hospital denying patient case papers and discharge summary"
+      ],
+      "hi": [
+        "अस्पताल पूरा बिल चुकाने तक मरीज को छुट्टी देने या शव सौंपने से मना कर रहा है",
+        "डॉक्टर की गलत सर्जरी या लापरवाही से मरीज की हालत बिगड़ गई",
+        "अस्पताल तय पैकेज से दोगुना बिल मांगकर मरीज को बंधक बनाए हुए है",
+        "hospital dead body ya patient ko bill ke liye rok raha hai",
+        "doctor ki laparwahi se galat operation ya ilaj hua hai",
+        "अस्पताल इलाज के पूरे कागजात, केस शीट और बिल देने से मना कर रहा है",
+        "प्राइवेट अस्पताल में मेडिकल नेग्लिजेंस और मनमाना बिल",
+        "hospital medical records aur discharge summary nahi de raha"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection Act, 2019 & Charter of Patients' Rights (MoHFW / Clinical Establishments)",
+      "section": "CPA Sec 2(11) Deficiency & Patients' Rights Charter",
+      "passage": "Medical services rendered for consideration fall under 'service' in the Consumer Protection Act, 2019; wrongful detention of a patient or deceased body for unpaid bills violates fundamental liberty and Patients' Rights Charter, and patients have a right to complete medical records within 72 hours.",
+      "url": "https://e-jagriti.gov.in/"
+    },
+    "plain": {
+      "en": "A hospital cannot legally detain a living patient or withhold a deceased person's body over unpaid bills—that is wrongful confinement (call 112 immediately). Patients also have the right to all medical records within 72 hours and can claim compensation for medical negligence before Consumer Commissions or State Medical Council.",
+      "hi": "कोई भी अस्पताल बकाया बिल के नाम पर किसी मरीज या शव को बंधक नहीं रख सकता—ऐसी स्थिति में तुरंत 112 पर कॉल करें। मरीज को 72 घंटे में मेडिकल रिकॉर्ड पाने का अधिकार है और चिकित्सकीय लापरवाही पर उपभोक्ता आयोग व राज्य मेडिकल काउंसिल में शिकायत की जा सकती है।"
+    },
+    "limits": {
+      "en": "Purely free government hospital services without any fee may fall outside CPA 'consumer' scope, though writ/human-rights remedies and medical council complaints still apply.",
+      "hi": "पूर्णतः निःशुल्क सरकारी अस्पताल की सेवाएं CPA के दायरे से बाहर हो सकती हैं, लेकिन मेडिकल काउंसिल व अन्य कानूनी उपाय उपलब्ध रहते हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Consumer Protection Act, 2019 covers paid healthcare services under Section 2(42).",
+        "hi": "उपभोक्ता संरक्षण अधिनियम, 2019 की धारा 2(42) के तहत सशुल्क चिकित्सा सेवाएं शामिल हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Admission form, initial package estimate, and itemized final hospital bill",
+        "Discharge summary, lab reports, prescriptions, and surgical notes",
+        "Written request for full indoor case papers (send by email/WhatsApp)",
+        "Independent second medical opinion (for medical negligence claims)"
+      ],
+      "hi": [
+        "भर्ती फॉर्म, शुरुआती पैकेज एस्टीमेट और विस्तृत अस्पताल बिल",
+        "डिस्चार्ज समरी, लैब रिपोर्ट, पर्चा और सर्जरी नोट्स",
+        "मेडिकल रिकॉर्ड मांगने का लिखित ईमेल/व्हाट्सएप",
+        "लापरवाही साबित करने के लिए किसी अन्य विशेषज्ञ डॉक्टर की दूसरी राय"
+      ]
+    },
+    "steps": {
+      "en": [
+        "If a patient or body is detained for bills, call 112 immediately and show written readiness to settle undisputed/verified dues lawfully.",
+        "Demand complete indoor medical records and itemized bills in writing (hospitals must supply within 72 hours under IMC Ethics Regulations).",
+        "File complaints with the District CMO / Clinical Establishments Authority, State Medical Council (for negligence), and e-Jagriti Consumer Commission."
+      ],
+      "hi": [
+        "यदि मरीज या शव को बिल के लिए रोका जा रहा है, तो तुरंत 112 पर पुलिस सहायता बुलाएं।",
+        "लिखित ईमेल से पूरे मेडिकल रिकॉर्ड और विस्तृत बिल की कॉपी मांगें (72 घंटे का नियम)।",
+        "चिकित्सकीय लापरवाही पर राज्य मेडिकल काउंसिल, जिला CMO और e-Jagriti उपभोक्ता आयोग में शिकायत दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Police 112 (detention) / State Medical Council / e-Jagriti Consumer Commission",
+        "helpline": "112 / 1915 / 15100",
+        "url": "https://e-jagriti.gov.in/"
+      },
+      "hi": {
+        "authority": "पुलिस 112 (रोकने पर) / राज्य मेडिकल काउंसिल / ई-जागृति उपभोक्ता आयोग",
+        "helpline": "112 / 1915 / 15100",
+        "url": "https://e-jagriti.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "consumer_defective_refund",
+      "criminal_money_or_threat"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Complete Medical Records & Objection to Unlawful Detention / Overbilling\n\nTo [Hospital Medical Superintendent],\n\nRegarding patient [Patient Name] (IPD No. [IPD No.]), kindly provide complete copies of all indoor case papers, diagnostic reports, and itemized bills within 72 hours under IMC Professional Conduct Regulations. Any detention of the patient or deceased body over disputed billing is unlawful.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: पूर्ण मेडिकल रिकॉर्ड उपलब्ध कराने व अवैध रोक / अधिक बिल पर आपत्ति\n\nसेवा में [अस्पताल चिकित्सा अधीक्षक],\n\nमरीज [मरीज का नाम] (IPD नं. [नंबर]) की सभी इंडोर केस शीट, जांच रिपोर्ट व विस्तृत बिल 72 घंटे के भीतर उपलब्ध कराएं। बिल विवाद के नाम पर मरीज या शव को रोकना गैरकानूनी है।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 2.0
+  },
+  {
+    "id": "consumer-insurance-claim-rejected",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Health, Motor, or Life Insurance Claim Arbitrarily Rejected",
+      "hi": "स्वास्थ्य, मोटर या जीवन बीमा क्लेम का मनमाने ढंग से रिजेक्ट होना"
+    },
+    "situations": {
+      "en": [
+        "Health insurance company rejected my hospitalization claim citing pre-existing disease",
+        "Motor insurance surveyor cut half my car repair claim without valid reason",
+        "Insurer is sitting on my claim for months without approving or rejecting",
+        "Health policy cashless denied at hospital even after 4 years of renewals",
+        "Life insurance claim repudiated unfairly by insurance company",
+        "Insurance company rejected claim for minor technicality or missing document already submitted",
+        "Insurer deducted disproportionate amount claiming proportionate room rent clause",
+        "Insurance grievance team is not responding to my claim appeal"
+      ],
+      "hi": [
+        "मेरा हेल्थ इंश्योरेंस क्लेम पुरानी बीमारी बताकर मनमाने ढंग से रिजेक्ट कर दिया गया",
+        "गाड़ी के एक्सीडेंट क्लेम में बीमा कंपनी ने आधे पैसे काट लिए",
+        "इंश्योरेंस कंपनी महीनों से मेरा क्लेम पास नहीं कर रही और टाल रही है",
+        "health insurance claim bina thos wajah ke reject kar diya gaya",
+        "cashless claim hospital me deny kar diya aur reimbursement bhi rok liya",
+        "जीवन बीमा या मोटर बीमा क्लेम पर कोई जवाब नहीं मिल रहा",
+        "इंश्योरेंस कंपनी ने रूम रेंट के नाम पर भारी कटौती कर दी",
+        "IRDAI ya Insurance Ombudsman me claim appeal kaise karein"
+      ]
+    },
+    "source": {
+      "act": "Insurance Ombudsman Rules, 2017 & IRDAI (Protection of Policyholders' Interests) Regulations",
+      "section": "Ombudsman Rule 13 & IRDAI Bima Bharosa",
+      "passage": "Any person having a grievance against an insurer regarding partial or total repudiation of claims, delay in settlement, or policy terms may approach the Insurance Ombudsman (for claims up to INR 50 lakh) free of cost without needing a lawyer, after filing a complaint with the insurer's Grievance Redressal Officer.",
+      "url": "https://cioins.co.in/"
+    },
+    "plain": {
+      "en": "If an insurer rejects or delays your health, motor, or life insurance claim, first write to the insurer's Grievance Redressal Officer (GRO). If unresolved within 30 days (or rejected), you can file free online before the IRDAI Bima Bharosa portal and the Insurance Ombudsman (claims up to Rs 50 lakh) or e-Jagriti.",
+      "hi": "यदि बीमा कंपनी आपका हेल्थ, मोटर या जीवन बीमा क्लेम अटकाती या खारिज करती है, तो पहले कंपनी के Grievance Redressal Officer (GRO) को लिखें। 30 दिन में समाधान न होने पर आप IRDAI Bima Bharosa और Insurance Ombudsman (50 लाख रुपये तक मुफ्त शिकायत) या e-Jagriti में जा सकते हैं।"
+    },
+    "limits": {
+      "en": "Insurance Ombudsman jurisdiction is capped at INR 50 lakh and requires first approaching the insurer's GRO and filing within 1 year of final rejection.",
+      "hi": "Insurance Ombudsman में 50 लाख रुपये तक के क्लेम की सुनवाई होती है और अस्वीकृति के 1 वर्ष के भीतर आवेदन करना होता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Insurance policy schedule, wording, and renewal history",
+        "Claim form, hospital bills/garage invoice, and rejection/repudiation letter",
+        "Written complaint to the insurer's Grievance Redressal Officer (GRO) + 30-day wait proof",
+        "Treating doctor's certificate clarifying no undisclosed pre-existing link (if applicable)"
+      ],
+      "hi": [
+        "बीमा पॉलिसी की कॉपी और पिछली रिन्यूअल रसीदें",
+        "क्लेम फॉर्म, अस्पताल/गैराज के बिल और रिजेक्शन लेटर",
+        "बीमा कंपनी के GRO को की गई शिकायत की कॉपी",
+        "डॉक्टर का प्रमाण पत्र कि बीमारी पुरानी या छिपाई गई नहीं थी (यदि लागू हो)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Submit a formal representation to the insurer's Grievance Redressal Officer (GRO) attaching the doctor's/surveyor's clarification.",
+        "Simultaneously log the grievance on IRDAI's Bima Bharosa portal (bimabharosa.irdai.gov.in).",
+        "If rejected or unanswered after 30 days, file free online with the Insurance Ombudsman (cioins.co.in) or on e-Jagriti."
+      ],
+      "hi": [
+        "बीमा कंपनी के Grievance Redressal Officer (GRO) को सभी सबूतों सहित लिखित अपील भेजें।",
+        "साथ ही IRDAI के Bima Bharosa पोर्टल (bimabharosa.irdai.gov.in) पर शिकायत दर्ज करें।",
+        "30 दिन में समाधान न होने पर cioins.co.in (Insurance Ombudsman) या e-Jagriti पर दावा करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "IRDAI Bima Bharosa / Insurance Ombudsman (cioins.co.in) / e-Jagriti",
+        "helpline": "155255 / 1800-4254-732",
+        "url": "https://cioins.co.in/"
+      },
+      "hi": {
+        "authority": "IRDAI बीमा भरोसा / बीमा लोकपाल (cioins.co.in) / ई-जागृति",
+        "helpline": "155255 / 1800-4254-732",
+        "url": "https://cioins.co.in/"
+      }
+    },
+    "clarify_chips": [
+      "consumer_defective_refund"
+    ],
+    "notice_template": {
+      "en": "Subject: Grievance Representation Against Claim Repudiation — Policy [Policy No.] / Claim [Claim No.]\n\nTo [Grievance Redressal Officer, Insurer Name],\n\nMy claim under Policy [Policy No.] for INR [Amount] was unfairly rejected/short-settled on [Date]. Attached are the supporting medical/survey records establishing coverage. Kindly review and settle the claim within 15 days, failing which I will escalate to IRDAI Bima Bharosa and the Insurance Ombudsman.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: बीमा क्लेम अस्वीकृति के विरुद्ध शिकायत — पॉलिसी [नंबर] / क्लेम [नंबर]\n\nसेवा में [शिकायत निवारण अधिकारी (GRO), बीमा कंपनी],\n\nमेरा रुपये [राशि] का क्लेम दिनांक [तारीख] को अनुचित रूप से अस्वीकार/कम कर दिया गया। संलग्न दस्तावेजों के आधार पर कृपया 15 दिनों के भीतर क्लेम का पुनर्विचार कर भुगतान करें, अन्यथा मैं IRDAI बीमा भरोसा व बीमा लोकपाल में शिकायत करूंगा।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 1.0,
+    "time_limit_note": {
+      "en": "Approach Insurance Ombudsman within 1 year of the insurer's final rejection (2 years for Consumer Commission).",
+      "hi": "बीमा कंपनी के अंतिम अस्वीकृति पत्र के 1 वर्ष के भीतर बीमा लोकपाल में शिकायत करें।"
+    }
+  },
+  {
+    "id": "consumer-coaching-edtech-fee-refund",
+    "category": "consumer",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Coaching Institute or EdTech Refusing Fee Refund / Trapping in Loan",
+      "hi": "कोचिंग संस्थान या एडटेक ऐप द्वारा फीस रिफंड से इनकार या लोन फंसाव"
+    },
+    "situations": {
+      "en": [
+        "Coaching institute refuses to refund unused fees after student withdrew in first month",
+        "EdTech salesperson signed me up for an auto-debit EMI loan calling it a free trial",
+        "Coaching class took full annual fee and closed batch or changed all teachers",
+        "Online course app promised 100% job guarantee and now refuses refund",
+        "Institute has a no-refund clause printed on receipt and refuses pro-rata refund",
+        "EdTech company refuses to cancel NACH EMI mandate after course cancellation",
+        "Coaching centre keeps original marksheets or refuses fee refund on withdrawal",
+        "Misleading coaching advertisement promised selection and refused fee back"
+      ],
+      "hi": [
+        "कोचिंग सेंटर पहले ही महीने पढ़ाई छोड़ने पर बाकी फीस वापस करने से मना कर रहा है",
+        "एडटेक कंपनी ने फ्री ट्रायल बताकर मेरे नाम पर ऑटो-डेबिट लोन ईएमआई चालू कर दी",
+        "कोचिंग ने पूरे साल की फीस लेकर बैच बंद कर दिया और पैसे नहीं लौटा रहे",
+        "coaching institute fee refund karne se mana kar raha hai",
+        "edtech app ne bina bataye loan EMI chalu kar di aur cancel nahi kar raha",
+        "रसीद पर 'no refund' लिखकर कोचिंग वाले आनुपातिक फीस भी नहीं लौटा रहे",
+        "ऑनलाइन कोर्स में जॉब गारंटी का झूठा वादा करके अब रिफंड नहीं दे रहे",
+        "coaching wale original marksheet ya fees rok rahe hain"
+      ]
+    },
+    "source": {
+      "act": "Consumer Protection Act, 2019 & CCPA Guidelines for Prevention of Misleading Advertisements in Coaching Sector, 2024",
+      "section": "CPA Sec 2(46) Unfair Contract & CCPA 2024 Guidelines",
+      "passage": "A one-sided 'fees once paid will not be refunded under any circumstances' clause for unavailed educational/coaching services is an unfair trade practice and unfair contract under the Consumer Protection Act, 2019; coaching entities must provide pro-rata refunds and avoid misleading claims.",
+      "url": "https://consumerhelpline.gov.in/"
+    },
+    "plain": {
+      "en": "Blanket 'no-refund' clauses for classes not attended or services not delivered have repeatedly been held an unfair trade practice by Consumer Commissions and CCPA. You can demand a pro-rata refund (after reasonable administrative deduction) and dispute unauthorized NBFC/EdTech loans via RBI Ombudsman.",
+      "hi": "बिना पढ़ी कक्षाओं के लिए 'फीस वापस नहीं होगी' जैसी एकतरफा शर्त को उपभोक्ता आयोगों और CCPA ने अनुचित व्यापार प्रथा माना है। आप उपयोग न किए गए महीनों की आनुपातिक फीस वापस मांग सकते हैं और गलत एडटेक लोन के विरुद्ध 1915 व RBI लोकपाल में शिकायत कर सकते हैं।"
+    },
+    "limits": {
+      "en": "Pro-rata refund amounts depend on duration attended and actual verifiable material/seat cost; this card does not compute exact deductions.",
+      "hi": "आनुपातिक रिफंड की राशि उपयोग किए गए समय और वास्तविक सामग्री लागत पर निर्भर करती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Consumer Protection Act, 1986",
+      "effective_from": "2020-07-20",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Consumer Protection Act, 2019 introduced Unfair Contract (Sec 2(46)) and CCPA enforcement.",
+        "hi": "उपभोक्ता संरक्षण अधिनियम, 2019 में अनुचित अनुबंध (धारा 2(46)) और CCPA का प्रावधान जोड़ा गया।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Fee receipt, admission form, and loan/EMI sanction agreement (if EdTech)",
+        "Written withdrawal / cancellation email sent within the cooling-off or early period",
+        "Screenshots of misleading ads, job-guarantee promises, or WhatsApp sales chats",
+        "Bank statement showing fee payment or NACH EMI debits"
+      ],
+      "hi": [
+        "फीस रसीद, एडमिशन फॉर्म और लोन/ईएमआई एग्रीमेंट",
+        "कोर्स छोड़ने या रद्द करने का लिखित ईमेल",
+        "भ्रामक विज्ञापन, जॉब गारंटी या सेल्स चैट के स्क्रीनशॉट",
+        "फीस भुगतान या NACH EMI कटौती का बैंक स्टेटमेंट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a written cancellation and pro-rata refund demand to the institute/EdTech and NBFC lender (if loan-linked).",
+        "Lodge a complaint on National Consumer Helpline (1915 / consumerhelpline.gov.in) and CCPA for misleading coaching practices.",
+        "If unresolved, file on e-Jagriti (e-jagriti.gov.in) and complain against the NBFC on RBI CMS (cms.rbi.org.in) if loan consent was deceptive."
+      ],
+      "hi": [
+        "संस्थान/एडटेक (और लोन जुड़ा हो तो NBFC) को लिखित में रद्दीकरण व आनुपातिक रिफंड की मांग भेजें।",
+        "राष्ट्रीय उपभोक्ता हेल्पलाइन 1915 (consumerhelpline.gov.in) पर शिकायत दर्ज करें।",
+        "समाधान न होने पर e-Jagriti पर दावा करें और धोखे से बने लोन के लिए cms.rbi.org.in पर शिकायत करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Consumer Helpline (1915) / e-Jagriti / RBI CMS (for EdTech NBFC loans)",
+        "helpline": "1915 / 14448",
+        "url": "https://consumerhelpline.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय उपभोक्ता हेल्पलाइन (1915) / ई-जागृति / RBI CMS (लोन हेतु)",
+        "helpline": "1915 / 14448",
+        "url": "https://consumerhelpline.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "consumer_defective_refund",
+      "consumer_paid_undelivered"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Pro-Rata Fee Refund & Cancellation of Service/Loan — Enrollment [ID]\n\nTo [Institute / EdTech Grievance Officer],\n\nI enrolled in [Course Name] on [Date] and formally requested withdrawal/cancellation on [Date]. Retention of fees for unavailed coaching period is an unfair trade practice under the Consumer Protection Act, 2019. Kindly process a pro-rata refund of INR [Amount] and cancel any linked EMI mandate within 7 days.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: कोर्स रद्द करने व अनुपयोगी अवधि की आनुपातिक फीस रिफंड की मांग — एनरोलमेंट [ID]\n\nसेवा में [कोचिंग / एडटेक शिकायत अधिकारी],\n\nमैंने दिनांक [तारीख] को [कोर्स] में प्रवेश लिया था और [तारीख] को लिखित में कोर्स रद्द करने का अनुरोध किया। अप्रयुक्त अवधि की फीस रोकना उपभोक्ता संरक्षण अधिनियम, 2019 के तहत अनुचित प्रथा है। कृपया 7 दिनों में रुपये [राशि] वापस करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 2.0
+  }
+]

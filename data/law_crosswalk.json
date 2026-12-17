@@ -1,0 +1,218 @@
+[
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "420",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "318(4)",
+    "effective_from": "2024-07-01",
+    "topic": "Cheating and dishonestly inducing delivery of property",
+    "related_card_id": "criminal-cheating-fraud"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "415",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "318(1)",
+    "effective_from": "2024-07-01",
+    "topic": "Definition of cheating",
+    "related_card_id": "criminal-cheating-fraud"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "406",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "316(2)",
+    "effective_from": "2024-07-01",
+    "topic": "Criminal breach of trust",
+    "related_card_id": "criminal-breach-of-trust"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "379",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "303(2)",
+    "effective_from": "2024-07-01",
+    "topic": "Punishment for theft (Snatching added separately in BNS Sec 304)",
+    "related_card_id": "criminal-theft-snatching"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "354C",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "77",
+    "effective_from": "2024-07-01",
+    "topic": "Voyeurism / non-consensual intimate image capture",
+    "related_card_id": "cyber-intimate-image-abuse"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "354D",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "78",
+    "effective_from": "2024-07-01",
+    "topic": "Stalking",
+    "related_card_id": "criminal-stalking-harassment"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "509",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "79",
+    "effective_from": "2024-07-01",
+    "topic": "Word, gesture or act intended to insult modesty of a woman",
+    "related_card_id": "criminal-stalking-harassment"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "498A",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "85 & 86",
+    "effective_from": "2024-07-01",
+    "topic": "Cruelty by husband or relatives of husband",
+    "related_card_id": "family-dowry-cruelty"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "503 / 506",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "351",
+    "effective_from": "2024-07-01",
+    "topic": "Criminal intimidation / threats",
+    "related_card_id": "criminal-threats-intimidation"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "323",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "115(2)",
+    "effective_from": "2024-07-01",
+    "topic": "Voluntarily causing hurt",
+    "related_card_id": "criminal-assault-hurt"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "325",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "117(2)",
+    "effective_from": "2024-07-01",
+    "topic": "Voluntarily causing grievous hurt",
+    "related_card_id": "criminal-assault-hurt"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "383 / 384",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "308",
+    "effective_from": "2024-07-01",
+    "topic": "Extortion",
+    "related_card_id": "cyber-online-blackmail-extortion"
+  },
+  {
+    "old_act": "Indian Penal Code, 1860 (IPC)",
+    "old_section": "441 / 447",
+    "new_act": "Bharatiya Nyaya Sanhita, 2023 (BNS)",
+    "new_section": "329",
+    "effective_from": "2024-07-01",
+    "topic": "Criminal trespass",
+    "related_card_id": "rent-mh-forced-eviction"
+  },
+  {
+    "old_act": "Code of Criminal Procedure, 1973 (CrPC)",
+    "old_section": "154",
+    "new_act": "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+    "new_section": "173",
+    "effective_from": "2024-07-01",
+    "topic": "FIR, Zero FIR, and e-FIR in cognizable cases",
+    "related_card_id": "police-fir-zero-efir"
+  },
+  {
+    "old_act": "Code of Criminal Procedure, 1973 (CrPC)",
+    "old_section": "156(3)",
+    "new_act": "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+    "new_section": "175(3)",
+    "effective_from": "2024-07-01",
+    "topic": "Magistrate power to order investigation on FIR refusal",
+    "related_card_id": "police-fir-refusal-remedy"
+  },
+  {
+    "old_act": "Code of Criminal Procedure, 1973 (CrPC)",
+    "old_section": "155",
+    "new_act": "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+    "new_section": "174",
+    "effective_from": "2024-07-01",
+    "topic": "Information in non-cognizable cases (NCR)",
+    "related_card_id": "police-lost-document-ncr"
+  },
+  {
+    "old_act": "Code of Criminal Procedure, 1973 (CrPC)",
+    "old_section": "41A",
+    "new_act": "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+    "new_section": "35(3)",
+    "effective_from": "2024-07-01",
+    "topic": "Notice of appearance before police officer",
+    "related_card_id": "police-notice-before-arrest"
+  },
+  {
+    "old_act": "Code of Criminal Procedure, 1973 (CrPC)",
+    "old_section": "41B / 50 / 50A",
+    "new_act": "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+    "new_section": "36, 47 & 48",
+    "effective_from": "2024-07-01",
+    "topic": "Arrest memo, grounds of arrest, and informing family/friend",
+    "related_card_id": "police-arrest-rights-memo"
+  },
+  {
+    "old_act": "Code of Criminal Procedure, 1973 (CrPC)",
+    "old_section": "57",
+    "new_act": "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+    "new_section": "58",
+    "effective_from": "2024-07-01",
+    "topic": "24-hour maximum detention before Magistrate production",
+    "related_card_id": "police-24hr-magistrate"
+  },
+  {
+    "old_act": "Code of Criminal Procedure, 1973 (CrPC)",
+    "old_section": "125",
+    "new_act": "Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)",
+    "new_section": "144",
+    "effective_from": "2024-07-01",
+    "topic": "Maintenance of wives, children, and parents",
+    "related_card_id": "family-maintenance-support"
+  },
+  {
+    "old_act": "Indian Evidence Act, 1872 (IEA)",
+    "old_section": "65B",
+    "new_act": "Bharatiya Sakshya Adhiniyam, 2023 (BSA)",
+    "new_section": "63",
+    "effective_from": "2024-07-01",
+    "topic": "Admissibility of electronic records (WhatsApp chats, UPI logs, CCTV)",
+    "related_card_id": "money-friendly-loan-recovery"
+  },
+  {
+    "old_act": "Payment of Wages Act, 1936",
+    "old_section": "5, 7 & 15",
+    "new_act": "Code on Wages, 2019",
+    "new_section": "17, 18 & 45",
+    "effective_from": "2025-11-21",
+    "topic": "Timely wages, 2-day exit FnF, 50% deduction cap, 3-year claim limit",
+    "related_card_id": "wage-final-dues"
+  },
+  {
+    "old_act": "Minimum Wages Act, 1948",
+    "old_section": "3 & 14",
+    "new_act": "Code on Wages, 2019",
+    "new_section": "5 & 14",
+    "effective_from": "2025-11-21",
+    "topic": "Statutory minimum wage and double overtime rate",
+    "related_card_id": "wage-minimum-overtime"
+  },
+  {
+    "old_act": "Consumer Protection Act, 1986",
+    "old_section": "12 & 24A",
+    "new_act": "Consumer Protection Act, 2019",
+    "new_section": "35 & 69",
+    "effective_from": "2020-07-20",
+    "topic": "Consumer complaint filing (home jurisdiction) and 2-year limit",
+    "related_card_id": "consumer-how-to-file"
+  }
+]

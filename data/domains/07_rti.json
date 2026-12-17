@@ -1,0 +1,950 @@
+[
+  {
+    "id": "rti-how-to-file",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "How to File an RTI Application to Get Government Records",
+      "hi": "सरकारी विभाग से जानकारी पाने के लिए आरटीआई (RTI) कैसे लगाएं"
+    },
+    "situations": {
+      "en": [
+        "How do I file an RTI application online to a government department",
+        "Municipality is not telling us how much budget was spent on our road repair",
+        "What is the fee for filing an RTI and do BPL cardholders pay anything",
+        "Do I have to give a reason for asking information under RTI",
+        "Passport or scholarship application is stuck and office gives no status update",
+        "How to write an RTI to check status of pending government work or pension",
+        "Can any Indian citizen file an RTI in Hindi or English",
+        "Which portal is used for Central Government RTI applications"
+      ],
+      "hi": [
+        "किसी सरकारी दफ्तर से जानकारी लेने के लिए ऑनलाइन आरटीआई कैसे लगाएं",
+        "मेरी स्कॉलरशिप या पेंशन अटकी हुई है विभाग कोई जवाब नहीं दे रहा आरटीआई कैसे डालूं",
+        "आरटीआई लगाने की फीस कितनी है और क्या बीपीएल कार्ड वालों को छूट मिलती है",
+        "online rti kaise file karte hain aur kitni fees lagti hai",
+        "kya rti lagane ke liye wajah batana zaroori hota hai",
+        "sadak ya nali ke budget ki jankari ke liye rti kaise likhe",
+        "sarkari kaam atka hua hai rti se status kaise pata kare",
+        "bpl card par rti free hoti hai kya"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Sections 6(1), 6(2) & 7(5)",
+      "passage": "A person who desires to obtain any information under this Act shall make a request in writing or through electronic means in English or Hindi or in the official language of the area, accompanying such fee as may be prescribed. An applicant making request for information shall not be required to give any reason for requesting the information or any other personal details except those that may be necessary for contacting him. No fee shall be charged from persons who are of below poverty line.",
+      "url": "https://rtionline.gov.in/"
+    },
+    "plain": {
+      "en": "Any Indian citizen can file an RTI in English, Hindi, or the local official language to any Central or State public authority without giving any reason for wanting the information. For Central departments, file online at rtionline.gov.in for Rs 10 (free for BPL applicants).",
+      "hi": "कोई भी भारतीय नागरिक बिना कोई कारण बताए अंग्रेजी, हिंदी या क्षेत्रीय भाषा में किसी भी केंद्रीय या राज्य सरकारी विभाग से आरटीआई द्वारा जानकारी मांग सकता है। केंद्रीय विभागों के लिए rtionline.gov.in पर मात्र 10 रुपये शुल्क (बीपीएल के लिए मुफ्त) में आवेदन होता है।"
+    },
+    "limits": {
+      "en": "Ask specific, factual questions seeking existing records/documents/status—avoid open-ended 'why' questions or hypothetical queries. Personal contact address is required for receiving replies.",
+      "hi": "आरटीआई में 'क्यों' या काल्पनिक सवाल पूछने के बजाय स्पष्ट रिकॉर्ड, दस्तावेज या कार्य-स्थिति से जुड़े सटीक प्रश्न पूछें।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2005-10-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Exact name of the Public Authority / Department and office address",
+        "Clear numbered list of specific documents or status points sought",
+        "Rs 10 online payment receipt / IPO / Court Fee stamp (or BPL certificate copy)"
+      ],
+      "hi": [
+        "संबंधित सरकारी विभाग और कार्यालय का सटीक नाम व पता",
+        "मांगी गई जानकारी या दस्तावेजों के स्पष्ट क्रमांकित बिंदु",
+        "10 रुपये भुगतान की रसीद / पोस्टल ऑर्डर (या बीपीएल प्रमाणपत्र)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Draft short, specific questions asking for file notings, certified copies, or action-taken status.",
+        "Submit online via rtionline.gov.in (Central) / your State RTI portal, or send by Speed Post to the Public Information Officer (PIO) with Rs 10 IPO.",
+        "Save the Registration Number and note the 30-day reply deadline."
+      ],
+      "hi": [
+        "फाइल नोटिंग, प्रमाणित प्रति या की गई कार्रवाई से जुड़े छोटे और सटीक प्रश्न लिखें।",
+        "केंद्रीय विभाग के लिए rtionline.gov.in (या राज्य पोर्टल / स्पीड पोस्ट द्वारा PIO को) 10 रुपये शुल्क के साथ भेजें।",
+        "रजिस्ट्रेशन नंबर संभालें और 30 दिन की जवाब सीमा नोट करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Public Information Officer (PIO) / RTI Online Portal",
+        "helpline": "rtionline.gov.in / State RTI Portal",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "जन सूचना अधिकारी (PIO) / आरटीआई ऑनलाइन पोर्टल",
+        "helpline": "rtionline.gov.in / राज्य आरटीआई पोर्टल",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "time_limit_days": 30,
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ]
+  },
+  {
+    "id": "rti-30day-timeout",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "No RTI Reply Received After 30 Days (or 48 Hours for Life & Liberty)",
+      "hi": "आरटीआई लगाने के 30 दिन बाद भी जवाब न मिलना (या जीवन व स्वतंत्रता पर 48 घंटे)"
+    },
+    "situations": {
+      "en": [
+        "It has been 35 days since I filed my RTI and the PIO has not replied",
+        "Government office ignored my RTI application past the 30 day deadline",
+        "What is the urgent RTI reply time limit for life and liberty matters",
+        "PIO neither gave information nor transferred my RTI within 30 days",
+        "Does delay past 30 days mean I get copies free of cost",
+        "Department is demanding Rs 500 copying fee after the 30 day limit expired",
+        "What is deemed refusal under Section 7(2) of the RTI Act",
+        "Online RTI still shows under process after 40 days"
+      ],
+      "hi": [
+        "आरटीआई लगाए 35 दिन हो गए लेकिन जन सूचना अधिकारी ने कोई जवाब नहीं दिया",
+        "सरकारी विभाग ने 30 दिन की समयसीमा बीतने के बाद भी आरटीआई की जानकारी नहीं दी",
+        "जीवन और व्यक्तिगत स्वतंत्रता से जुड़े मामले में आरटीआई का जवाब कितने घंटे में मिलना चाहिए",
+        "rti lagaye 30 din se zyada ho gaye par koi reply nahi aaya",
+        "30 din baad jawab na aane par kya document free milte hain",
+        "life and liberty rti me 48 hours ka niyam kya hai",
+        "pio ne rti ka jawab nahi diya to kya kare",
+        "online rti status 40 din se pending dikha raha hai"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Sections 7(1), 7(2) & 7(6)",
+      "passage": "The Central Public Information Officer or State Public Information Officer shall either provide the information on payment of such fee as may be prescribed or reject the request within thirty days of the receipt of the request: Provided that where the information sought concerns the life or liberty of a person, the same shall be provided within forty-eight hours. If the Officer fails to give decision within the specified period, he shall be deemed to have refused the request, and the person making request shall be provided the information free of charge.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "The PIO must reply within 30 days (35 days if transferred to another department under Sec 6(3), or just 48 hours if the matter concerns life or liberty). No reply within 30 days counts as 'deemed refusal'—entitling you to file a First Appeal and receive the information completely FREE of copying fees.",
+      "hi": "जन सूचना अधिकारी को 30 दिन में (यदि जीवन या स्वतंत्रता का मामला हो तो 48 घंटे में) जवाब देना अनिवार्य है। 30 दिन में जवाब न मिलने को 'डीम्ड रिफ्यूजल' माना जाता है—इसके बाद आप प्रथम अपील कर सकते हैं और आपको जानकारी की कॉपी पूरी तरह मुफ्त मिलेगी।"
+    },
+    "limits": {
+      "en": "Count 30 days from the date the PIO actually received the application (plus 5 days if submitted via an Assistant PIO).",
+      "hi": "30 दिन की गिनती जन सूचना अधिकारी (PIO) को आवेदन प्राप्त होने की तारीख से की जाती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2005-10-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Original RTI application copy and registration number / postal delivery receipt",
+        "Proof that 30 days (or 48 hours) have elapsed without reply"
+      ],
+      "hi": [
+        "मूल आरटीआई आवेदन की प्रति और रजिस्ट्रेशन नंबर / डाक डिलीवरी रसीद",
+        "30 दिन (या 48 घंटे) बीतने का प्रमाण"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Check portal status or postal delivery date to verify 30 days have passed.",
+        "File a First Appeal immediately before the First Appellate Authority (FAA) citing Section 7(2) deemed refusal and Section 7(6) free-of-charge supply.",
+        "Keep both the original RTI and appeal copies for a Second Appeal if needed."
+      ],
+      "hi": [
+        "पोर्टल या डाक डिलीवरी से जांचें कि 30 दिन पूरे हो गए हैं।",
+        "तुरंत प्रथम अपीलीय अधिकारी (FAA) के पास धारा 7(2) और धारा 7(6) (मुफ्त जानकारी) के तहत प्रथम अपील दर्ज करें।",
+        "आगे के लिए दोनों आवेदन की प्रति सुरक्षित रखें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "First Appellate Authority (FAA) of the Public Authority",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "संबंधित विभाग के प्रथम अपीलीय अधिकारी (FAA)",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "time_limit_days": 30,
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ]
+  },
+  {
+    "id": "rti-first-appeal",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Filing First Appeal Against Incomplete, Misleading, or Refused RTI Reply",
+      "hi": "अधूरे, गलत या अस्वीकृत आरटीआई जवाब के खिलाफ प्रथम अपील (First Appeal)"
+    },
+    "situations": {
+      "en": [
+        "PIO gave incomplete or irrelevant reply to my RTI application",
+        "My RTI was wrongly rejected without citing a valid section",
+        "How do I file a First Appeal in RTI and is there any fee",
+        "What is the time limit to file RTI First Appeal",
+        "PIO refused information saying it is third-party without consulting or explaining",
+        "Officer gave vague answer to dodge my RTI question",
+        "How long does the First Appellate Authority take to decide an appeal",
+        "Can I file RTI First Appeal online on rtionline.gov.in"
+      ],
+      "hi": [
+        "जन सूचना अधिकारी ने मेरी आरटीआई का अधूरा या टालमटोल वाला जवाब दिया है",
+        "बिना किसी सही कारण के मेरी आरटीआई खारिज कर दी गई अब क्या करूं",
+        "आरटीआई की प्रथम अपील (First Appeal) कैसे और कितने दिन में करें और क्या फीस लगती है",
+        "rti ka galat ya adhura jawab aaya hai first appeal kaise kare",
+        "first appeal file karne ki time limit aur fees kya hai",
+        "pio ne bina wajah rti reject kar di",
+        "first appellate authority ko kitne din me faisla dena hota hai",
+        "online rti first appeal kaise bharte hain"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Section 19(1) & 19(6)",
+      "passage": "Any person who does not receive a decision within the time specified or is aggrieved by a decision of the Central Public Information Officer or State Public Information Officer, as the case may be, may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal to such officer who is senior in rank to the Public Information Officer. An appeal shall be disposed of within thirty days of the receipt of the appeal or within such extended period not exceeding a total of forty-five days.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "If you got no reply in 30 days, or got an incomplete/wrong refusal, you can file a First Appeal within 30 days to the senior First Appellate Authority (FAA) of the same department. There is ZERO fee for a First Appeal (Central RTI), and the FAA must decide within 30 days (max 45 days).",
+      "hi": "यदि 30 दिन में जवाब न मिले या अधूरा/गलत जवाब मिले, तो आप 30 दिनों के भीतर उसी विभाग के वरिष्ठ अधिकारी 'प्रथम अपीलीय अधिकारी' (FAA) के पास प्रथम अपील कर सकते हैं। केंद्रीय आरटीआई में प्रथम अपील की कोई फीस नहीं है और इसका निपटारा 30 (अधिकतम 45) दिन में होना जरूरी है।"
+    },
+    "limits": {
+      "en": "Do not add completely new questions in a First Appeal that were never asked in the original RTI; focus on the unanswered or wrongly denied points.",
+      "hi": "प्रथम अपील में बिल्कुल नए प्रश्न न जोड़ें; केवल मूल आरटीआई के उन बिंदुओं को उठाएं जिनका जवाब नहीं मिला या गलत मिला।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2005-10-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Copy of original RTI application and fee receipt",
+        "Copy of PIO's reply (if received) or proof of 30-day expiry",
+        "Point-by-point explanation of why the reply is incomplete or denial is invalid"
+      ],
+      "hi": [
+        "मूल आरटीआई आवेदन व शुल्क रसीद की प्रति",
+        "PIO के जवाब की प्रति (या 30 दिन पूरे होने का सबूत)",
+        "बिंदुवार कारण कि जवाब अधूरा या अस्वीकृति गलत क्यों है"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Note the FAA's name/designation (usually printed at the bottom of the PIO reply or department website).",
+        "Submit the First Appeal online via rtionline.gov.in (or by Speed Post) within 30 days—no fee required.",
+        "Request an opportunity for personal/video hearing if needed."
+      ],
+      "hi": [
+        "PIO के उत्तर के नीचे या विभाग की वेबसाइट से FAA का पद/पता नोट करें।",
+        "30 दिन के भीतर rtionline.gov.in (या स्पीड पोस्ट) से मुफ्त प्रथम अपील भेजें।",
+        "जरूरत होने पर सुनवाई का अवसर देने का अनुरोध भी लिखें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "First Appellate Authority (FAA) — Senior Officer in Same Department",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "प्रथम अपीलीय अधिकारी (FAA) — विभाग के वरिष्ठ अधिकारी",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "time_limit_days": 30,
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ]
+  },
+  {
+    "id": "rti-second-appeal-cic",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Second Appeal to Information Commission (CIC / SIC) & Penalty on PIO",
+      "hi": "सूचना आयोग (CIC / SIC) में द्वितीय अपील और अधिकारी पर जुर्माना"
+    },
+    "situations": {
+      "en": [
+        "First Appellate Authority also ignored my appeal after 45 days",
+        "How do I file a Second Appeal before the Central Information Commission (CIC)",
+        "What is the time limit to file RTI Second Appeal",
+        "Can the Information Commission impose a fine on a PIO who hides records",
+        "FAA rejected my RTI appeal unfairly without hearing",
+        "Where to complain directly to CIC under Section 18 if PIO abuses applicants",
+        "What documents are needed for CIC or State Information Commission appeal",
+        "What is the maximum penalty on an officer for violating RTI Act"
+      ],
+      "hi": [
+        "प्रथम अपीलीय अधिकारी ने भी 45 दिन में कोई जवाब नहीं दिया अब आगे कहां अपील करें",
+        "केंद्रीय या राज्य सूचना आयोग (CIC / SIC) में द्वितीय अपील कैसे दर्ज करें",
+        "द्वितीय अपील करने की समय सीमा कितने दिन है और क्या अधिकारी पर जुर्माना लग सकता है",
+        "first appeal ka bhi jawab nahi aaya CIC me second appeal kaise kare",
+        "second appeal file karne ki time limit kitni hoti hai",
+        "pio par 25000 jurmana kab lagta hai",
+        "state information commission me complaint kaise kare",
+        "cic portal par online appeal kaise daalte hain"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Sections 19(3) & 20(1)",
+      "passage": "A second appeal against the decision under sub-section (1) shall lie within ninety days from the date on which the decision should have been made or was actually received, with the Central Information Commission or the State Information Commission. Where the Commission is of the opinion that the Public Information Officer has without any reasonable cause refused or delayed information, it shall impose a penalty of two hundred and fifty rupees each day till information is furnished, subject to a maximum of twenty-five thousand rupees.",
+      "url": "https://cic.gov.in/"
+    },
+    "plain": {
+      "en": "If the First Appellate Authority rejects your appeal or fails to decide within 45 days, you can file a Second Appeal before the Central Information Commission (cic.gov.in) or your State Information Commission within 90 days. Under Section 20, the Commission can fine an erring PIO Rs 250/day up to Rs 25,000.",
+      "hi": "यदि प्रथम अपीलीय अधिकारी अपील खारिज कर दे या 45 दिन में फैसला न दे, तो आप 90 दिनों के भीतर केंद्रीय सूचना आयोग (cic.gov.in) या राज्य सूचना आयोग में द्वितीय अपील कर सकते हैं। धारा 20 के तहत आयोग दोषी अधिकारी पर 250 रुपये प्रतिदिन (अधिकतम 25,000 रुपये) जुर्माना लगा सकता है।"
+    },
+    "limits": {
+      "en": "File Second Appeal within 90 days of the FAA's order (or 90 days after the 45-day FAA window expires). Self-attest every attached page for CIC filings.",
+      "hi": "द्वितीय अपील FAA आदेश (या 45 दिन पूरे होने) के 90 दिन के भीतर करें और सभी संलग्न दस्तावेजों को स्व-सत्यापित (Self-attest) करें।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2005-10-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Self-attested copies of original RTI, PIO reply (if any), First Appeal, and FAA order",
+        "Postal/online tracking receipts proving timelines",
+        "Signed index and appeal memo seeking information & Section 20 penalty"
+      ],
+      "hi": [
+        "मूल आरटीआई, PIO उत्तर, प्रथम अपील और FAA आदेश की स्व-सत्यापित प्रतियां",
+        "समयसीमा साबित करने वाली डाक/ऑनलाइन रसीदें",
+        "सूचकांक और अपील ज्ञापन (धारा 20 जुर्माने के अनुरोध सहित)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Compile and self-attest all RTI, First Appeal, and postal/portal records.",
+        "File Second Appeal online at dsscic.nic.in / cic.gov.in (for Central authorities) or your State Information Commission within 90 days.",
+        "Attend the CIC/SIC video or in-person hearing on the scheduled date."
+      ],
+      "hi": [
+        "मूल आरटीआई, प्रथम अपील और सभी रसीदों की स्व-सत्यापित फाइल बनाएं।",
+        "90 दिन के भीतर cic.gov.in (केंद्रीय) या राज्य सूचना आयोग के पोर्टल पर द्वितीय अपील दर्ज करें।",
+        "निर्धारित तारीख पर वीडियो या व्यक्तिगत सुनवाई में उपस्थित हों।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Central Information Commission (CIC) / State Information Commission (SIC)",
+        "helpline": "011-26105021 / cic.gov.in",
+        "url": "https://cic.gov.in/"
+      },
+      "hi": {
+        "authority": "केंद्रीय सूचना आयोग (CIC) / राज्य सूचना आयोग (SIC)",
+        "helpline": "011-26105021 / cic.gov.in",
+        "url": "https://cic.gov.in/"
+      }
+    },
+    "time_limit_days": 90,
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ]
+  },
+  {
+    "id": "rti-exemptions-what-not-covered",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "What RTI Covers vs Private Companies & Section 8 Exemptions",
+      "hi": "आरटीआई किस पर लागू होती है, प्राइवेट कंपनियां और धारा 8 की छूट"
+    },
+    "situations": {
+      "en": [
+        "Can I file an RTI directly against a private bank or private telecom company",
+        "PIO rejected my RTI citing Section 8(1)(j) personal information",
+        "Are private schools or private hospitals covered under RTI",
+        "How can I get information about a private company regulated by government via RTI",
+        "What information is exempt from disclosure under Section 8 of RTI Act",
+        "Does RTI apply to Aadhaar UIDAI, public sector banks, and government schools",
+        "Can someone get my personal salary or bank balance using RTI",
+        "Why did department refuse RTI quoting third party privacy"
+      ],
+      "hi": [
+        "क्या मैं किसी प्राइवेट बैंक, निजी स्कूल या प्राइवेट कंपनी के खिलाफ सीधे आरटीआई लगा सकता हूं",
+        "अधिकारी ने धारा 8(1)(j) निजी जानकारी बताकर मेरी आरटीआई खारिज कर दी",
+        "आरटीआई एक्ट की धारा 8 के तहत कौन-सी जानकारी देने से मना किया जा सकता है",
+        "kya private company ya private school par rti lag sakti hai",
+        "section 8(1)(j) personal information keh kar rti reject kar di",
+        "private hospital ki jankari rti se kaise milegi",
+        "kya koi rti lagakar kisi aur ki salary ya bank balance jaan sakta hai",
+        "rti act me kaunsi jankari exempt hoti hai"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Sections 2(f), 2(h) & 8(1)",
+      "passage": "Public authority means any authority or body or institution of self-government established or constituted by or under the Constitution, by Parliament or State Legislature, or a body owned, controlled or substantially financed by appropriate Government. Information includes information relating to any private body which can be accessed by a public authority under any other law. Section 8 exempts information affecting national security, cabinet papers, trade secrets, or personal information having no relationship to any public activity or interest unless larger public interest justifies disclosure.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "RTI applies directly to government bodies, public sector banks/PSUs, and NGOs/bodies substantially funded by government—NOT directly to purely private companies. However, under Section 2(f), you CAN file an RTI with the government regulator (like RBI, SEBI, CBSE, Municipal Corporation) asking for records they legally hold or can access about a private body. Purely personal third-party details are protected under Section 8(1)(j).",
+      "hi": "आरटीआई सीधे सरकारी विभागों, सरकारी बैंकों और सरकार से अनुदानित संस्थाओं पर लागू होती है—सीधे निजी कंपनियों पर नहीं। लेकिन धारा 2(f) के तहत आप सरकारी नियामक (जैसे RBI, CBSE, नगर निगम) से उन निजी संस्थानों का वह डेटा मांग सकते हैं जो सरकार के पास उपलब्ध है। तीसरे व्यक्ति की निजी जानकारी धारा 8(1)(j) में सुरक्षित रहती है।"
+    },
+    "limits": {
+      "en": "To overcome a Section 8(1)(j) denial in public matters (e.g., government tenders or public appointments), explain clearly in your First Appeal what larger public interest justifies disclosure.",
+      "hi": "सार्वजनिक कार्यों में धारा 8(1)(j) से मना होने पर प्रथम अपील में बताएं कि जानकारी में व्यापक जनहित (Larger Public Interest) कैसे जुड़ा है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2005-10-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Name of the relevant Government Regulator overseeing the private entity (RBI, TRAI, Education Dept, etc.)",
+        "Copy of PIO's rejection order citing Section 8",
+        "Arguments showing larger public interest or public money involvement"
+      ],
+      "hi": [
+        "निजी संस्था को नियंत्रित करने वाले सरकारी नियामक का नाम (RBI, शिक्षा विभाग आदि)",
+        "धारा 8 का हवाला देने वाले PIO अस्वीकृति आदेश की प्रति",
+        "जनहित या सरकारी धन के उपयोग से जुड़ा तर्क"
+      ]
+    },
+    "steps": {
+      "en": [
+        "If targeting a private school/bank/hospital, address the RTI to the Government Regulator (District Education Officer, RBI, Health Dept) asking for inspection/compliance records under Section 2(f).",
+        "If wrongly denied under Section 8, file a First Appeal explaining why the exemption does not apply or why public interest outweighs privacy."
+      ],
+      "hi": [
+        "निजी स्कूल/बैंक/अस्पताल के मामले में आरटीआई संबंधित सरकारी नियामक (DEO, RBI, स्वास्थ्य विभाग) को धारा 2(f) के तहत भेजें।",
+        "धारा 8 के गलत उपयोग पर प्रथम अपील में बताएं कि छूट लागू क्यों नहीं होती या जनहित बड़ा क्यों है।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Concerned Regulator's PIO / First Appellate Authority / CIC",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "संबंधित नियामक के PIO / प्रथम अपीलीय अधिकारी / CIC",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "time_limit_days": 30,
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ]
+  },
+  {
+    "id": "rti-inspection-records",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Right to Inspect Government Files, Works, and Material Samples",
+      "hi": "सरकारी फाइलों, निर्माण कार्य और सामग्री के नमूनों का निरीक्षण करने का अधिकार"
+    },
+    "situations": {
+      "en": [
+        "Can I inspect physical government files and register under RTI before paying for 1000 pages",
+        "Department is asking Rs 4000 copying fee for huge files I only want to check a few pages",
+        "Can citizens inspect road construction work or take certified material notes under RTI",
+        "What is the fee for inspecting government files under RTI Act",
+        "PIO says records are too voluminous to photocopy so request rejected",
+        "How to ask for file inspection under Section 2(j) of RTI",
+        "Is the first hour of RTI file inspection free",
+        "Can I inspect answer sheets or service records under RTI"
+      ],
+      "hi": [
+        "हजारों पन्नों की फोटोकॉपी का पैसा देने से पहले क्या मैं सरकारी फाइल खुद देखकर जरूरी पन्ने चुन सकता हूं",
+        "विभाग ने बहुत बड़ी फाइल बताकर 4000 रुपये कॉपी शुल्क मांगा है क्या करूं",
+        "क्या आरटीआई के तहत सरकारी काम, निर्माण या फाइलों का निरीक्षण किया जा सकता है",
+        "rti ke tahat sarkari file inspection kaise kar sakte hain",
+        "pio bol raha hai record bahut bada hai photocopy nahi de sakte",
+        "file inspection ke pahle ghante ki fees free hoti hai kya",
+        "section 2(j) rti me kya kya adhikar milte hain",
+        "answer sheet ya service book rti me dekh sakte hain kya"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Section 2(j) & RTI Rules, 2012 Rule 4",
+      "passage": "Right to information means the right to information accessible under this Act which is held by or under the control of any public authority and includes the right to (i) inspection of work, documents, records; (ii) taking notes, extracts or certified copies of documents or records; (iii) taking certified samples of material; (iv) obtaining information in diskettes, floppies, tapes, video cassettes or any other electronic mode.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "RTI is not limited to paper photocopies: Section 2(j) gives you the right to physically inspect government files, works, and records, take notes, and select only the exact pages you want copied (at Rs 2/page) or request electronic copies. Under Central RTI Rules, the FIRST HOUR of file inspection is completely FREE (Rs 5 per subsequent hour).",
+      "hi": "आरटीआई सिर्फ फोटोकॉपी तक सीमित नहीं है: धारा 2(j) आपको सरकारी फाइलों, दस्तावेजों और निर्माण कार्य का भौतिक निरीक्षण करने, नोट्स लेने और केवल जरूरी पन्नों की कॉपी (2 रु/पृष्ठ) या डिजिटल कॉपी लेने का अधिकार देती है। केंद्रीय नियमों के तहत फाइल निरीक्षण का पहला 1 घंटा पूरी तरह मुफ्त है।"
+    },
+    "limits": {
+      "en": "A PIO cannot reject a request solely because files are voluminous under Section 7(9); instead, they should offer inspection of records so you can pick relevant extracts.",
+      "hi": "केवल फाइल बड़ी होने के आधार पर आरटीआई खारिज नहीं की जा सकती; विभाग को फाइल निरीक्षण का अवसर देना चाहिए।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2005-10-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Original RTI application requesting inspection under Section 2(j)",
+        "PIO letter demanding excessive fees or claiming voluminous records"
+      ],
+      "hi": [
+        "धारा 2(j) के तहत निरीक्षण की मांग वाला मूल आरटीआई आवेदन",
+        "अत्यधिक शुल्क मांगने या रिकॉर्ड बड़ा बताने वाला PIO का पत्र"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Specify in your RTI (or First Appeal) that you seek 'inspection of concerned files/records under Section 2(j) followed by certified copies of selected pages'.",
+        "Visit on the scheduled inspection date, note exact file numbers/pages during the free first hour, and pay Rs 2/page only for needed sheets."
+      ],
+      "hi": [
+        "अपने आरटीआई (या प्रथम अपील) में स्पष्ट लिखें कि आप 'धारा 2(j) के तहत फाइल का निरीक्षण कर चयनित पन्नों की प्रमाणित प्रति' चाहते हैं।",
+        "तय तारीख पर जाएं, पहले मुफ्त घंटे में जरूरी पन्ने चुनें और केवल उन्हीं के लिए 2 रुपये प्रति पृष्ठ शुल्क दें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Concerned Public Authority PIO / First Appellate Authority",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "संबंधित विभाग के PIO / प्रथम अपीलीय अधिकारी",
+        "helpline": "rtionline.gov.in",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "time_limit_days": 30,
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ]
+  },
+  {
+    "id": "rti-48hr-life-and-liberty",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Urgent 48-Hour RTI Reply for Life or Liberty Matters",
+      "hi": "जीवन या स्वतंत्रता से जुड़े मामलों में 48 घंटे के भीतर अनिवार्य RTI जवाब"
+    },
+    "situations": {
+      "en": [
+        "Person is wrongfully detained or urgent medical aid/pension is stuck threatening life, need 48-hour RTI",
+        "How to file an urgent RTI that PIO must answer within 48 hours instead of 30 days",
+        "Emergency hospital record or wrongful jail detention details needed under RTI Sec 7(1)",
+        "PIO ignored my 48-hour life and liberty RTI request and said wait 30 days",
+        "Life-saving medicine or disability pension stopped arbitrarily, can I use 48-hour RTI",
+        "What counts as life and liberty under RTI Act Section 7(1) proviso",
+        "Urgent RTI for missing person police custody details",
+        "Need immediate government action records affecting personal liberty within 48 hours"
+      ],
+      "hi": [
+        "जीवन या व्यक्तिगत स्वतंत्रता से जुड़े आपात मामले में 48 घंटे में आरटीआई जवाब कैसे मांगें",
+        "अवैध हिरासत, मेडिकल इलाज या बुजुर्ग पेंशन रुकने पर 48 घंटे वाली RTI फाइल करनी है",
+        "पीआईओ ने धारा 7(1) के 48 घंटे वाले आवेदन को 30 दिन कहकर टाल दिया",
+        "48 ghante wali urgent life and liberty RTI kaise file karein",
+        "agar RTI me life or liberty ka mamla ho toh kitne din me jawab milta hai",
+        "जीवनरक्षक इलाज या जरूरी राशन/पेंशन से जुड़े दस्तावेज 48 घंटे में चाहिए",
+        "पुलिस हिरासत या लापता व्यक्ति से जुड़ी जानकारी 48 घंटे में मांगनी है",
+        "RTI Section 7(1) proviso 48 hours reply rule"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Section 7(1) Proviso",
+      "passage": "Provided that where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request.",
+      "url": "https://rtionline.gov.in/"
+    },
+    "plain": {
+      "en": "While normal RTIs have a 30-day limit, the proviso to RTI Section 7(1) requires the PIO to supply information within 48 hours if it genuinely concerns the 'life or liberty' of a person (such as illegal detention, urgent life-saving medical care, or threat to survival). You must state the life/liberty urgency clearly in the header.",
+      "hi": "सामान्य RTI की समयसीमा 30 दिन है, लेकिन धारा 7(1) के परंतुक के अनुसार यदि मांगी गई जानकारी किसी व्यक्ति के 'जीवन या स्वतंत्रता' (Life or Liberty) से जुड़ी है (जैसे अवैध हिरासत या जीवनरक्षक इलाज), तो PIO को 48 घंटे के भीतर जवाब देना अनिवार्य है।"
+    },
+    "limits": {
+      "en": "Routine service, transfer, or property grievances without imminent threat to life/liberty do not qualify for the 48-hour track and revert to 30 days.",
+      "hi": "सामान्य प्रशासनिक या संपत्ति विवाद जिनमें जीवन/स्वतंत्रता का तात्कालिक खतरा न हो, वे 30-दिवसीय नियम में ही आते हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "RTI application prominently superscribed 'LIFE OR LIBERTY — SECTION 7(1) PROVISO (48 HOURS)'",
+        "Brief facts/proof explaining the imminent threat to life or personal liberty",
+        "Hand-delivery / Speed Post / online timestamp receipt",
+        "First Appeal / Complaint record if PIO fails to reply within 48 hours"
+      ],
+      "hi": [
+        "आवेदन के ऊपर स्पष्ट रूप से लिखा हो: 'जीवन व स्वतंत्रता — धारा 7(1) (48 घंटे)'",
+        "जीवन या स्वतंत्रता के तात्कालिक खतरे का संक्षिप्त विवरण/प्रमाण",
+        "जमा करने की समय-मुहर वाली रसीद / ऑनलाइन पावती",
+        "48 घंटे में जवाब न मिलने पर प्रथम अपील या CIC/SIC शिकायत"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Mark the top of your RTI clearly: 'CONCERNS LIFE OR LIBERTY — RTI SEC 7(1) PROVISO (48 HOURS)' and briefly state why.",
+        "Submit via rtionline.gov.in AND hand-deliver/email to the PIO's official address so receipt is instant.",
+        "If no reply arrives within 48 hours, file an immediate First Appeal and an urgent Section 18 complaint before the Information Commission."
+      ],
+      "hi": [
+        "RTI आवेदन के शीर्ष पर स्पष्ट लिखें: 'जीवन या स्वतंत्रता से संबंधित — धारा 7(1) (48 घंटे)' और कारण बताएं।",
+        "rtionline.gov.in के साथ-साथ PIO को ईमेल या हाथों-हाथ देकर तुरंत पावती लें।",
+        "48 घंटे में जवाब न मिलने पर तुरंत प्रथम अपील और सूचना आयोग में धारा 18 की शिकायत दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Public Information Officer (PIO) / First Appellate Authority / CIC or State Information Commission",
+        "helpline": "112 (if immediate danger) / 15100",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "जन सूचना अधिकारी (PIO) / प्रथम अपीलीय प्राधिकारी / सूचना आयोग",
+        "helpline": "112 (if immediate danger) / 15100",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ],
+    "notice_template": {
+      "en": "URGENT — CONCERNS LIFE OR LIBERTY UNDER SECTION 7(1) PROVISO, RTI ACT, 2005 (48-HOUR STATUTORY DEADLINE)\n\nTo The Public Information Officer (PIO),\n[Department Name & Address]\n\n1. Applicant: [Your Name], [Address / Phone]\n2. Urgency Basis: This request directly concerns the life/personal liberty of [Person Name] because [Brief Reason].\n3. Information Sought (Required within 48 hours):\n   a) [Point 1]\n   b) [Point 2]\n4. Fee: INR 10 attached [or BPL exempt].\n\nDate: [Date]\nSignature: [Your Name]",
+      "hi": "अति आवश्यक — जीवन व स्वतंत्रता से संबंधित आवेदन (RTI अधिनियम, 2005 की धारा 7(1) — 48 घंटे समयसीमा)\n\nसेवा में जन सूचना अधिकारी (PIO),\n[विभाग का नाम व पता]\n\n1. आवेदक: [आपका नाम], [पता / मोबाइल]\n2. तात्कालिकता का आधार: यह जानकारी [व्यक्ति का नाम] के जीवन/स्वतंत्रता से संबंधित है क्योंकि [संक्षिप्त कारण]।\n3. 48 घंटे में वांछित जानकारी:\n   क) [बिंदु 1]\n   ख) [बिंदु 2]\n4. शुल्क: 10 रुपये संलग्न [अथवा BPL छूट]।\n\nदिनांक: [तारीख]\nहस्ताक्षर: [आपका नाम]"
+    },
+    "time_limit_days": 2,
+    "time_limit_note": {
+      "en": "Section 7(1) Proviso mandates reply within 48 hours for life or liberty requests.",
+      "hi": "धारा 7(1) के अनुसार जीवन या स्वतंत्रता से जुड़े आवेदन पर 48 घंटे में जवाब देना अनिवार्य है।"
+    }
+  },
+  {
+    "id": "rti-third-party-privacy-sec11",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "PIO Refused RTI Citing 'Third Party' or Personal Privacy (Sec 8(1)(j) / Sec 11)",
+      "hi": "PIO द्वारा 'तृतीय पक्ष' या 'निजता' (धारा 8(1)(j) / 11) बताकर RTI खारिज करना"
+    },
+    "situations": {
+      "en": [
+        "PIO rejected my RTI saying it is third-party personal information under Section 8(1)(j)",
+        "Government office refused contractor bill or beneficiary list claiming third party privacy",
+        "PIO did not even follow Section 11 notice to third party and blindly rejected RTI",
+        "Can public works expenditure or merit list marks be denied as personal info",
+        "Office denied attendance/salary register of government staff citing privacy",
+        "PIO cited Section 8(1)(j) to hide corruption in scholarship or ration distribution",
+        "How to challenge wrong third-party rejection in RTI First Appeal",
+        "PIO refused information saying third party did not give consent"
+      ],
+      "hi": [
+        "PIO ने मेरी आरटीआई यह कहकर खारिज कर दी कि यह तीसरे पक्ष की निजी जानकारी (धारा 8(1)(j)) है",
+        "सरकारी दफ्तर ने ठेकेदार के बिल या लाभार्थी सूची देने से 'थर्ड पार्टी' कहकर मना कर दिया",
+        "सरकारी कामकाज व जनहित से जुड़ी जानकारी को निजता बताकर छिपाया जा रहा है",
+        "PIO ne third party privacy Section 8(1)(j) bata kar RTI reject kar di",
+        "kya sarkaari thekedar ke bill aur beneficiary list third party me aate hain",
+        "धारा 11 का नोटिस दिए बिना ही पीआईओ ने थर्ड पार्टी कहकर आवेदन रद्द कर दिया",
+        "सार्वजनिक वितरण या छात्रवृत्ति सूची को निजी जानकारी बताकर रोक लिया गया",
+        "galat third party RTI rejection ke khilaf First Appeal kaise karein"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Sections 8(1)(j), 11 & 10 (Severability)",
+      "passage": "Section 8(1)(j) does not bar information that relates to public activity or interest, or where the larger public interest justifies disclosure; moreover, Section 11 is a procedure to hear a third party and is NOT a standalone exemption—non-exempt parts must be severed and supplied under Section 10.",
+      "url": "https://rtionline.gov.in/"
+    },
+    "plain": {
+      "en": "Third-party veto is a common myth: under Section 11, the third party's objection is advisory, not final, and public-fund expenditure, public-project contracts, and beneficiary eligibility lists generally serve larger public interest. Even if one column is personal (like phone/Aadhaar), the PIO must sever it under Section 10 and give the rest.",
+      "hi": "तीसरे पक्ष की असहमति अंतिम नहीं होती: धारा 11 केवल सुनवाई की प्रक्रिया है, कोई छूट नहीं। सरकारी धन के खर्च, ठेके और जनहित की जानकारी धारा 8(1)(j) से बाहर मानी जाती है। यदि किसी हिस्से में व्यक्तिगत विवरण हो, तो धारा 10 के तहत उसे हटाकर शेष जानकारी देना अनिवार्य है।"
+    },
+    "limits": {
+      "en": "Purely personal service records (tax returns, medical files, ACRs) of employees without demonstrated larger public interest are protected under Supreme Court precedent (Girish Ramchandra Deshpande).",
+      "hi": "बिना बड़े जनहित के किसी कर्मचारी के विशुद्ध निजी रिकॉर्ड (आयकर, मेडिकल फाइल) धारा 8(1)(j) में संरक्षित रहते हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Original RTI application and the PIO's Section 8(1)(j) / 11 rejection order",
+        "Reasons showing public funds, public activity, or larger public interest",
+        "Specific request for partial disclosure under Section 10 (severability)",
+        "First Appeal filed within 30 days of receiving the rejection"
+      ],
+      "hi": [
+        "मूल RTI आवेदन और PIO का धारा 8(1)(j) / 11 अस्वीकृति आदेश",
+        "यह दर्शाने के कारण कि मामला सरकारी धन व व्यापक जनहित से जुड़ा है",
+        "धारा 10 के तहत आंशिक जानकारी देने की मांग",
+        "अस्वीकृति आदेश के 30 दिनों में दायर प्रथम अपील"
+      ]
+    },
+    "steps": {
+      "en": [
+        "File a First Appeal within 30 days arguing: (a) Sec 11 is not an exemption, (b) public expenditure serves larger public interest, and (c) apply Sec 10 severability.",
+        "Cite the proviso to Sec 8(1)(j): information that cannot be denied to Parliament or State Legislature cannot be denied to a citizen.",
+        "If First Appeal fails, file Second Appeal before CIC/SIC within 90 days."
+      ],
+      "hi": [
+        "30 दिनों के भीतर प्रथम अपील दायर कर लिखें कि धारा 11 कोई छूट नहीं है, मामला सरकारी धन/जनहित से जुड़ा है, और धारा 10 के तहत आंशिक जानकारी दी जाए।",
+        "धारा 8(1)(j) के परंतुक का हवाला दें (जो जानकारी संसद/विधानसभा को दी जा सकती है, वह नागरिक को भी देनी होगी)।",
+        "प्रथम अपील असफल होने पर 90 दिनों में सूचना आयोग में द्वितीय अपील करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "First Appellate Authority (FAA) / Central or State Information Commission",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "प्रथम अपीलीय प्राधिकारी (FAA) / केंद्रीय या राज्य सूचना आयोग",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ],
+    "notice_template": {
+      "en": "Subject: First Appeal Under Section 19(1), RTI Act, 2005 — Improper Sec 8(1)(j)/Sec 11 Rejection\n\nTo The First Appellate Authority (FAA),\n[Department Name]\n\nMy RTI dated [Date] was wrongly rejected citing Section 8(1)(j)/11. The information sought pertains to public expenditure/activity and serves larger public interest. Further, Section 11 is procedural, not an exemption, and personal identifiers (if any) can be severed under Section 10. Kindly direct the PIO to supply the information free of cost.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: RTI अधिनियम धारा 19(1) के अंतर्गत प्रथम अपील — धारा 8(1)(j)/11 के गलत अस्वीकरण के विरुद्ध\n\nसेवा में प्रथम अपीलीय प्राधिकारी (FAA),\n[विभाग का नाम]\n\nमेरा RTI आवेदन दिनांक [तारीख] धारा 8(1)(j)/11 बताकर गलत तरीके से खारिज किया गया है। मांगी गई जानकारी सरकारी व्यय व जनहित से जुड़ी है। यदि कोई निजी विवरण हो तो धारा 10 के तहत उसे हटाकर शेष जानकारी निःशुल्क प्रदान करने का आदेश दें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 30,
+    "time_limit_note": {
+      "en": "File First Appeal within 30 days of receiving the PIO's rejection order.",
+      "hi": "PIO का अस्वीकृति आदेश मिलने के 30 दिनों के भीतर प्रथम अपील दायर करें।"
+    }
+  },
+  {
+    "id": "rti-public-works-social-audit",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Inspecting Public Works, Road/Ration Bills & Taking Material Samples",
+      "hi": "सड़क/निर्माण कार्य, राशन बिल की जांच और निर्माण सामग्री के सैंपल लेने का RTI अधिकार"
+    },
+    "situations": {
+      "en": [
+        "Newly built village or colony road broke within 2 months, how to inspect contractor bills",
+        "Can citizens take certified sample of road tar or cement used in government construction via RTI",
+        "Want to check MGNREGA muster roll, ration shop stock register, or panchayat spending",
+        "How to use RTI Section 2(j) to audit local municipal drainage or street light work",
+        "Contractor used poor material in school/road work, want copy of measurement book",
+        "Can I inspect government construction site and take samples under RTI",
+        "Gram panchayat refusing to show expenditure vouchers and work bills",
+        "How to inspect municipal repair bills and quality test reports under RTI"
+      ],
+      "hi": [
+        "गांव या मोहल्ले की नई बनी सड़क 2 महीने में ही टूट गई, ठेकेदार के बिल व जांच रिपोर्ट कैसे देखें",
+        "क्या नागरिक RTI के तहत सरकारी निर्माण सामग्री (सीमेंट/डामर) का प्रमाणित सैंपल ले सकते हैं",
+        "मनरेगा मस्टर रोल, राशन दुकान रजिस्टर या ग्राम पंचायत के खर्च का हिसाब कैसे देखें",
+        "sarkari sadak / construction ki quality aur bill RTI se kaise check karein",
+        "RTI Section 2(j)(iii) ke tahat construction material ka sample kaise lein",
+        "ग्राम पंचायत या नगर निगम के खर्च वाउचर और माप पुस्तिका (Measurement Book) देखनी है",
+        "ठेकेदार ने घटिया सामग्री लगाई है, इसकी जांच रिपोर्ट आरटीआई से कैसे मांगें",
+        "municipal work audit aur measurement book copy under RTI"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Section 2(j)(i)–(iii) & Section 4",
+      "passage": "'Right to information' means the right to information accessible under this Act which is held by or under the control of any public authority and includes the right to: (i) inspection of work, documents, records; (ii) taking notes, extracts or certified copies; (iii) taking certified samples of material.",
+      "url": "https://rtionline.gov.in/"
+    },
+    "plain": {
+      "en": "RTI is not just for paper copies—Section 2(j) explicitly grants every citizen the right to inspect public works, inspect Measurement Books (MB) and vouchers, and even take **certified samples of material** used in roads, schools, drains, or buildings.",
+      "hi": "RTI केवल कागज मांगने तक सीमित नहीं है—धारा 2(j) हर नागरिक को सरकारी निर्माण कार्य का निरीक्षण करने, माप पुस्तिका (MB) व बिल देखने, और सड़क/भवन में प्रयुक्त निर्माण सामग्री के **प्रमाणित सैंपल** लेने का स्पष्ट अधिकार देती है।"
+    },
+    "limits": {
+      "en": "Sample collection is done under PIO/engineer supervision at prescribed material cost; private non-public works are excluded.",
+      "hi": "सैंपल संग्रहण संबंधित अधिकारी की उपस्थिति व निर्धारित लागत पर होता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Photos/videos and exact location of the damaged road, drain, or public building",
+        "RTI application specifically citing Section 2(j)(i)-(iii) for Measurement Book & certified material samples",
+        "Payment receipt of INR 10 RTI fee",
+        "Inspection notes signed during the joint site/file visit"
+      ],
+      "hi": [
+        "टूटी सड़क, नाली या सरकारी भवन की फोटो/वीडियो व सटीक स्थान",
+        "धारा 2(j)(i)-(iii) का हवाला देते हुए माप पुस्तिका व सैंपल मांगने वाला RTI आवेदन",
+        "10 रुपये RTI शुल्क की रसीद",
+        "निरीक्षण के दौरान तैयार किए गए नोट्स"
+      ]
+    },
+    "steps": {
+      "en": [
+        "File an RTI seeking certified copies of Work Order, Measurement Book (MB), contractor bills, quality lab reports, and a date for Section 2(j)(iii) sample inspection.",
+        "During inspection (first hour of file inspection is free; Rs 5/hour thereafter), note discrepancies and verify photos.",
+        "If corruption or substandard work is found, escalate with certified RTI copies to Vigilance / Lokayukta / CPGRAMS."
+      ],
+      "hi": [
+        "RTI दायर कर वर्क ऑर्डर, माप पुस्तिका (MB), ठेकेदार के बिल, गुणवत्ता रिपोर्ट और धारा 2(j)(iii) के तहत सैंपल/निरीक्षण की तिथि मांगें।",
+        "फाइल निरीक्षण का पहला घंटा निःशुल्क होता है; अनियमितताएं नोट करें।",
+        "घटिया काम या गबन मिलने पर प्रमाणित RTI प्रतियों के साथ लोकायुक्त, विजिलेंस या CPGRAMS पर शिकायत करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Public Information Officer (PWD / Municipal / Panchayat) / State Vigilance / Lokayukta",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://rtionline.gov.in/"
+      },
+      "hi": {
+        "authority": "जन सूचना अधिकारी (PWD / नगर निगम / पंचायत) / विजिलेंस / लोकायुक्त",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://rtionline.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ],
+    "notice_template": {
+      "en": "Subject: RTI Application under Section 2(j)(i)-(iii) for Work Inspection, Measurement Book & Certified Material Samples\n\nTo The Public Information Officer (PIO),\n[PWD / Municipal / Panchayat Office]\n\nPlease provide under the RTI Act, 2005:\n1. Certified copies of Work Order, Measurement Book (MB), quality test report, and bills for [Work Name & Location].\n2. A convenient date/time under Section 2(j)(i) & (iii) to inspect the work/records and collect certified material samples.\n\nFee: INR 10 enclosed.\nSignature: [Your Name]\n[Phone / Date]",
+      "hi": "विषय: धारा 2(j)(i)-(iii) के तहत निर्माण कार्य निरीक्षण, माप पुस्तिका व प्रमाणित सैंपल लेने हेतु RTI आवेदन\n\nसेवा में जन सूचना अधिकारी (PIO),\n[PWD / नगर निगम / पंचायत कार्यालय]\n\nकृपया RTI अधिनियम, 2005 के तहत प्रदान करें:\n1. [कार्य का नाम व स्थान] के वर्क ऑर्डर, माप पुस्तिका (MB), गुणवत्ता जांच रिपोर्ट व भुगतान बिलों की प्रमाणित प्रतियां।\n2. धारा 2(j)(i) व (iii) के अंतर्गत कार्य निरीक्षण व सामग्री का प्रमाणित सैंपल लेने हेतु तिथि व समय।\n\nशुल्क: 10 रुपये संलग्न।\nहस्ताक्षर: [आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 30
+  },
+  {
+    "id": "rti-penalty-on-pio-compensation",
+    "category": "rti",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Seeking Rs 250/Day Penalty on PIO & Citizen Compensation (Sec 20)",
+      "hi": "जानबूझकर जानकारी रोकने वाले PIO पर 250 रुपये/दिन जुर्माना व मुआवजा (धारा 20)"
+    },
+    "situations": {
+      "en": [
+        "PIO deliberately ignored my RTI and First Appeal order for months",
+        "How to get Rs 250 per day penalty imposed on a negligent Public Information Officer",
+        "PIO gave false or misleading information in RTI reply, what penalty applies",
+        "Can I claim compensation under Section 19(8)(b) for losses caused by RTI delay",
+        "Even after First Appellate Authority ordered disclosure, PIO refused to give files",
+        "How to file a Section 18 complaint directly to Information Commission for penalty",
+        "PIO destroyed or hid records requested in RTI",
+        "Seeking action against erring PIO under RTI Section 20"
+      ],
+      "hi": [
+        "PIO ने जानबूझकर कई महीनों से मेरी आरटीआई और प्रथम अपील के आदेश को अनदेखा किया है",
+        "लापरवाह PIO पर 250 रुपये प्रतिदिन (अधिकतम 25,000) जुर्माना कैसे लगवाएं",
+        "PIO ने आरटीआई के जवाब में झूठी या भ्रामक जानकारी दी है, क्या सजा होगी",
+        "RTI me galat ya jhoothi jankari dene par PIO par penalty kaise lagwayein",
+        "First Appeal ke order ke baad bhi PIO jankari nahi de raha hai",
+        "सूचना में देरी से हुए नुकसान के लिए धारा 19(8)(b) के तहत मुआवजा कैसे मांगें",
+        "RTI धारा 18 और धारा 20 के तहत सीधे सूचना आयोग में शिकायत कैसे करें",
+        "PIO par 25000 jurmana aur disciplinary action ke liye application"
+      ]
+    },
+    "source": {
+      "act": "Right to Information Act, 2005",
+      "section": "Sections 18, 19(8)(b) & 20",
+      "passage": "Where the Central or State Information Commission is of the opinion that the PIO has without any reasonable cause refused to receive an application, or not furnished information within the time specified, or malafidely denied or knowingly given incorrect/incomplete information, it shall impose a penalty of Rs 250 each day till information is furnished (maximum Rs 25,000), and may recommend disciplinary action.",
+      "url": "https://cic.gov.in/"
+    },
+    "plain": {
+      "en": "If a PIO delays without reasonable cause, ignores an FAA order, or knowingly gives false/misleading information, you can petition the Central/State Information Commission under Section 18 / 19(3) seeking Rs 250/day penalty (up to Rs 25,000) under Section 20(1), disciplinary action under Section 20(2), and citizen compensation under Section 19(8)(b).",
+      "hi": "यदि PIO बिना उचित कारण देरी करे, प्रथम अपील आदेश न माने, या जानबूझकर गलत/अधूरी जानकारी दे, तो आप सूचना आयोग (CIC/SIC) में धारा 20(1) के तहत 250 रुपये/दिन (अधिकतम 25,000 रुपये) जुर्माना, धारा 20(2) के तहत विभागीय कार्रवाई तथा धारा 19(8)(b) के तहत मुआवजे की मांग कर सकते हैं।"
+    },
+    "limits": {
+      "en": "In a standalone Section 18 complaint, the Commission imposes penalty/inquiry; to obtain the actual documents as well, file a Section 19(3) Second Appeal (or pair both).",
+      "hi": "दस्तावेज प्राप्त करने के लिए धारा 19(3) की द्वितीय अपील दायर करना आवश्यक होता है; केवल धारा 18 में जुर्माना/जांच होती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Original RTI application, postal/online receipt, and proof of 30-day lapse or false reply",
+        "First Appeal & FAA order (if passed) showing PIO non-compliance",
+        "Proof demonstrating how the reply is factually false or deliberately delayed",
+        "Specific prayer citing Sec 20(1) penalty, Sec 20(2) disciplinary action, and Sec 19(8)(b) compensation"
+      ],
+      "hi": [
+        "मूल RTI आवेदन, पावती और 30 दिन बीतने या झूठे जवाब का प्रमाण",
+        "प्रथम अपील व FAA का आदेश (यदि पारित हुआ हो)",
+        "यह साबित करने वाले दस्तावेज कि जवाब जानबूझकर गलत या विलंबित है",
+        "धारा 20(1) जुर्माना, धारा 20(2) कार्रवाई व धारा 19(8)(b) मुआवजे की स्पष्ट मांग"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Compile a chronological timeline (RTI filed date, 30-day deadline, FAA order date, and proof of false/missing reply).",
+        "File a Second Appeal (Sec 19(3)) and/or Complaint (Sec 18) before CIC (dsscic.nic.in / cic.gov.in) or your State Information Commission.",
+        "Explicitly pray for show-cause notice and Rs 250/day penalty under Section 20 and compensation for documented loss under Section 19(8)(b)."
+      ],
+      "hi": [
+        "सभी तारीखों का क्रम (RTI तिथि, 30 दिन की अंतिम तिथि, FAA आदेश व झूठे जवाब का प्रमाण) तैयार करें।",
+        "केंद्रीय (cic.gov.in) या राज्य सूचना आयोग में धारा 19(3) द्वितीय अपील / धारा 18 शिकायत दर्ज करें।",
+        "धारा 20 के तहत 250 रुपये/दिन जुर्माने तथा धारा 19(8)(b) के तहत हर्जाने की स्पष्ट प्रार्थना लिखें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Central Information Commission (CIC) / State Information Commission (SIC)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://cic.gov.in/"
+      },
+      "hi": {
+        "authority": "केंद्रीय सूचना आयोग (CIC) / राज्य सूचना आयोग (SIC)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://cic.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "rti_file_or_appeal"
+    ],
+    "notice_template": {
+      "en": "Subject: Complaint / Second Appeal Seeking Penalty u/s 20 & Compensation u/s 19(8)(b), RTI Act, 2005\n\nTo The Hon'ble Central / State Information Commission,\n\nThe PIO of [Department Name] failed to comply with my RTI dated [Date] and FAA order dated [Date] [or knowingly furnished misleading information]. I respectfully pray that this Hon'ble Commission impose a penalty of INR 250/day (up to INR 25,000) u/s 20(1), direct disclosure free of cost, and award compensation u/s 19(8)(b).\n\nAppellant: [Your Name]\n[Phone / Date]",
+      "hi": "विषय: RTI अधिनियम धारा 20 के तहत जुर्माने व धारा 19(8)(b) के तहत मुआवजे हेतु शिकायत / द्वितीय अपील\n\nसेवा में माननीय केंद्रीय / राज्य सूचना आयोग,\n\n[विभाग] के PIO ने मेरे RTI आवेदन दिनांक [तारीख] व FAA आदेश दिनांक [तारीख] का पालन नहीं किया [अथवा जानबूझकर गलत सूचना दी]। अतः निवेदन है कि धारा 20(1) के तहत 250 रुपये/दिन जुर्माना, निःशुल्क सूचना व धारा 19(8)(b) में मुआवजा दिलाने की कृपा करें।\n\nअपीलकर्ता: [आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 90,
+    "time_limit_note": {
+      "en": "Second Appeal under Section 19(3) must be filed within 90 days of FAA order/expiry.",
+      "hi": "धारा 19(3) के अंतर्गत द्वितीय अपील 90 दिनों के भीतर दायर की जानी चाहिए।"
+    }
+  }
+]

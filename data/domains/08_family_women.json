@@ -1,0 +1,959 @@
+[
+  {
+    "id": "family-domestic-violence",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Domestic Violence: Protection, Residence Rights & Emergency Help (181)",
+      "hi": "घरेलू हिंसा: सुरक्षा, घर में रहने का अधिकार और महिला हेल्पलाइन (181)"
+    },
+    "situations": {
+      "en": [
+        "My husband beats me and threatens to throw me out of the house",
+        "In-laws are locking me out of our shared home and taking away my money",
+        "Facing physical, verbal, and economic abuse at home where to get help",
+        "Husband stopped giving household money and verbally abuses me daily",
+        "Can a woman stay in her matrimonial house even if it is in husband's or in-laws' name",
+        "Where to find a One Stop Centre or Protection Officer for domestic violence",
+        "Live-in partner is physically abusive and threatening me",
+        "How to get a Magistrate protection order against domestic violence"
+      ],
+      "hi": [
+        "मेरा पति मेरे साथ मारपीट करता है और घर से निकालने की धमकी देता है",
+        "ससुराल वाले मुझे घर में घुसने नहीं दे रहे और सारा पैसा छीन लिया है",
+        "घर में शारीरिक, मानसिक और आर्थिक प्रताड़ना हो रही है कहां मदद मिलेगी",
+        "pati aur sasural wale maarte hain aur ghar se nikal rahe hain",
+        "domestic violence ke khilaf protection order aur ghar me rehne ka adhikar kaise milega",
+        "husband ghar kharch band karke torture kar raha hai",
+        "one stop centre ya protection officer ki madad kaise le",
+        "mahila helpline 181 par kya sahayata milti hai"
+      ]
+    },
+    "source": {
+      "act": "Protection of Women from Domestic Violence Act, 2005",
+      "section": "Sections 3, 12, 17, 18 & 19",
+      "passage": "Every woman in a domestic relationship shall have the right to reside in the shared household, whether or not she has any right, title or beneficial interest in the same. An aggrieved person or a Protection Officer may present an application to the Magistrate seeking protection orders, residence orders, monetary relief, and custody orders against physical, sexual, verbal, emotional or economic abuse.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Domestic violence includes physical, verbal, emotional, sexual, and economic abuse (withholding money/basics). Under the PWDVA 2005, an aggrieved woman has the right to live in the shared household regardless of whose name the property is in, and can seek urgent Protection, Residence, and Monetary orders from a Magistrate via a Protection Officer, One Stop Centre (Sakhi), or 181.",
+      "hi": "घरेलू हिंसा में शारीरिक मारपीट के साथ-साथ गाली-गलौज, मानसिक प्रताड़ना और आर्थिक शोषण (खर्च रोकना) भी शामिल है। PWDVA, 2005 के तहत महिला को साझा घर (Shared Household) में रहने का कानूनी अधिकार है, चाहे घर किसी के भी नाम हो। आप प्रोटेक्शन ऑफिसर, सखी वन स्टॉप सेंटर या 181 से तुरंत सुरक्षा और आर्थिक मदद का आदेश पा सकती हैं।"
+    },
+    "limits": {
+      "en": "If in immediate danger, call 112 or 181 right away and move to a safe place or Sakhi One Stop Centre. PWDVA remedies are civil protective orders (different from criminal FIR under BNS 85, though both can run together).",
+      "hi": "यदि अभी तत्काल शारीरिक खतरा है तो तुरंत 112 या 181 पर कॉल करें। PWDVA सुरक्षा व निवास के दीवानी आदेश देता है, जो BNS धारा 85 की आपराधिक शिकायत के साथ भी चल सकते हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2006-10-26",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Medical injury/MLC records, dated photos, or abusive call/message recordings",
+        "Domestic Incident Report (DIR) filed through a Protection Officer or One Stop Centre",
+        "Marriage / shared residence / bank / household expense proofs"
+      ],
+      "hi": [
+        "चोट का मेडिकल/MLC रिकॉर्ड, तारीख सहित फोटो या धमकी भरे संदेश",
+        "प्रोटेक्शन ऑफिसर या वन स्टॉप सेंटर के जरिए बनी घरेलू घटना रिपोर्ट (DIR)",
+        "विवाह, साझा निवास या घरेलू खर्च से जुड़े दस्तावेज"
+      ]
+    },
+    "steps": {
+      "en": [
+        "In immediate crisis, call 112 (Police) or 181 (Women Helpline / Sakhi One Stop Centre) for shelter, medical aid, and counselling.",
+        "Ask the District Protection Officer or DLSA (15100) to prepare a Domestic Incident Report (DIR).",
+        "File an application before the Magistrate under Section 12 PWDVA for immediate interim Protection, Residence, and Monetary relief."
+      ],
+      "hi": [
+        "तत्काल संकट में 112 या 181 (सखी वन स्टॉप सेंटर) पर कॉल कर सुरक्षा, आश्रय और मेडिकल मदद लें।",
+        "जिले के प्रोटेक्शन ऑफिसर या DLSA (15100) की मदद से घरेलू घटना रिपोर्ट (DIR) बनवाएं।",
+        "धारा 12 PWDVA के तहत मजिस्ट्रेट से तुरंत अंतरिम सुरक्षा, निवास और भरण-पोषण आदेश मांगें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Sakhi One Stop Centre / Protection Officer / Magistrate / DLSA",
+        "helpline": "181 (Women Helpline) / 112 / 15100",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "सखी वन स्टॉप सेंटर / प्रोटेक्शन ऑफिसर / मजिस्ट्रेट / DLSA",
+        "helpline": "181 (महिला हेल्पलाइन) / 112 / 15100",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ]
+  },
+  {
+    "id": "family-maintenance-support",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Maintenance (Guzaara Bhatta) for Wife, Children & Dependent Parents",
+      "hi": "पत्नी, बच्चों और माता-पिता के लिए भरण-पोषण (गुजारा भत्ता)"
+    },
+    "situations": {
+      "en": [
+        "My husband left me with two young kids and refuses to pay any maintenance",
+        "Father refuses to pay school fees or expenses for his minor child",
+        "Son earns well but neglects his elderly parents and gives zero support",
+        "What replaced CrPC Section 125 maintenance under the new BNSS law",
+        "Can a wife claim interim maintenance quickly while divorce case is pending",
+        "How long does court take to decide interim maintenance under BNSS 144",
+        "Can an estranged wife who has no income claim monthly support",
+        "Does a child born outside marriage have right to maintenance from father"
+      ],
+      "hi": [
+        "पति ने मुझे और बच्चों को छोड़ दिया है और कोई खर्चा या गुजारा भत्ता नहीं दे रहा",
+        "पिता अपने नाबालिग बच्चों की पढ़ाई और पालन-पोषण का खर्च देने से मना कर रहे हैं",
+        "बेटा अच्छी कमाई के बावजूद बूढ़े माता-पिता की कोई आर्थिक मदद नहीं कर रहा",
+        "pati kharcha nahi de raha gujara bhatta kaise maange",
+        "CrPC 125 ki jagah naye BNSS kanoon me kaunsi dhara hai",
+        "interim maintenance kitne din me mil sakta hai",
+        "bachchon ki padhai aur kharche ke liye pita se paise kaise le",
+        "bina talak ke bhi kya patni gujara bhatta maang sakti hai"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Section 144",
+      "passage": "If any person having sufficient means neglects or refuses to maintain his wife unable to maintain herself, or his legitimate or illegitimate child (minor, or major unable to maintain itself by physical/mental abnormality), or his father or mother unable to maintain himself or herself, a Magistrate of the first class may order such person to make a monthly allowance for their maintenance. An application for interim maintenance shall, as far as possible, be disposed of within sixty days from the date of service of notice.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Under BNSS Section 144 (which replaced the well-known CrPC Section 125), a wife unable to maintain herself, minor/dependent children, and dependent parents can claim monthly maintenance from a spouse/parent/child who has sufficient means and neglects them. Courts aim to decide interim maintenance within 60 days of notice service.",
+      "hi": "BNSS धारा 144 (पुरानी CrPC 125) के तहत स्वयं का भरण-पोषण करने में असमर्थ पत्नी, नाबालिग/आश्रित बच्चे और माता-पिता सक्षम व्यक्ति से मासिक गुजारा भत्ता मांग सकते हैं। नया कानून नोटिस तामील होने के 60 दिनों के भीतर अंतरिम भरण-पोषण तय करने का लक्ष्य रखता है।"
+    },
+    "limits": {
+      "en": "Courts assess both parties' income and assets affidavits (Rajnesh v. Neha guidelines). A wife who refuses to live with her husband without sufficient reason or is living in adultery may face statutory bars under Section 144(4).",
+      "hi": "अदालत दोनों पक्षों के आय-संपत्ति शपथपत्र देखकर राशि तय करती है। बिना पर्याप्त कारण अलग रहने पर धारा 144(4) की शर्तें लागू हो सकती हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Section 125 (Maintenance)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "CrPC Section 125 was replaced by BNSS Section 144 on 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी CrPC धारा 125 की जगह BNSS धारा 144 लागू हो गई है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Proof of relationship (marriage certificate, birth certificate, Aadhaar/ration card)",
+        "Estimate of respondent's income/salary/business and proof of neglect",
+        "Bank statements and monthly household/school expense bills for Income & Expenditure Affidavit"
+      ],
+      "hi": [
+        "संबंध का प्रमाण (विवाह प्रमाणपत्र, जन्म प्रमाणपत्र, आधार/राशन कार्ड)",
+        "दूसरे पक्ष की आय/नौकरी का विवरण और उपेक्षा का प्रमाण",
+        "बैंक स्टेटमेंट व स्कूल/घर खर्च के बिल (आय-व्यय शपथपत्र के लिए)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Gather proof of relationship, expenses, and respondent's earning capacity.",
+        "Contact Family Court / Judicial Magistrate or DLSA (15100) for free legal counsel to file a Section 144 BNSS petition along with an Interim Maintenance application.",
+        "File your Income & Expenditure Affidavit upfront to speed up the 60-day interim order."
+      ],
+      "hi": [
+        "रिश्ते, मासिक खर्च और दूसरे पक्ष की आय से जुड़े प्रमाण एकत्र करें।",
+        "फैमिली कोर्ट / मजिस्ट्रेट या मुफ्त वकील के लिए DLSA (15100) से संपर्क कर धारा 144 BNSS में अंतरिम भरण-पोषण की अर्जी लगाएं।",
+        "जल्दी आदेश पाने के लिए शुरुआत में ही आय-व्यय शपथपत्र जमा करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Family Court / Judicial Magistrate First Class / DLSA",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "पारिवारिक न्यायालय (Family Court) / न्यायिक मजिस्ट्रेट / DLSA",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ]
+  },
+  {
+    "id": "family-dowry-cruelty",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Dowry Harassment or Cruelty by Husband or In-Laws",
+      "hi": "दहेज की मांग या पति/ससुराल पक्ष द्वारा क्रूरता (BNS धारा 85)"
+    },
+    "situations": {
+      "en": [
+        "In-laws are demanding Rs 5 lakh cash and car after marriage and harassing my sister",
+        "Husband and mother-in-law torture my daughter for bringing insufficient dowry",
+        "What replaced IPC Section 498A under the new BNS criminal law",
+        "Woman subjected to cruelty and driven out for not bringing gold or money",
+        "How to report dowry demand and get stridhan jewellery back",
+        "Police Women Cell complaint for matrimonial cruelty and dowry harassment",
+        "Cruelty by husband driving wife toward severe mental distress",
+        "Is giving or taking dowry illegal under Indian law"
+      ],
+      "hi": [
+        "शादी के बाद ससुराल वाले कार और 5 लाख रुपये दहेज मांगकर प्रताड़ित कर रहे हैं",
+        "पति और सास कम दहेज लाने का ताना देकर मारपीट और मानसिक प्रताड़ना कर रहे हैं",
+        "पुरानी IPC धारा 498A की जगह नए BNS कानून में कौन-सी धारा लागू होती है",
+        "sasural wale dahej ke liye pareshan aur maarpeet kar rahe hain",
+        "IPC 498A ki jagah BNS me kaunsi dhara hai",
+        "stridhan aur gahne wapas pane aur dahej ki shikayat kaise kare",
+        "mahila thane me dahej utpeedan ki report kaise darj hoti hai",
+        "pati aur sasural ke atyachar ke khilaf kanooni madad"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023 & Dowry Prohibition Act, 1961",
+      "section": "BNS Sections 85 & 86; Dowry Prohibition Act Sec 3 & 4",
+      "passage": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine. Cruelty means any wilful conduct likely to drive the woman to commit suicide or cause grave injury, or harassment with a view to coercing her or her relatives to meet any unlawful demand for property or valuable security.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Harassment or cruelty by a husband or his relatives—including coercing a woman or her family for dowry/cash/property—is punishable under BNS Sections 85 & 86 (which replaced IPC Section 498A on 1 July 2024) as well as the Dowry Prohibition Act, 1961. A woman also retains full ownership of her Stridhan.",
+      "hi": "पति या ससुराल वालों द्वारा दहेज/संपत्ति की अवैध मांग के लिए प्रताड़ित करना या गंभीर क्रूरता करना BNS धारा 85 व 86 (पुरानी IPC 498A) और दहेज निषेध अधिनियम, 1961 के तहत दंडनीय अपराध है। महिला का अपने 'स्त्रीधन' (गहने/उपहार) पर भी पूरा अधिकार रहता है।"
+    },
+    "limits": {
+      "en": "Police/Women Cell often attempt initial mediation/counselling where appropriate, unless severe physical danger or immediate safety risk requires urgent arrest/FIR.",
+      "hi": "गंभीर खतरे को छोड़कर कई बार महिला थाना/क्राइम अगेंस्ट वुमन सेल पहले काउंसलिंग या मध्यस्थता की प्रक्रिया अपनाता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Section 498A (Cruelty by Husband or Relatives)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "IPC Section 498A was replaced by BNS Sections 85 & 86 effective 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी IPC धारा 498A की जगह BNS धारा 85 व 86 लागू हो गई हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Wedding invitation, photos, list/bills of Stridhan gifted at marriage",
+        "Voice recordings, WhatsApp chats, or call logs showing dowry demands",
+        "Medical MLC injury reports or prior complaints"
+      ],
+      "hi": [
+        "शादी का कार्ड, फोटो और स्त्रीधन/गहनों के बिल व सूची",
+        "दहेज की मांग दिखाने वाले चैट, वॉइस रिकॉर्डिंग या कॉल विवरण",
+        "मेडिकल चोट (MLC) रिपोर्ट या पुरानी शिकायतें"
+      ]
+    },
+    "steps": {
+      "en": [
+        "In immediate physical danger, call 112 or 181 right away.",
+        "Submit a detailed written complaint at the Women Police Station / CAW Cell or nearest police station under BNS 85 & Dowry Prohibition Act.",
+        "Separately seek Protection, Residence, and Stridhan recovery orders under PWDVA 2005."
+      ],
+      "hi": [
+        "तत्काल शारीरिक खतरा होने पर 112 या 181 पर कॉल करें।",
+        "महिला थाने / CAW सेल या नजदीकी थाने में BNS धारा 85 और दहेज निषेध अधिनियम के तहत विस्तृत शिकायत दें।",
+        "साथ ही PWDVA के तहत सुरक्षा, निवास और स्त्रीधन वापसी के आदेश भी मांग सकते हैं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Women Police Station (CAW Cell) / Sakhi One Stop Centre / NCW",
+        "helpline": "181 (Women Helpline) / 7827170170 (NCW) / 112",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "महिला थाना / सखी वन स्टॉप सेंटर / राष्ट्रीय महिला आयोग",
+        "helpline": "181 (महिला हेल्पलाइन) / 112",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ]
+  },
+  {
+    "id": "family-senior-citizen-maintenance",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Senior Citizen Maintenance, Neglect, or Gift Deed Cancellation",
+      "hi": "वरिष्ठ नागरिकों (माता-पिता) का भरण-पोषण और संपत्ति/गिफ्ट डीड सुरक्षा"
+    },
+    "situations": {
+      "en": [
+        "My son took my house via gift deed and now throws me out without food or medicines",
+        "Elderly parents neglected by children who refuse to support their medical expenses",
+        "Where do senior citizens complain if children kick them out of their house",
+        "Can parents cancel a property transfer given to son if he stops caring for them",
+        "How does the Maintenance Tribunal for senior citizens work",
+        "Elder helpline number in India for abused or abandoned parents",
+        "Son and daughter-in-law harass 75 year old father to vacate his own home",
+        "Senior citizen maintenance claim under 2007 Act without expensive lawyers"
+      ],
+      "hi": [
+        "बेटे ने मकान अपने नाम (Gift Deed) करवा लिया और अब मुझे खाना-दवा न देकर घर से निकाल रहा है",
+        "बच्चे बुजुर्ग माता-पिता की देखभाल और इलाज का खर्च नहीं उठा रहे हैं",
+        "वरिष्ठ नागरिक अपने बच्चों के खिलाफ भरण-पोषण की शिकायत कहां कर सकते हैं",
+        "budhe mata pita ko beta ghar se nikal raha hai kahan shikayat kare",
+        "senior citizen helpline number india kya hai",
+        "gift deed cancel karwake property wapas mil sakti hai kya",
+        "senior citizen maintenance tribunal me case kaise file kare",
+        "70 saal ke pita ko beta pareshan kar raha hai"
+      ]
+    },
+    "source": {
+      "act": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+      "section": "Sections 4, 5, 9 & 23",
+      "passage": "A senior citizen including parent who is unable to maintain himself from his own earning or out of the property owned by him, shall be entitled to make an application against his children or relative for maintenance. Where any senior citizen has transferred by way of gift or otherwise, his property, subject to the condition that the transferee shall provide the basic amenities and basic physical needs to the transferor, and such transferee refuses or fails to provide such amenities and physical needs, the said transfer of property shall be deemed to have been made by fraud or coercion and may be declared void by the Tribunal.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Senior citizens (60+) and parents who cannot maintain themselves can approach the District Maintenance Tribunal (headed by the SDM/SDO)—without lawyers—for monthly maintenance (up to Rs 10,000/month or state-notified amount) and protection from eviction. Under Section 23, if property was gifted/transferred on condition of care and the child neglects them, the Tribunal can cancel the transfer.",
+      "hi": "वरिष्ठ नागरिक (60+ वर्ष) और माता-पिता बिना महंगे वकीलों के जिले के भरण-पोषण अधिकरण (SDM कोर्ट) में बच्चों से मासिक गुजारा भत्ता और सुरक्षा मांग सकते हैं। धारा 23 के तहत यदि सेवा-सत्कार की शर्त पर संपत्ति गिफ्ट/ट्रांसफर की गई थी और बच्चे देखभाल नहीं करते, तो अधिकरण वह ट्रांसफर रद्द कर सकता है।"
+    },
+    "limits": {
+      "en": "Cancellation under Section 23 requires examining the terms/conditions of the gift/transfer deed (Supreme Court in Sudesh Chhikara). Legal representation by advocates before the Tribunal is restricted under Section 17.",
+      "hi": "धारा 23 के तहत ट्रांसफर रद्द होना गिफ्ट डीड की शर्तों पर निर्भर करता है। इस अधिकरण में प्रक्रिया सरल रखी गई है और वकीलों की पैरवी सीमित होती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2007-12-31",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Age/identity proof (60+ for senior citizen; any age for dependent parents)",
+        "Property ownership / Gift Deed copy (if seeking Section 23 cancellation or eviction)",
+        "Medical bills and proof of neglect/ill-treatment"
+      ],
+      "hi": [
+        "आयु व पहचान पत्र (वरिष्ठ नागरिक 60+ या माता-पिता होने का प्रमाण)",
+        "संपत्ति के कागज या गिफ्ट डीड की कॉपी (धारा 23 के लिए)",
+        "इलाज के बिल और उपेक्षा/दुर्व्यवहार के सबूत"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call Elderline 14567 (National Helpline for Senior Citizens) for free guidance and mediation support.",
+        "File a simple written application before the Sub-Divisional Magistrate (SDM / Maintenance Tribunal) under Section 5 (and Section 23 if applicable).",
+        "The Tribunal aims to decide within 90 days of notice."
+      ],
+      "hi": [
+        "निःशुल्क मार्गदर्शन और मदद के लिए राष्ट्रीय वरिष्ठ नागरिक हेल्पलाइन 14567 (Elderline) पर कॉल करें।",
+        "एसडीएम / भरण-पोषण अधिकरण के समक्ष धारा 5 (और लागू होने पर धारा 23) के तहत सरल लिखित आवेदन दें।",
+        "अधिकरण 90 दिनों के भीतर मामले का निपटारा करने का प्रयास करता है।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Maintenance Tribunal (SDM Office) / Elderline",
+        "helpline": "14567 (Elderline Senior Citizen Helpline) / 15100",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      "hi": {
+        "authority": "भरण-पोषण अधिकरण (SDM कार्यालय) / एल्डरलाइन",
+        "helpline": "14567 (वरिष्ठ नागरिक हेल्पलाइन) / 15100",
+        "url": "https://www.indiacode.nic.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ]
+  },
+  {
+    "id": "family-workplace-posh",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Sexual Harassment at Workplace (POSH Act & SHe-Box)",
+      "hi": "कार्यस्थल पर महिलाओं का यौन उत्पीड़न (POSH कानून और SHe-Box)"
+    },
+    "situations": {
+      "en": [
+        "My manager is sending inappropriate messages and harassing me at office",
+        "Boss demanded sexual favours for promotion or threatened to fire me",
+        "Office has no Internal Complaints Committee (ICC) where do I complain",
+        "What is the time limit to file a POSH sexual harassment complaint",
+        "How to file a workplace harassment complaint on SHe-Box portal",
+        "Colleague touched me inappropriately in office cabin and HR is hiding it",
+        "Can domestic helpers or contract staff file a POSH complaint",
+        "My company has fewer than 10 employees where do I report harassment"
+      ],
+      "hi": [
+        "ऑफिस में मेरा मैनेजर गलत मैसेज भेजकर और अश्लील बातें करके परेशान कर रहा है",
+        "बॉस प्रमोशन के बदले गलत मांग कर रहा है और नौकरी से निकालने की धमकी दे रहा है",
+        "मेरी कंपनी में कोई आंतरिक शिकायत समिति (ICC) नहीं है शिकायत कहां करूं",
+        "office me manager sexual harassment kar raha hai kahan complaint kare",
+        "posh act me complaint karne ki time limit kitni hoti hai",
+        "company me 10 se kam staff hai to harassment ki shikayat kahan kare",
+        "she-box portal par workplace harassment complaint kaise file kare",
+        "hr meri complaint dabane ki koshish kar raha hai"
+      ]
+    },
+    "source": {
+      "act": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "section": "Sections 2(n), 6, 9 & 11",
+      "passage": "Any aggrieved woman may make, in writing, a complaint of sexual harassment at workplace to the Internal Committee if so constituted, or the Local Committee, in case it is not so constituted, within a period of three months from the date of incident and in case of a series of incidents, within a period of three months from the date of last incident.",
+      "url": "https://shebox.wcd.gov.in/"
+    },
+    "plain": {
+      "en": "Every workplace with 10+ employees must have an Internal Committee (IC); if your workplace has fewer than 10 staff, no IC, or the complaint is against the employer himself, you can complain to the District Local Committee (LC). Complaints must be filed within 3 months of the last incident (extendable by another 3 months for valid cause). You can also file centrally via SHe-Box.",
+      "hi": "10 या अधिक कर्मचारियों वाले हर कार्यस्थल पर आंतरिक शिकायत समिति (IC) होना अनिवार्य है। यदि कर्मचारी 10 से कम हैं, समिति नहीं बनी है या शिकायत खुद नियोक्ता/मालिक के खिलाफ है, तो आप जिला स्थानीय समिति (LC) में जा सकती हैं। शिकायत अंतिम घटना के 3 महीने के भीतर दर्ज कराएं; आप SHe-Box पोर्टल पर भी शिकायत कर सकती हैं।"
+    },
+    "limits": {
+      "en": "POSH applies to all women at any workplace (full-time, intern, contract, or domestic worker). Note that POSH proceedings are confidential and distinct from a criminal FIR (e.g., BNS Sec 75), which a survivor may also pursue.",
+      "hi": "POSH कानून स्थायी, संविदा, इंटर्न और घरेलू कामगार सभी महिलाओं पर लागू होता है। यह गोपनीय विभागीय जांच है और इसके साथ आप BNS धारा 75 के तहत पुलिस केस भी कर सकती हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2013-12-09",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Written timeline of incidents with dates, times, and locations",
+        "Emails, Slack/Teams/WhatsApp messages, or call logs",
+        "Names of any colleagues or witnesses who observed the conduct"
+      ],
+      "hi": [
+        "घटनाओं की तारीख, समय और स्थान का लिखित विवरण",
+        "ईमेल, व्हाट्सएप/चैट स्क्रीनशॉट या कॉल लॉग",
+        "किसी सहकर्मी या गवाह का नाम जिसने घटना देखी या सुनी हो"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Preserve all chats/emails in a personal backup outside work devices.",
+        "File a written complaint within 3 months with your company's Internal Committee (IC)—or directly with the District Officer's Local Committee (LC) if IC is missing or the complaint is against the owner/MD.",
+        "Alternatively submit online at shebox.wcd.gov.in; inquiry must finish within 90 days."
+      ],
+      "hi": [
+        "सभी चैट/ईमेल का बैकअप अपने निजी फोन/ईमेल में सुरक्षित रखें।",
+        "3 महीने के भीतर कंपनी की IC को (या IC न होने/मालिक के खिलाफ होने पर जिला स्थानीय समिति LC को) लिखित शिकायत दें।",
+        "आप shebox.wcd.gov.in पर ऑनलाइन शिकायत भी कर सकती हैं; जांच 90 दिन में पूरी होनी होती है।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Internal Committee (IC) / District Local Committee (LC) / SHe-Box",
+        "helpline": "181 (Women Helpline) / SHe-Box Portal",
+        "url": "https://shebox.wcd.gov.in/"
+      },
+      "hi": {
+        "authority": "आंतरिक शिकायत समिति (IC) / जिला स्थानीय समिति (LC) / SHe-Box",
+        "helpline": "181 (महिला हेल्पलाइन) / SHe-Box पोर्टल",
+        "url": "https://shebox.wcd.gov.in/"
+      }
+    },
+    "time_limit_days": 90,
+    "time_limit_note": {
+      "en": "File POSH complaint within 3 months (extendable up to 6 months for valid reasons).",
+      "hi": "अंतिम घटना के 3 महीने के भीतर शिकायत दर्ज करें (उचित कारण पर 3 माह और बढ़ सकते हैं)।"
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ]
+  },
+  {
+    "id": "family-child-helpline-abuse",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Child Abuse, Child Labour, or Child in Need of Care (1098)",
+      "hi": "बाल शोषण, बाल मजदूरी या संकट में बच्चे की मदद (चाइल्डलाइन 1098)"
+    },
+    "situations": {
+      "en": [
+        "Neighbour is beating a 10 year old child brutally every day",
+        "Minor boy is forced to work as child labour in a tea stall or factory",
+        "Found a lost or abandoned child on the railway station",
+        "Child marriage is being forced on a 15 year old girl in our locality",
+        "Child facing sexual abuse by a relative or tutor where to report",
+        "How does Childline 1098 work and can I report anonymously",
+        "Parents locked minor child outside house and refuse care",
+        "Report online child exploitation or minor abuse in India"
+      ],
+      "hi": [
+        "पड़ोसी एक छोटे बच्चे के साथ रोज बेरहमी से मारपीट करता है",
+        "होटल या फैक्ट्री में 12 साल के बच्चे से बाल मजदूरी कराई जा रही है",
+        "15 साल की नाबालिग लड़की की जबरदस्ती बाल विवाह कराया जा रहा है",
+        "bachche ke sath marpeet ya child labour ho rahi hai kahan complaint kare",
+        "childline 1098 par anonymous report kar sakte hain kya",
+        "nabalig ladki ki shadi zabardasti ki ja rahi hai kaise roke",
+        "station par akela ya bhatka hua bachcha mila hai kya kare",
+        "minor child abuse ki report kahan kare"
+      ]
+    },
+    "source": {
+      "act": "Juvenile Justice (Care and Protection of Children) Act, 2015 & POCSO Act, 2012",
+      "section": "JJ Act Sec 2(14) & 31; POCSO Act Sec 19",
+      "passage": "Any child in need of care and protection may be produced before the Child Welfare Committee by any police officer, Childline services, or public-spirited citizen. Under Section 19 of the POCSO Act, any person who has apprehension that an offence under this Act is likely to be committed or has knowledge that such an offence has been committed shall provide such information to the Special Juvenile Police Unit or local police, and no person shall incur any liability for giving such information in good faith.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Any citizen can report a child facing abuse, child labour, child marriage, abandonment, or danger by calling 1098 (Child Helpline, integrated with 112). Under POCSO Section 19, reporting suspected sexual abuse of a minor is a legal duty and good-faith reporters are legally protected; Child Welfare Committees (CWC) take immediate protective custody and care decisions.",
+      "hi": "कोई भी नागरिक बाल शोषण, बाल श्रम, बाल विवाह या लावारिस बच्चे की मदद के लिए 1098 (चाइल्ड हेल्पलाइन) या 112 पर कॉल कर सकता है। POCSO धारा 19 के तहत नाबालिग के यौन शोषण की सूचना देना कानूनी कर्तव्य है और सद्भावना से सूचना देने वाले को कानूनी सुरक्षा प्राप्त है।"
+    },
+    "limits": {
+      "en": "Never disclose the identity of a child victim of sexual abuse publicly or on social media—it is a punishable offence under POCSO Section 23 & JJ Act Section 74.",
+      "hi": "पीड़ित बच्चे की पहचान, नाम या तस्वीर कभी भी सार्वजनिक या सोशल मीडिया पर साझा न करें—यह कानूनन दंडनीय अपराध है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2016-01-15",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Exact address/location where the child is currently located",
+        "Approximate age, nature of harm/danger, and time observed",
+        "Keep child's identity strictly confidential; share details only with 1098/Police/CWC"
+      ],
+      "hi": [
+        "वह सटीक स्थान या पता जहां बच्चा अभी मौजूद है",
+        "बच्चे की अनुमानित उम्र और खतरे/शोषण का विवरण",
+        "बच्चे की पहचान गोपनीय रखें और केवल 1098/पुलिस/CWC को बताएं"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 1098 (Childline) or 112 immediately—calls work 24x7 and can remain confidential.",
+        "For online child abuse material or cyber exploitation, report on cybercrime.gov.in under Women/Child section.",
+        "If safe, wait at a distance until the Childline/Special Juvenile Police Unit team arrives."
+      ],
+      "hi": [
+        "तुरंत 1098 (चाइल्डलाइन) या 112 पर कॉल करें—यह सेवा 24x7 और गोपनीय है।",
+        "ऑनलाइन बाल शोषण के लिए cybercrime.gov.in पर रिपोर्ट करें।",
+        "यदि सुरक्षित हो तो चाइल्डलाइन/पुलिस टीम के पहुंचने तक आसपास नजर रखें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Child Helpline (1098) / Child Welfare Committee (CWC) / Special Juvenile Police Unit",
+        "helpline": "1098 (Child Helpline) / 112",
+        "url": "https://ncpcr.gov.in/"
+      },
+      "hi": {
+        "authority": "चाइल्ड हेल्पलाइन (1098) / बाल कल्याण समिति (CWC) / पुलिस",
+        "helpline": "1098 (चाइल्ड हेल्पलाइन) / 112",
+        "url": "https://ncpcr.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ]
+  },
+  {
+    "id": "family-mutual-consent-divorce-6month",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Mutual Consent Divorce & Waiving 6-Month Cooling-Off Period",
+      "hi": "आपसी सहमति से तलाक (Mutual Divorce) और 6 महीने की प्रतीक्षा अवधि में छूट"
+    },
+    "situations": {
+      "en": [
+        "Both husband and wife agree to divorce peacefully, how long does mutual consent divorce take",
+        "We have been living separately for over 1.5 years, can 6-month cooling period be waived",
+        "How to file Section 13B mutual consent divorce in Family Court",
+        "Can alimony, streedhan, and child custody be settled in one mutual consent agreement",
+        "Spouses living separately for 2 years want quick mutual divorce without 6 month wait",
+        "What is the Amardeep Singh Supreme Court rule for waiving 6 month cooling off",
+        "Mutual divorce process under Hindu Marriage Act or Special Marriage Act",
+        "Can second motion in mutual divorce be done via video conferencing"
+      ],
+      "hi": [
+        "पति और पत्नी दोनों आपसी सहमति से शांतिपूर्वक तलाक लेना चाहते हैं, प्रक्रिया क्या है",
+        "हम डेढ़ साल से अलग रह रहे हैं, क्या 6 महीने का कूलिंग-ऑफ पीरियड माफ हो सकता है",
+        "फैमिली कोर्ट में धारा 13B के तहत म्यूचुअल कंसेंट डिवोर्स कैसे फाइल करें",
+        "mutual consent divorce me 6 month cooling period waive kaise karwayein",
+        "alimony, streedhan aur child custody mutual divorce me ek saath settle ho sakte hain kya",
+        "आपसी सहमति से तलाक में दूसरे मोशन में वीडियो कॉन्फ्रेंसिंग से पेशी हो सकती है क्या",
+        "तलाक की दोनों किस्तों (First & Second Motion) का नियम क्या है",
+        "Section 13B Hindu Marriage Act mutual divorce steps"
+      ]
+    },
+    "source": {
+      "act": "Hindu Marriage Act, 1955 (Sec 13B) / Special Marriage Act, 1954 (Sec 28)",
+      "section": "Section 13B & Supreme Court Amardeep Singh Guidelines",
+      "passage": "A petition for dissolution of marriage by a decree of divorce may be presented to the District/Family Court by both parties together on the ground that they have been living separately for a period of one year or more, that they have not been able to live together and that they have mutually agreed that the marriage should be dissolved. The 6-month cooling period in Sec 13B(2) is directory and may be waived.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Both spouses must have lived separately for at least 1 year before filing a joint Section 13B petition (First Motion). Under the Supreme Court's Amardeep Singh ruling, the 6-month waiting period before Second Motion is not mandatory and can be waived if settlement (alimony, streedhan, custody) is complete and reconciliation failed.",
+      "hi": "आपसी सहमति से तलाक (धारा 13B) के लिए पति-पत्नी का कम से कम 1 वर्ष से अलग रहना आवश्यक है। सुप्रीम कोर्ट (Amardeep Singh निर्णय) के अनुसार, यदि भरण-पोषण, स्त्रीधन व कस्टडी तय हो चुके हैं और सुलह की गुंजाइश नहीं है, तो दूसरे मोशन से पहले 6 महीने की प्रतीक्षा अवधि माफ की जा सकती है।"
+    },
+    "limits": {
+      "en": "Separate personal laws govern Christian (Divorce Act Sec 10A — 2 years/1 year judicial interpretation) and Muslim mutual divorce (Mubarat); Family Court decides cooling-off waiver on case facts.",
+      "hi": "विभिन्न व्यक्तिगत कानूनों में अलग-अलग प्रावधान लागू होते हैं; प्रतीक्षा अवधि में छूट फैमिली कोर्ट के विवेक पर निर्भर है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Marriage certificate, marriage photos/invitation card, and ID/address proofs of both spouses",
+        "Proof of living separately for 1+ year (separate rent agreements, utility bills, or affidavits)",
+        "Signed Memorandum of Understanding (MoU) covering alimony, streedhan return, and child custody/visitation",
+        "Passport-size photographs and joint petition (First Motion & Waiver Application)"
+      ],
+      "hi": [
+        "विवाह प्रमाण पत्र, शादी की फोटो/कार्ड व दोनों के पहचान/पता प्रमाण",
+        "1+ वर्ष से अलग रहने का प्रमाण (अलग किरायानामा, बिल या शपथ पत्र)",
+        "हस्ताक्षरित समझौता पत्र (MoU) जिसमें गुजारा भत्ता, स्त्रीधन व कस्टडी तय हो",
+        "दोनों के पासपोर्ट फोटो व संयुक्त याचिका"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Draft and sign a clear MoU settling all financial claims, streedhan, and child custody/visitation before filing.",
+        "File the joint First Motion petition under HMA Sec 13B (or SMA Sec 28) before the Family Court where marriage occurred, last resided together, or wife resides.",
+        "After First Motion, file an application citing Amardeep Singh to waive the 6-month cooling-off period (if 18+ months separated and mediation failed) to complete Second Motion."
+      ],
+      "hi": [
+        "अर्जी देने से पहले भरण-पोषण, स्त्रीधन व बच्चे की कस्टडी/मुलाकात के बारे में स्पष्ट लिखित समझौता (MoU) तैयार करें।",
+        "फैमिली कोर्ट में संयुक्त रूप से धारा 13B (या विशेष विवाह अधिनियम धारा 28) की प्रथम मोशन याचिका दायर करें।",
+        "सुलह की संभावना न होने पर Amardeep Singh निर्णय का हवाला देकर 6 महीने की अवधि माफ करने की अर्जी दें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "District Family Court / Mediation Centre / DLSA Free Legal Aid",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "जिला पारिवारिक न्यायालय (Family Court) / मध्यस्थता केंद्र / DLSA",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ],
+    "notice_template": {
+      "en": "Checklist / Heads of Mutual Settlement (MoU) Before Family Court Filing:\n1. Separation Date: Living separately since [Date] (1+ year).\n2. Permanent Alimony / Maintenance: [Settled Amount & Schedule or Mutually Waived].\n3. Streedhan & Articles: [All articles exchanged/returned on Date].\n4. Child Custody & Visitation: [Custody with Parent A; Visitation schedule for Parent B].\n5. Pending Cases: [List of cases to be withdrawn/quashed].",
+      "hi": "फैमिली कोर्ट में आपसी समझौते (MoU) के मुख्य बिंदु:\n1. अलगाव की तिथि: [तारीख] से अलग रह रहे हैं (1+ वर्ष)।\n2. एकमुश्त भरण-पोषण (Alimony): [तय राशि व भुगतान विवरण]।\n3. स्त्रीधन व सामान: [वापसी की स्थिति]।\n4. बच्चे की कस्टडी व मुलाकात: [कस्टडी व मिलने का समय]।\n5. लंबित मामले: [वापस लिए जाने वाले मुकदमों का विवरण]।"
+    },
+    "time_limit_years": 1.0,
+    "time_limit_note": {
+      "en": "Minimum 1 year of separate living is required before filing a Section 13B mutual divorce petition.",
+      "hi": "धारा 13B याचिका दायर करने से पहले कम से कम 1 वर्ष का अलगाव आवश्यक है।"
+    }
+  },
+  {
+    "id": "family-child-custody-visitation",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Child Custody, Interim Access & Non-Custodial Parent Visitation",
+      "hi": "बच्चे की कस्टडी, अंतरिम संरक्षण और दूसरे अभिभावक के मिलने (Visitation) का अधिकार"
+    },
+    "situations": {
+      "en": [
+        "Spouse took away our child and is not letting me meet or talk to my kid for months",
+        "How does Family Court decide child custody between mother and father in India",
+        "Mother is not letting father have weekend visitation or video calls with child",
+        "Husband forcibly snatched 3-year-old toddler from mother",
+        "Can grandparents or father seek visitation rights during divorce proceedings",
+        "What is the Guardian and Wards Act rule on custody of child under 5 years",
+        "How to apply for urgent interim custody or visitation order in Family Court",
+        "Spouse relocated child to another city without telling me"
+      ],
+      "hi": [
+        "जीवनसाथी बच्चे को लेकर चला गया और मुझे महीनों से अपने बच्चे से मिलने या बात करने नहीं दे रहा",
+        "भारत में फैमिली कोर्ट माता और पिता के बीच बच्चे की कस्टडी कैसे तय करता है",
+        "तलाक के केस के दौरान पिता को बच्चे से मिलने (Visitation) या वीडियो कॉल का अधिकार कैसे मिलेगा",
+        "spouse bachche se milne nahi de raha hai, visitation rights kaise lein",
+        "5 saal se chhote bachche ki custody kisko milti hai",
+        "पति ने 3 साल के बच्चे को मां से जबरन छीन लिया, तुरंत कस्टडी कैसे मिलेगी",
+        "बच्चे की अंतरिम कस्टडी के लिए फैमिली कोर्ट में अर्जी कैसे लगाएं",
+        "child custody and weekend visitation application"
+      ]
+    },
+    "source": {
+      "act": "Guardians and Wards Act, 1890 & Hindu Minority and Guardianship Act, 1956",
+      "section": "GWA Sec 7, 12 & 25 + HMGA Sec 6(a) (Welfare of Child)",
+      "passage": "In appointing or declaring the guardian of a minor, the Court shall be guided by what, consistently with the law to which the minor is subject, appears in the circumstances to be for the welfare of the minor; custody of a minor who has not completed five years shall ordinarily be with the mother.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Indian courts treat the **best welfare of the child**—not either parent's ego or superior income—as the paramount test. Custody of children under 5 ordinarily stays with the mother (subject to welfare), while the non-custodial parent has a recognized right to regular visitation, video calls, and holiday access unless harmful to the child.",
+      "hi": "न्यायालय माता-पिता की आय के बजाय **बच्चे के सर्वोत्तम कल्याण** को सर्वोपरि मानता है। सामान्यतः 5 वर्ष से छोटे बच्चे की कस्टडी मां के पास रहती है, लेकिन दूसरे अभिभावक को भी बच्चे से नियमित मिलने, वीडियो कॉल और छुट्टियों में समय बिताने का पूरा अधिकार (Visitation) मिलता है।"
+    },
+    "limits": {
+      "en": "Custody and visitation schedules are decided solely by the Family/District Court based on child's schooling, stability, and child's intelligent preference (when older).",
+      "hi": "कस्टडी व मिलने का समय फैमिली कोर्ट बच्चे की पढ़ाई, स्थिरता व इच्छा (बड़े होने पर) को देखकर तय करता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Child's birth certificate, school fee/enrollment records, and medical records",
+        "Screenshots/messages showing denial of access or forcible removal",
+        "Proof of stable home environment, schooling support, and care involvement",
+        "Interim application under Guardians and Wards Act Sec 12 (or PWDVA Sec 21)"
+      ],
+      "hi": [
+        "बच्चे का जन्म प्रमाण पत्र, स्कूल व मेडिकल रिकॉर्ड",
+        "बच्चे से मिलने से रोकने या जबरन ले जाने के मैसेज/सबूत",
+        "बच्चे की देखभाल व सुरक्षित माहौल का विवरण",
+        "GWA धारा 12 (या घरेलू हिंसा कानून धारा 21) के तहत अंतरिम आवेदन"
+      ]
+    },
+    "steps": {
+      "en": [
+        "File an application for Guardianship/Custody & Urgent Interim Visitation (GWA Sec 7/12/25) in the Family Court where the child ordinarily resides.",
+        "If a mother faces domestic violence and child was snatched, she can also seek immediate temporary custody under PWDVA Section 21.",
+        "Request structured weekly video calls, weekend access, and shared school-vacation access through court mediation."
+      ],
+      "hi": [
+        "जहां बच्चा सामान्यतः रहता है, वहां के फैमिली कोर्ट में GWA धारा 7/12/25 के तहत कस्टडी व अंतरिम मुलाकात की अर्जी दें।",
+        "यदि घरेलू हिंसा के दौरान बच्चे को छीना गया है, तो महिला PWDVA धारा 21 में भी तत्काल अस्थायी कस्टडी मांग सकती है।",
+        "कोर्ट मध्यस्थता के जरिए साप्ताहिक वीडियो कॉल और सप्ताहांत/छुट्टियों में मिलने का स्पष्ट शेड्यूल तय कराएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Family Court (Child's Ordinary Residence) / District Legal Services Authority",
+        "helpline": "15100 / 1098 (Childline if child unsafe)",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "पारिवारिक न्यायालय (Family Court) / जिला विधिक सेवा प्राधिकरण",
+        "helpline": "15100 / 1098 (Childline if child unsafe)",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ],
+    "notice_template": {
+      "en": "Subject: Request for Child Access & Regular Visitation Schedule — Minor [Child Name]\n\nTo [Other Parent Name],\n\nI have not been permitted to meet or speak with our minor child [Child Name] since [Date]. In the best interest and emotional welfare of the child, kindly agree to regular video calls and weekend visitation starting [Date], failing which I will seek interim custody and visitation orders from the Family Court under the Guardians and Wards Act.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: बच्चे से नियमित मिलने व बातचीत (Visitation) की व्यवस्था का अनुरोध — [बच्चे का नाम]\n\nसेवा में [माता/पिता का नाम],\n\nदिनांक [तारीख] से मुझे हमारे बच्चे [बच्चे का नाम] से मिलने या बात करने नहीं दिया जा रहा है। बच्चे के मानसिक व भावनात्मक कल्याण हेतु कृपया नियमित वीडियो कॉल व साप्ताहिक मुलाकात की अनुमति दें, अन्यथा मुझे फैमिली कोर्ट में अर्जी देनी होगी।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    }
+  },
+  {
+    "id": "family-ancestral-property-daughter-rights",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Daughter's Equal Share in Ancestral / Joint Family Property",
+      "hi": "पैतृक संपत्ति में बेटी का बेटे के बराबर जन्मसिद्ध हिस्सा (हिंदू उत्तराधिकार धारा 6)"
+    },
+    "situations": {
+      "en": [
+        "My brothers are dividing ancestral land and refusing to give me my share because I am married",
+        "Father passed away before 2005, do daughters still have equal share in ancestral property",
+        "Brothers got mutation done secretly in revenue records excluding sisters",
+        "Can a married daughter claim equal coparcenary share in grandfather's Hindu ancestral property",
+        "Brothers forcing sister to sign relinquishment deed without paying any share",
+        "What did Supreme Court Vineeta Sharma judgment decide on daughter's property rights",
+        "Mother and sisters excluded from father's intestate self-acquired property",
+        "How to challenge illegal property partition that left out daughters"
+      ],
+      "hi": [
+        "मेरे भाई शादीशुदा होने का बहाना बनाकर पैतृक जमीन में मेरा हिस्सा देने से मना कर रहे हैं",
+        "पिताजी का निधन 2005 से पहले हुआ था, क्या फिर भी बेटी को पैतृक संपत्ति में बराबर हक मिलेगा",
+        "भाइयों ने बहनों का नाम हटवाकर चुपचाप जमीन का दाखिल-खारिज अपने नाम करा लिया",
+        "shadi ke baad beti ko paitrik sampatti me barabar hissa milta hai kya",
+        "bhai zabardasti relinquishment deed / haq tyag patra sign karwa rahe hain",
+        "पिता बिना वसीयत किए गुजर गए, क्या मां और बेटियों को बराबर हिस्सा मिलेगा",
+        "हिंदू उत्तराधिकार अधिनियम धारा 6 और विनीता शर्मा सुप्रीम कोर्ट फैसले का नियम क्या है",
+        "ancestral property partition me sister ko exclude kar diya gaya"
+      ]
+    },
+    "source": {
+      "act": "Hindu Succession Act, 1956 (as amended 2005)",
+      "section": "Section 6 & Section 8 (Vineeta Sharma v. Rakesh Sharma, SC 2020)",
+      "passage": "In a Joint Hindu Family governed by Mitakshara law, the daughter of a coparcener shall by birth become a coparcener in her own right in the same manner as the son, and have the same rights in the coparcenary property as she would have had if she had been a son, irrespective of marriage or whether the father was alive on 9 Sep 2005.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Under Section 6 (2005 Amendment) and the Supreme Court's 2020 Vineeta Sharma ruling, a daughter—married or unmarried—is an equal coparcener by birth in Hindu ancestral property, even if her father died before 2005 (unless a registered partition occurred before 20 Dec 2004). Never sign a release/relinquishment deed under pressure.",
+      "hi": "हिंदू उत्तराधिकार अधिनियम की धारा 6 और सुप्रीम कोर्ट के विनीता शर्मा (2020) फैसले के अनुसार, विवाहित या अविवाहित बेटी का पैतृक संपत्ति में जन्म से ही बेटे के बराबर अधिकार है—भले ही पिता की मृत्यु 2005 से पहले हुई हो (जब तक 20 दिसंबर 2004 से पहले पंजीकृत बंटवारा न हो चुका हो)। दबाव में हक त्याग पत्र (Relinquishment Deed) न साइन करें।"
+    },
+    "limits": {
+      "en": "If a father leaves self-acquired property with a valid Will, distribution follows the Will; if intestate, mother, widow, sons, and daughters inherit equally as Class I heirs under Section 8. Muslim/Christian succession follows separate personal laws.",
+      "hi": "स्व-अर्जित संपत्ति में वैध वसीयत होने पर वसीयत लागू होती है; बिना वसीयत के धारा 8 के तहत सभी प्रथम श्रेणी उत्तराधिकारियों को बराबर हिस्सा मिलता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Family genealogy chart, father's/grandfather's death certificates",
+        "Revenue/land records (7/12 extract, Khatauni, Jamabandi, or Municipal property tax records)",
+        "Any mutation order or secret partition deed excluding female heirs",
+        "Registered Legal Notice demanding partition and objecting to sale/transfer"
+      ],
+      "hi": [
+        "परिवार की वंशावली व पिता/दादाजी का मृत्यु प्रमाण पत्र",
+        "जमीन के रिकॉर्ड (खतौनी, जमाबंदी, 7/12 या नगर निगम संपत्ति रिकॉर्ड)",
+        "चुपचाप किए गए दाखिल-खारिज या बंटवारे की प्रति",
+        "बंटवारे की मांग व बिक्री रोकने का रजिस्टर्ड लीगल नोटिस"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Do NOT sign any 'Relinquishment / Release Deed' or blank paper; obtain certified revenue/property extracts.",
+        "File a written objection before the Tehsildar / Sub-Registrar to halt illegal mutation or third-party sale.",
+        "Send a legal notice and file a Civil Partition & Injunction Suit claiming your equal coparcenary/Class-I share."
+      ],
+      "hi": [
+        "किसी भी 'हक त्याग पत्र' या कोरे कागज पर हस्ताक्षर न करें; जमीन/मकान के प्रमाणित रिकॉर्ड निकलवाएं।",
+        "अवैध दाखिल-खारिज या बिक्री रोकने के लिए तहसीलदार व सब-रजिस्ट्रार के समक्ष लिखित आपत्ति दर्ज करें।",
+        "लीगल नोटिस भेजकर सिविल कोर्ट में बंटवारे व रोक (Partition & Injunction) का मुकदमा दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Civil Court (Partition Suit) / Tehsildar (Mutation Objection) / DLSA (15100)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "सिविल न्यायालय (बंटवारा वाद) / तहसीलदार / जिला विधिक सेवा प्राधिकरण",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ],
+    "notice_template": {
+      "en": "Subject: Legal Notice Demanding Equal Coparcenary / Inheritance Partition & Objection to Alienation\n\nTo [Brother(s) / Co-Heirs],\n\nAs a legal heir / coparcener under Section 6/8 of the Hindu Succession Act, 1956, I hold an equal undivided share in the property at [Property Description]. Any unilateral mutation or sale without my written consent is void. Kindly agree to an amicable partition within 15 days, failing which I will file a Partition & Injunction Suit.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: पैतृक/विरासत संपत्ति में बराबर हिस्से के बंटवारे की मांग व बिक्री पर आपत्ति\n\nसेवा में [भाई / अन्य उत्तराधिकारी],\n\nहिंदू उत्तराधिकार अधिनियम, 1956 की धारा 6/8 के तहत [संपत्ति विवरण] में मेरा जन्मसिद्ध बराबर का हिस्सा है। मेरी लिखित सहमति के बिना किया गया कोई भी नामांतरण या बिक्री अवैध होगी। कृपया 15 दिनों में विधिवत बंटवारा करें, अन्यथा मैं सिविल कोर्ट में वाद दायर करूंगी।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 12.0,
+    "time_limit_note": {
+      "en": "Limitation for recovery/exclusion after open ouster is 12 years (Art. 110 Limitation Act); act promptly to prevent third-party sale.",
+      "hi": "संपत्ति से बहिष्कार के मामलों में सामान्य सीमा 12 वर्ष है, लेकिन बिक्री रोकने हेतु तुरंत कार्रवाई करें।"
+    }
+  },
+  {
+    "id": "family-senior-citizen-eviction-gift-deed",
+    "category": "family_women",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Senior Citizen Revoking Gift Deed or Evicting Abusive Children (Sec 23)",
+      "hi": "देखभाल न करने पर वरिष्ठ नागरिक द्वारा गिफ्ट डीड रद्द करना व बेदखली (धारा 23)"
+    },
+    "situations": {
+      "en": [
+        "Elderly parents transferred house to son by gift deed and now son throws them out or neglects them",
+        "Son and daughter-in-law are abusing old parents in parents' own house and won't leave",
+        "Can senior citizen cancel property gift deed under Section 23 when child refuses care",
+        "Elderly father wants to evict abusive son from self-acquired house",
+        "Transferred flat to children on promise of care, now they stopped food and medicine",
+        "How does Senior Citizens Maintenance Tribunal cancel gift deed",
+        "Old mother being harassed inside her own flat by son",
+        "Senior citizen property transfer revocation under 2007 Act"
+      ],
+      "hi": [
+        "बुजुर्ग माता-पिता ने बेटे को गिफ्ट डीड से मकान दिया और अब वह देखभाल नहीं करता व बाहर निकाल रहा है",
+        "बेटा और बहू बुजुर्ग माता-पिता के ही घर में उनसे मारपीट व बदसलूकी कर रहे हैं और घर नहीं छोड़ रहे",
+        "क्या देखभाल न करने पर वरिष्ठ नागरिक धारा 23 के तहत गिफ्ट डीड रद्द करा सकते हैं",
+        "budhe maa baap ne gift deed kar di ab beta khana dawa nahi de raha",
+        "apne hi ghar se badsalooki karne wale bete ko kaise nikalein",
+        "वरिष्ठ नागरिक भरण-पोषण ट्रिब्यूनल में गिफ्ट डीड रद्द करने की अर्जी कैसे दें",
+        "स्व-अर्जित मकान में बुजुर्गों का अधिकार व बेदखली आदेश",
+        "Senior Citizens Act Section 23 gift deed cancellation"
+      ]
+    },
+    "source": {
+      "act": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+      "section": "Section 23 & State Eviction Rules",
+      "passage": "Where any senior citizen who, after the commencement of this Act, has transferred by way of gift or otherwise, his property, subject to the condition that the transferee shall provide the basic amenities and basic physical needs to the transferor and such transferee refuses or fails to provide such amenities and physical needs, the said transfer of property shall be deemed to have been made by fraud or coercion and shall at the option of the transferor be declared void by the Tribunal.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Under Section 23 of the Senior Citizens Act, 2007, if a senior citizen gifted/transferred property after 2007 subject to a condition of care (and the child fails to provide basic needs), the Maintenance Tribunal (SDM) can declare that transfer void—without costly civil litigation. Senior citizens can also seek eviction of abusive children from their self-acquired home.",
+      "hi": "वरिष्ठ नागरिक अधिनियम, 2007 की धारा 23 के तहत, यदि 2007 के बाद देखभाल की शर्त पर संपत्ति गिफ्ट/ट्रांसफर की गई थी और संतान बुनियादी देखभाल नहीं करती, तो भरण-पोषण ट्रिब्यूनल (SDM) उस ट्रांसफर को शून्य/रद्द घोषित कर सकता है। साथ ही बुजुर्ग अपने स्व-अर्जित घर से उत्पीड़न करने वाली संतान की बेदखली भी करा सकते हैं।"
+    },
+    "limits": {
+      "en": "Supreme Court (Sudesh Chhikara) clarified that for Section 23 cancellation, the condition of providing basic amenities/needs must be evidenced in or linked to the transfer deed; monthly maintenance (Sec 5) remains available regardless.",
+      "hi": "सुप्रीम कोर्ट के अनुसार धारा 23 में डीड रद्द कराने हेतु देखभाल की शर्त का डीड में उल्लेख होना आवश्यक होता है; मासिक भरण-पोषण (धारा 5) हर स्थिति में देय है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Registered Gift Deed / Property Transfer Deed and original ownership papers",
+        "Senior citizen's Aadhaar/age proof (60+ years)",
+        "Evidence of neglect, denial of food/medicine, or abuse (medical bills, police/14567 complaints)",
+        "Petition before the Maintenance Tribunal (SDM / District Magistrate)"
+      ],
+      "hi": [
+        "पंजीकृत गिफ्ट डीड / ट्रांसफर डीड और मालिकाना दस्तावेज",
+        "वरिष्ठ नागरिक का आयु प्रमाण पत्र (60+ वर्ष)",
+        "उपेक्षा, दवाई/भोजन रोकने या दुर्व्यवहार के सबूत (पुलिस/14567 शिकायत)",
+        "भरण-पोषण ट्रिब्यूनल (SDM / जिला मजिस्ट्रेट) के समक्ष आवेदन"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call the Elderline Helpline (14567) or 112 immediately if facing physical abuse or lock-out.",
+        "File a petition before the Maintenance Tribunal (usually Sub-Divisional Magistrate / SDM) under Section 5 (maintenance) and Section 23 (voiding gift deed) or District Magistrate eviction rules.",
+        "No advocate is strictly mandatory before the Tribunal—free legal aid is available via 15100."
+      ],
+      "hi": [
+        "यदि शारीरिक दुर्व्यवहार या घर से निकालने की स्थिति है, तो तुरंत एल्डरलाइन 14567 या 112 पर कॉल करें।",
+        "SDM (भरण-पोषण ट्रिब्यूनल) के समक्ष धारा 5 (मासिक भरण-पोषण) व धारा 23 (गिफ्ट डीड रद्द) या जिला मजिस्ट्रेट के पास बेदखली की अर्जी दें।",
+        "ट्रिब्यूनल में वकील की अनिवार्यता नहीं है; निःशुल्क सहायता हेतु 15100 पर कॉल करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Maintenance Tribunal (SDM) / District Magistrate / Elderline (14567)",
+        "helpline": "14567 / 112 / 15100",
+        "url": "https://socialjustice.gov.in/"
+      },
+      "hi": {
+        "authority": "भरण-पोषण अधिकरण (SDM) / जिला मजिस्ट्रेट / एल्डरलाइन (14567)",
+        "helpline": "14567 / 112 / 15100",
+        "url": "https://socialjustice.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "family_safety_or_maintenance"
+    ],
+    "notice_template": {
+      "en": "Subject: Petition under Sections 5 & 23, Maintenance and Welfare of Parents and Senior Citizens Act, 2007\n\nTo The Presiding Officer, Maintenance Tribunal (SDM),\n[District & State]\n\nI, [Senior Citizen Name], aged [Age] years, transferred [Property] via Gift Deed dated [Date] to [Son/Relative Name] with the expectation/condition of basic care. The respondent has neglected my basic needs/subjected me to abuse. Kindly declare the transfer void under Section 23, award monthly maintenance under Section 5, and protect my peaceful residence.\n\nApplicant: [Your Name]\n[Phone / Date]",
+      "hi": "विषय: वरिष्ठ नागरिक अधिनियम, 2007 की धारा 5 व 23 के अंतर्गत आवेदन\n\nसेवा में पीठासीन अधिकारी, भरण-पोषण अधिकरण (SDM),\n[जिला व राज्य]\n\nमैं [वरिष्ठ नागरिक का नाम], उम्र [उम्र] वर्ष, ने अपनी संपत्ति [विवरण] दिनांक [तारीख] की डीड द्वारा देखभाल की शर्त पर [नाम] को दी थी, लेकिन अब वे भोजन, दवा व सम्मानजनक निवास से वंचित कर रहे हैं। कृपया धारा 23 में डीड शून्य घोषित करें व धारा 5 में भरण-पोषण दिलाएं।\n\nआवेदक: [आपका नाम]\n[मोबाइल / दिनांक]"
+    }
+  }
+]

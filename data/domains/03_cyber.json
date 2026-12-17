@@ -1,0 +1,987 @@
+[
+  {
+    "id": "cyber-unauthorized-upi-debit",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Unauthorized Bank or UPI Debit Without Sharing PIN or OTP",
+      "hi": "बिना पिन या ओटीपी बताए खाते या यूपीआई से पैसे कट जाना"
+    },
+    "situations": {
+      "en": [
+        "Money was debited from my bank account without me sharing any OTP or PIN",
+        "Unauthorized UPI transaction happened at night while I was asleep",
+        "My debit card was cloned and money withdrawn without my consent",
+        "Unknown netbanking transfer happened due to bank security breach",
+        "Someone stole money from my savings account without any call or link click",
+        "What is the RBI 3 day zero liability rule for unauthorized bank fraud",
+        "Bank says it is not their responsibility after unauthorized debit",
+        "Multiple small unauthorized card debits hit my account today"
+      ],
+      "hi": [
+        "मैंने कोई ओटीपी या पिन नहीं बताया फिर भी बैंक खाते से पैसे कट गए",
+        "रात में सोते समय मेरे यूपीआई से बिना अनुमति पैसे निकल गए",
+        "एटीएम कार्ड क्लोन करके किसी ने मेरे खाते से पैसे निकाल लिए",
+        "bina otp bataye mere bank account se paise kat gaye",
+        "unauthorized upi debit ho gaya hai kya paisa wapas milega",
+        "bank wale zimmedari nahi le rahe fraud transaction ki",
+        "credit card se bina permission international payment ho gaya",
+        "account hack karke paise transfer kar liye"
+      ]
+    },
+    "source": {
+      "act": "RBI Circular on Limiting Liability of Customers in Unauthorised Electronic Banking Transactions (DBR.No.Leg.BC.78/09.07.005/2017-18)",
+      "section": "Clauses 6, 7 & 9",
+      "passage": "A customer has zero liability where an unauthorised transaction occurs due to contributory fraud or negligence on the part of the bank, or third party breach where the deficiency lies neither with the bank nor with the customer but lies elsewhere in the system, and the customer notifies the bank within three working days of receiving the communication from the bank regarding the unauthorised transaction.",
+      "url": "https://www.rbi.org.in/"
+    },
+    "plain": {
+      "en": "If money is debited without you sharing PIN/OTP/credentials and you report it to your bank within 3 working days of receiving the alert, RBI rules grant you Zero Liability. Banks must credit the disputed amount provisionally within 10 working days.",
+      "hi": "यदि आपने पिन/ओटीपी साझा नहीं किया और अलर्ट मिलने के 3 कार्यदिवसों के भीतर बैंक को सूचित कर दिया, तो आरबीआई नियमों के अनुसार आपकी देनदारी शून्य (Zero Liability) होगी। बैंक को 10 कार्यदिवसों में अस्थायी रिफंड देना होता है।"
+    },
+    "limits": {
+      "en": "Reporting within 4–7 working days triggers capped liability (Rs 5,000–25,000 depending on account type). If you yourself shared OTP/PIN or approved a UPI collect request, banks treat it as customer negligence unless proven otherwise.",
+      "hi": "4 से 7 कार्यदिवस में सूचना देने पर सीमित देनदारी लागू होती है। यदि आपने स्वयं ओटीपी/पिन साझा किया था, तो बैंक उसे ग्राहक की लापरवाही मान सकता है; फिर भी तुरंत 1930 पर रिपोर्ट करें।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2017-07-06",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "SMS / email alert timestamp showing when you were notified",
+        "Bank complaint reference number and call recording/email proof within 3 working days",
+        "1930 / cybercrime.gov.in acknowledgement number and bank statement"
+      ],
+      "hi": [
+        "पैसे कटने के एसएमएस/ईमेल अलर्ट का समय",
+        "3 कार्यदिवसों में बैंक को दी गई शिकायत का रेफरेंस नंबर",
+        "1930 या cybercrime.gov.in की पावती और बैंक स्टेटमेंट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 1930 immediately (National Cyber Crime Helpline) and file at cybercrime.gov.in to freeze destination accounts.",
+        "Block your card/UPI/netbanking and submit a written unauthorized-transaction dispute to your bank within 3 working days.",
+        "Track the 10-working-day provisional credit rule; escalate to RBI Ombudsman if bank refuses."
+      ],
+      "hi": [
+        "तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें ताकि पैसा फ्रीज हो सके।",
+        "कार्ड/यूपीआई तुरंत ब्लॉक करें और 3 कार्यदिवसों के भीतर बैंक में लिखित विवाद दर्ज कराएं।",
+        "10 कार्यदिवसों में अस्थायी क्रेडिट न मिलने पर आरबीआई लोकपाल (RBI Ombudsman) में शिकायत करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "1930 Cyber Crime Helpline / Bank Nodal Officer / RBI Ombudsman",
+        "helpline": "1930 (Cyber Fraud Golden Hour)",
+        "url": "https://cybercrime.gov.in/"
+      },
+      "hi": {
+        "authority": "1930 साइबर क्राइम हेल्पलाइन / बैंक नोडल अधिकारी / आरबीआई लोकपाल",
+        "helpline": "1930 (साइबर धोखाधड़ी हेल्पलाइन)",
+        "url": "https://cybercrime.gov.in/"
+      }
+    },
+    "time_limit_days": 3,
+    "time_limit_note": {
+      "en": "Report within 3 working days of alert for RBI Zero Liability (1930 immediately within golden hour).",
+      "hi": "शून्य देनदारी (Zero Liability) के लिए अलर्ट के 3 कार्यदिवस के भीतर बैंक को सूचित करें; 1930 पर तुरंत कॉल करें।"
+    },
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "cyber_blackmail_or_fraud"
+    ]
+  },
+  {
+    "id": "cyber-otp-phishing-scam",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Online Scam, Fake KYC, QR Code, or Phishing Fraud",
+      "hi": "ऑनलाइन ठगी, फर्जी केवाईसी, क्यूआर कोड या ओटीपी फ्रॉड"
+    },
+    "situations": {
+      "en": [
+        "Scammer called pretending to be bank KYC and stole Rs 50000 via OTP",
+        "Someone sent a QR code saying I would receive payment and money got debited",
+        "I downloaded AnyDesk on a fake customer care call and my account was emptied",
+        "Lost money in a fake Telegram task or part-time job investment scam",
+        "Fake courier link charged Rs 5 and stole my credit card details",
+        "Fraudster impersonated my friend on WhatsApp and asked for urgent UPI transfer",
+        "Lost money on a fake OLX army officer buyer scam",
+        "Someone tricked me into sharing OTP for electricity bill disconnection scam"
+      ],
+      "hi": [
+        "फर्जी बैंक केवाईसी कॉल पर ओटीपी बताने से मेरे खाते से पैसे उड़ गए",
+        "पैसे भेजने के नाम पर क्यूआर कोड स्कैन करवाकर ठगी कर ली गई",
+        "टेलीग्राम टास्क या पार्ट टाइम जॉब के नाम पर ऑनलाइन फ्रॉड हो गया",
+        "fake customer care call par anydesk download karwa ke paise loot liye",
+        "whatsapp par dost bankar urgent upi fraud ho gaya",
+        "qr code scan karne par paise aane ki jagah kat gaye",
+        "telegram investment scam me mera paisa phas gaya",
+        "olx par fake buyer ne otp ya link bhej kar thagi kar li"
+      ]
+    },
+    "source": {
+      "act": "Information Technology Act, 2000",
+      "section": "Sections 66C & 66D",
+      "passage": "Whoever, fraudulently or dishonestly makes use of the electronic signature, password or any other unique identification feature of any other person, and whoever, by means of any communication device or computer resource cheats by personating, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to one lakh rupees.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Cheating by impersonation online or using someone's OTP/credentials fraudulently is a criminal offence under Sections 66C & 66D of the IT Act (plus Section 318 BNS). Reporting immediately on 1930 gives the National Cyber Crime system a chance to freeze the scammer's bank trail before cash is withdrawn.",
+      "hi": "ऑनलाइन पहचान चुराकर या झूठा रूप धरकर ठगी करना आईटी एक्ट की धारा 66C व 66D (और BNS धारा 318) के तहत अपराध है। तुरंत 1930 पर कॉल करने से पुलिस ठग के खाते में पैसा फ्रीज कर सकती है।"
+    },
+    "limits": {
+      "en": "Recovery depends heavily on how quickly the scam is reported before funds are withdrawn or moved through mule accounts. Frozen funds usually require a Magistrate release order.",
+      "hi": "पैसा वापस मिलना इस बात पर निर्भर करता है कि ठगी के कितनी देर बाद शिकायत की गई। फ्रीज हुए पैसे वापस पाने के लिए कोर्ट का आदेश आवश्यक हो सकता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2009-10-27",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "UPI UTR / transaction ID, scammer's UPI ID, phone number, and bank account details",
+        "Screenshots of WhatsApp/Telegram chats, phishing SMS, or QR code",
+        "1930 acknowledgement number and bank freeze confirmation"
+      ],
+      "hi": [
+        "यूपीआई यूटीआर (UTR) नंबर, ठग की यूपीआई आईडी और फोन नंबर",
+        "व्हाट्सएप/टेलीग्राम चैट, फर्जी लिंक एसएमएस या क्यूआर कोड के स्क्रीनशॉट",
+        "1930 शिकायत की पावती संख्या"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 1930 immediately within minutes of the fraud and log exact UTR/transaction IDs.",
+        "Complete the full report on cybercrime.gov.in and upload chat/payment screenshots.",
+        "Submit the cybercrime acknowledgement copy at your nearest police station and your bank."
+      ],
+      "hi": [
+        "ठगी का पता चलते ही तुरंत 1930 पर कॉल करें और सटीक UTR नंबर नोट कराएं।",
+        "cybercrime.gov.in पर पूरी शिकायत और चैट/भुगतान के स्क्रीनशॉट अपलोड करें।",
+        "शिकायत की पावती अपने नजदीकी पुलिस थाने और बैंक शाखा में जमा करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Cyber Crime Reporting Portal / Local Cyber Police Station",
+        "helpline": "1930",
+        "url": "https://cybercrime.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल / स्थानीय साइबर थाना",
+        "helpline": "1930",
+        "url": "https://cybercrime.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "cyber_blackmail_or_fraud"
+    ]
+  },
+  {
+    "id": "cyber-impersonation-account-hack",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Fake Profile Impersonation or Hacked Social Media / Email Account",
+      "hi": "फर्जी सोशल मीडिया प्रोफाइल या अकाउंट हैक होना"
+    },
+    "situations": {
+      "en": [
+        "Someone created a fake Instagram profile with my photos and asks people for money",
+        "My WhatsApp account was hacked and hacker is messaging my contacts",
+        "Fake LinkedIn or Facebook account using my name and abusing others",
+        "Ex-colleague hacked my Gmail and changed recovery phone number",
+        "Someone is impersonating me online to defame or scam my relatives",
+        "My social media account was stolen after clicking a verification link",
+        "Fake profile created with my sister's photo on Instagram",
+        "Unauthorized access to my personal laptop or email inbox"
+      ],
+      "hi": [
+        "किसी ने मेरी फोटो लगाकर फर्जी इंस्टाग्राम आईडी बना ली है और लोगों से पैसे मांग रहा है",
+        "मेरा व्हाट्सएप हैक हो गया है और मेरे नंबर से गलत मैसेज भेजे जा रहे हैं",
+        "कोई मेरे नाम से नकली फेसबुक अकाउंट बनाकर बदनाम कर रहा है",
+        "mere photo se fake instagram account banakar paise maang rahe hain",
+        "mera whatsapp ya gmail hack ho gaya hai",
+        "kisi ne meri identity chura kar fake profile bana li",
+        "hacked account se mere doston ko scam message bheje ja rahe hain",
+        "email password badal kar account chura liya"
+      ]
+    },
+    "source": {
+      "act": "Information Technology Act, 2000",
+      "section": "Sections 66, 66C & 66D",
+      "passage": "If any person, dishonestly or fraudulently, does any act referred to in section 43 (unauthorised access or damage to computer resource) or makes use of the electronic signature, password or any other unique identification feature of any other person, or cheats by personating using any communication device, he shall be punishable with imprisonment up to three years and fine.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Hacking an email/social account or creating a fake profile using someone's photo/name to cheat or impersonate is punishable under the IT Act. You can file an online complaint at cybercrime.gov.in and ask platforms to take down the fake account.",
+      "hi": "किसी का ईमेल/सोशल अकाउंट हैक करना या किसी की फोटो/नाम से फर्जी प्रोफाइल बनाकर ठगी या बदनामी करना आईटी एक्ट के तहत दंडनीय अपराध है। आप cybercrime.gov.in पर रिपोर्ट कर सकते हैं और प्लेटफॉर्म से अकाउंट हटवा सकते हैं।"
+    },
+    "limits": {
+      "en": "Account recovery requires following the platform's own verification alongside police reporting; keep the fake profile URL before the perpetrator deletes it.",
+      "hi": "अपराधी द्वारा अकाउंट डिलीट करने से पहले उसका प्रोफाइल लिंक (URL) और स्क्रीनशॉट जरूर सेव कर लें।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2009-10-27",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Exact URL/username of the fake profile or hacked account",
+        "Screenshots of abusive/scam messages sent to contacts",
+        "Alert contacts not to send money while you file the complaint"
+      ],
+      "hi": [
+        "फर्जी प्रोफाइल या हैक किए गए अकाउंट का सटीक लिंक (URL)",
+        "संपर्कों को भेजे गए ठगी या आपत्तिजनक मैसेज के स्क्रीनशॉट",
+        "अपने परिचितों को पैसे न भेजने की तुरंत चेतावनी"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Report impersonation directly inside Instagram/Facebook/WhatsApp and request emergency takedown.",
+        "File a complaint on cybercrime.gov.in with the exact fake profile URL and screenshots.",
+        "Notify contacts and submit the complaint acknowledgement to your local police station."
+      ],
+      "hi": [
+        "इंस्टाग्राम/फेसबुक/व्हाट्सएप में तुरंत इम्पर्सनेशन (Impersonation) की रिपोर्ट करें।",
+        "फर्जी प्रोफाइल के URL और स्क्रीनशॉट के साथ cybercrime.gov.in पर शिकायत दर्ज करें।",
+        "परिचितों को सूचित करें और पुलिस थाने में पावती की प्रति जमा करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Cyber Crime Reporting Portal / Cyber Cell",
+        "helpline": "1930",
+        "url": "https://cybercrime.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय साइबर अपराध पोर्टल / साइबर सेल",
+        "helpline": "1930",
+        "url": "https://cybercrime.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "cyber_blackmail_or_fraud"
+    ]
+  },
+  {
+    "id": "cyber-intimate-image-abuse",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Non-Consensual Intimate Photos/Videos Shared or Threatened",
+      "hi": "निजी फोटो या वीडियो बिना सहमति के वायरल करना या धमकी देना"
+    },
+    "situations": {
+      "en": [
+        "Someone is threatening to leak my private photos online if I don't obey",
+        "Ex-partner uploaded private photos without my consent on social media",
+        "Somebody secretly recorded a private video and is blackmailing me",
+        "Morphed nude photos of me were shared in a WhatsApp group",
+        "Person took video call recording and threatens to send it to my family",
+        "Private pictures leaked online how do I get them removed urgently",
+        "Someone violated my privacy by capturing private images without consent",
+        "Sextortion video call scam threatening to upload my clip on YouTube"
+      ],
+      "hi": [
+        "कोई मेरी निजी फोटो या वीडियो ऑनलाइन डालने की धमकी देकर ब्लैकमेल कर रहा है",
+        "बिना मेरी मर्जी के मेरी प्राइवेट तस्वीरें सोशल मीडिया पर डाल दी गई हैं",
+        "वीडियो कॉल की रिकॉर्डिंग करके परिवार को भेजने की धमकी मिल रही है",
+        "meri private photo leak karne ki dhamki dekar blackmail kar raha hai",
+        "ex boyfriend ne bina permission private video upload kar diya",
+        "sextortion video call se paise maang rahe hain",
+        "morphed gandi photo banakar whatsapp par bhej di hai",
+        "private video internet se turant kaise hatwaye"
+      ]
+    },
+    "source": {
+      "act": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita, 2023",
+      "section": "IT Act Sec 66E & 67; BNS Sec 77",
+      "passage": "Whoever, intentionally or knowingly captures, publishes or transmits the image of a private area of any person without his or her consent, under circumstances violating the privacy of that person, shall be punished with imprisonment up to three years or with fine not exceeding two lakh rupees, or with both. Voyeurism and electronic publication of obscene material attract stringent punishment.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Capturing, sharing, or threatening to share private or morphed intimate images without consent is a serious criminal offence under IT Act Sections 66E/67 and BNS Section 77 (replacing IPC 354C). Victims can file anonymously or formally on cybercrime.gov.in and use StopNCII.org hash protection to block uploads across major platforms.",
+      "hi": "बिना सहमति के निजी या मॉर्फ्ड तस्वीरें/वीडियो खींचना, साझा करना या लीक करने की धमकी देना आईटी एक्ट धारा 66E/67 और BNS धारा 77 के तहत गंभीर अपराध है। आप cybercrime.gov.in पर (बिना नाम उजागर किए भी) रिपोर्ट कर सकते हैं और StopNCII.org से अपलोड रुकवा सकते हैं।"
+    },
+    "limits": {
+      "en": "Do not pay blackmail demands—paying rarely stops extortion. Preserve original threat messages and URLs before blocking.",
+      "hi": "ब्लैकमेल करने वालों को पैसे न दें—पैसे देने से ब्लैकमेल रुकता नहीं है। ब्लॉक करने से पहले सभी धमकी भरे संदेश और लिंक सुरक्षित कर लें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Section 354C (Voyeurism)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Voyeurism is now covered under Section 77 of the Bharatiya Nyaya Sanhita (BNS), 2023 alongside IT Act Sections 66E & 67.",
+        "hi": "1 जुलाई 2024 से ताक-झांक/निजी तस्वीर अपराध के लिए IPC 354C की जगह BNS धारा 77 (और आईटी एक्ट 66E/67) लागू है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Screenshots of threats, extortion demands, and sender's phone/profile ID",
+        "Exact URLs where content was uploaded (if already posted)",
+        "Do NOT delete chats; export or screenshot with timestamps"
+      ],
+      "hi": [
+        "धमकी, पैसे की मांग और भेजने वाले की प्रोफाइल/नंबर के स्क्रीनशॉट",
+        "जहां सामग्री अपलोड हुई है उसका सटीक लिंक (URL)",
+        "चैट डिलीट न करें; तारीख व समय सहित स्क्रीनशॉट रखें"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Report under 'Report Women/Child Related Crime' at cybercrime.gov.in (anonymous reporting option available) or call 1930 / 181.",
+        "If you hold the original image/video, generate a private digital hash at StopNCII.org so partner platforms block it automatically.",
+        "File a police FIR under IT Act 66E/67 and BNS 77/308 for takedown and prosecution."
+      ],
+      "hi": [
+        "cybercrime.gov.in पर 'Women/Child Related Crime' श्रेणी में रिपोर्ट करें (गुमनाम विकल्प भी उपलब्ध) या 1930 / 181 पर कॉल करें।",
+        "यदि मूल तस्वीर/वीडियो आपके पास है, तो StopNCII.org पर हैश बनाकर प्रमुख प्लेटफॉर्म पर अपलोड ब्लॉक कराएं।",
+        "आईटी एक्ट 66E/67 और BNS 77/308 के तहत पुलिस एफआईआर दर्ज कराएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Cyber Crime Portal (Women/Child) / Local Police / Women Helpline",
+        "helpline": "1930 (Cyber) / 181 (Women Helpline)",
+        "url": "https://cybercrime.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय साइबर क्राइम पोर्टल / स्थानीय थाना / महिला हेल्पलाइन",
+        "helpline": "1930 (साइबर) / 181 (महिला हेल्पलाइन)",
+        "url": "https://cybercrime.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "cyber_blackmail_or_fraud"
+    ]
+  },
+  {
+    "id": "cyber-online-blackmail-extortion",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Loan App Harassment or Online Blackmail & Extortion",
+      "hi": "लोन ऐप द्वारा उत्पीड़न या ऑनलाइन ब्लैकमेल व वसूली"
+    },
+    "situations": {
+      "en": [
+        "Instant loan app agents hacked my contacts and are threatening to send morphed photos",
+        "Online extortionist demands Rs 20000 or threatens to defame me at office",
+        "Chinese loan app keeps demanding money even after I repaid the loan",
+        "Stranger on social media is blackmailing me for money using fake screenshots",
+        "Recovery agent sent abusive WhatsApp messages to my family members",
+        "Someone hacked my phone gallery and demands ransom",
+        "Loan app harassment calling all my phone contacts with false allegations",
+        "Online blackmail threatening false complaint unless I pay"
+      ],
+      "hi": [
+        "इंस्टेंट लोन ऐप वाले मेरे कॉन्टैक्ट लिस्ट में मॉर्फ्ड फोटो भेजने की धमकी दे रहे हैं",
+        "लोन चुकाने के बाद भी ऐप एजेंट गाली-गलौज और वसूली कर रहे हैं",
+        "ऑनलाइन कोई व्यक्ति बदनाम करने की धमकी देकर पैसे ऐंठ रहा है",
+        "loan app wale mere contacts ko call karke pareshan kar rahe hain",
+        "online blackmail karke paise maang rahe hain",
+        "fake loan app morphed photo bhej kar dhamki de raha hai",
+        "recovery agent family ko gande message bhej raha hai",
+        "phone data chura kar ransom maang raha hai"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita, 2023 & Information Technology Act, 2000",
+      "section": "BNS Sec 308 & 351; IT Act Sec 66E/67",
+      "passage": "Whoever intentionally puts any person in fear of any injury to that person, or to any other, and thereby dishonestly induces the person so put in fear to deliver to any person any property, or valuable security or anything signed or sealed which may be converted into a valuable security, commits extortion.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Putting someone in fear of injury to reputation or privacy to extract money is criminal extortion under Section 308 of the BNS (replacing IPC 383/384). Illegal loan app harassment and contact-list abuse can be reported on 1930, cybercrime.gov.in, and RBI Sachet.",
+      "hi": "प्रतिष्ठा या निजता को नुकसान पहुंचाने का डर दिखाकर पैसे वसूलना BNS धारा 308 के तहत 'जबरन वसूली' (Extortion) का अपराध है। अवैध लोन ऐप उत्पीड़न की शिकायत 1930, cybercrime.gov.in और RBI Sachet पर की जा सकती है।"
+    },
+    "limits": {
+      "en": "Revoke app permissions (Contacts, Storage, Camera) immediately, and warn contacts that your phone was targeted by an illegal loan app.",
+      "hi": "तुरंत फोन में उस ऐप की कॉन्टैक्ट व स्टोरेज परमिशन बंद करें और अपने परिचितों को पहले ही सतर्क कर दें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 383 & 384 (Extortion)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Extortion offences are now governed by BNS Section 308 (effective 1 July 2024).",
+        "hi": "जबरन वसूली के अपराध अब 1 जुलाई 2024 से BNS धारा 308 के अंतर्गत आते हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "App name, APK/Play Store link, and UPI/bank account IDs used by agents",
+        "Call recordings, threatening WhatsApp messages, and morphed images",
+        "Proof of any repayment already made"
+      ],
+      "hi": [
+        "ऐप का नाम, लिंक और एजेंट द्वारा दिए गए यूपीआई/बैंक खाते का विवरण",
+        "कॉल रिकॉर्डिंग, धमकी भरे व्हाट्सएप मैसेज और मॉर्फ्ड तस्वीरें",
+        "यदि पहले कोई भुगतान किया है तो उसकी रसीद"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Stop paying further amounts and revoke app permissions on your phone.",
+        "File a complaint on cybercrime.gov.in (or call 1930) and submit app/UPI details.",
+        "Report illegal lending apps on RBI's Sachet portal (sachet.rbi.org.in) and file a local FIR."
+      ],
+      "hi": [
+        "आगे कोई पैसा न दें और फोन से ऐप की सभी अनुमतियां हटाएं।",
+        "cybercrime.gov.in (या 1930) पर ऐप व यूपीआई विवरण के साथ शिकायत दर्ज करें।",
+        "अवैध लोन ऐप की शिकायत RBI के Sachet पोर्टल (sachet.rbi.org.in) और स्थानीय थाने में करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Cyber Crime Portal / Local Police / RBI Sachet",
+        "helpline": "1930",
+        "url": "https://cybercrime.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय साइबर क्राइम पोर्टल / स्थानीय पुलिस / आरबीआई सचेत",
+        "helpline": "1930",
+        "url": "https://cybercrime.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "cyber_blackmail_or_fraud"
+    ]
+  },
+  {
+    "id": "cyber-bank-escalation-ombudsman",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Bank Ignores Fraud Dispute or Fails to Credit Within 10 Days",
+      "hi": "बैंक द्वारा धोखाधड़ी की शिकायत पर कार्रवाई न करना या देरी करना"
+    },
+    "situations": {
+      "en": [
+        "Bank has not resolved my unauthorized transaction complaint after 30 days",
+        "My bank refused to give provisional credit within 10 working days",
+        "Bank closed my fraud dispute without investigation or written reason",
+        "UPI app and bank are blaming each other for failed debit not reversed",
+        "Money deducted in failed ATM withdrawal not credited back after 5 days",
+        "Where to complain against a bank or NBFC in India for poor response",
+        "How to file a complaint with the RBI Integrated Ombudsman online",
+        "Bank keeps rejecting my chargeback for unauthorized online debit"
+      ],
+      "hi": [
+        "बैंक 30 दिन बीतने के बाद भी मेरे फ्रॉड विवाद का समाधान नहीं कर रहा है",
+        "बैंक ने बिना जांच किए मेरी धोखाधड़ी की शिकायत बंद कर दी",
+        "एटीएम से पैसे नहीं निकले लेकिन खाते से कट गए और 5 दिन बाद भी वापस नहीं आए",
+        "bank meri fraud complaint par action nahi le raha",
+        "failed upi transaction ka paisa wapas nahi aaya",
+        "rbi ombudsman me online complaint kaise kare",
+        "bank ne 10 working days me provisional credit nahi diya",
+        "bank aur payment app ek dusre par ilzam daal rahe hain"
+      ]
+    },
+    "source": {
+      "act": "Reserve Bank - Integrated Ombudsman Scheme, 2021",
+      "section": "Clauses 9 & 10",
+      "passage": "A customer who has a grievance relating to deficiency in service by a Regulated Entity may file a complaint with the RBI Ombudsman if the Regulated Entity has rejected the complaint wholly or partly, or no reply has been received within a period of thirty days after the Regulated Entity received the complaint.",
+      "url": "https://cms.rbi.org.in/"
+    },
+    "plain": {
+      "en": "If your bank, NBFC, or payment system fails to resolve a grievance within 30 days (or rejects it unsatisfactorily), you can file a free online complaint with the RBI Integrated Ombudsman at cms.rbi.org.in.",
+      "hi": "यदि आपका बैंक, एनबीएफसी या पेमेंट ऐप आपकी शिकायत का 30 दिनों के भीतर समाधान नहीं करता है या संतोषजनक जवाब नहीं देता, तो आप आरबीआई एकीकृत लोकपाल (cms.rbi.org.in) में मुफ्त ऑनलाइन शिकायत कर सकते हैं।"
+    },
+    "limits": {
+      "en": "You must first lodge a written complaint with the bank/provider and wait 30 days (unless rejected earlier) before escalating to the RBI Ombudsman.",
+      "hi": "आरबीआई लोकपाल के पास जाने से पहले बैंक में लिखित शिकायत करना और 30 दिन (या बैंक का इनकार मिलने तक) प्रतीक्षा करना आवश्यक है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2021-11-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Copy of initial written complaint submitted to bank and its complaint ticket number",
+        "Proof that 30 days elapsed or bank's final rejection reply",
+        "Transaction ID and bank statement"
+      ],
+      "hi": [
+        "बैंक को दी गई प्रारंभिक लिखित शिकायत की प्रति और टिकट नंबर",
+        "30 दिन पूरे होने का प्रमाण या बैंक का अस्वीकृति उत्तर",
+        "ट्रांजैक्शन आईडी और बैंक स्टेटमेंट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Ensure you have a written complaint / email ticket with your bank's Principal Nodal Officer.",
+        "After 30 days (or upon rejection), file on cms.rbi.org.in or call 14448 (RBI Contact Centre).",
+        "Upload the bank reply and transaction statement; track the Ombudsman resolution online."
+      ],
+      "hi": [
+        "पहले बैंक के नोडल अधिकारी को लिखित शिकायत भेजकर टिकट नंबर लें।",
+        "30 दिन बाद (या इनकार मिलने पर) cms.rbi.org.in पर शिकायत दर्ज करें या 14448 पर कॉल करें।",
+        "बैंक का जवाब व स्टेटमेंट अपलोड करें और ऑनलाइन स्थिति ट्रैक करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "RBI Integrated Ombudsman (Complaint Management System)",
+        "helpline": "14448 (RBI Ombudsman Helpline)",
+        "url": "https://cms.rbi.org.in/"
+      },
+      "hi": {
+        "authority": "आरबीआई एकीकृत लोकपाल (CMS पोर्टल)",
+        "helpline": "14448 (आरबीआई हेल्पलाइन)",
+        "url": "https://cms.rbi.org.in/"
+      }
+    },
+    "time_limit_years": 1.0,
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "cyber_blackmail_or_fraud"
+    ]
+  },
+  {
+    "id": "cyber-digital-arrest-scam",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Fake CBI/Police 'Digital Arrest' Video Call Extortion Scam",
+      "hi": "नकली सीबीआई/पुलिस 'डिजिटल अरेस्ट' वीडियो कॉल वसूली ठगी"
+    },
+    "situations": {
+      "en": [
+        "Caller pretending to be CBI or Mumbai Police put me on Skype video call claiming digital arrest",
+        "Someone called saying a FedEx parcel in my name has drugs and asked me to transfer money to verify",
+        "Fake customs or TRAI officer threatening arrest on WhatsApp video unless I stay on camera",
+        "Scammer in police uniform on video call forced me to transfer savings to RBI verification account",
+        "They told me I am under digital arrest and cannot disconnect video or tell family",
+        "Fake cyber police sent forged arrest warrant on WhatsApp demanding money",
+        "Threatened with money laundering FIR via video call to extort RTGS transfer",
+        "Fake TRAI call warning SIM will be blocked in 2 hours and transferring to fake police"
+      ],
+      "hi": [
+        "सीबीआई या मुंबई पुलिस बनकर वीडियो कॉल पर मुझे डिजिटल अरेस्ट करने की धमकी दी जा रही है",
+        "फेडएक्स पार्सल में ड्रग्स होने का डर दिखाकर वेरिफिकेशन के नाम पर पैसे मांग रहे हैं",
+        "व्हाट्सएप वीडियो कॉल पर पुलिस की वर्दी में नकली अधिकारी पैसे ट्रांसफर करने को कह रहा है",
+        "digital arrest bolkar video call par paise maang rahe hain",
+        "fake CBI / TRAI officer call karke arrest warrant bhej raha hai",
+        "कॉल पर डराकर कहा कि परिवार को मत बताओ और बैंक खाते से पैसे भेजो",
+        "नकली कस्टम या साइबर पुलिस बनकर वीडियो कॉल से वसूली की जा रही है",
+        "parcel scam aur digital arrest ke naam par dhamki dekar paise maange"
+      ]
+    },
+    "source": {
+      "act": "Information Technology Act, 2000 & Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "IT Act Sec 66D & BNS Sec 204, 308, 318, 319",
+      "passage": "Indian law has NO concept of 'digital arrest'. Police, CBI, ED, or Customs never conduct arrests or demand 'verification money' over Skype/WhatsApp video calls. Impersonating a public servant (BNS 204), cheating by personation (IT Act 66D / BNS 319), and extortion (BNS 308) are serious offences.",
+      "url": "https://cybercrime.gov.in/"
+    },
+    "plain": {
+      "en": "Hang up immediately—'digital arrest' does not exist in Indian law. No government agency ever demands money transfer for 'RBI verification' or conducts arrests on video calls. If you already transferred money, call 1930 immediately to freeze the recipient's bank account.",
+      "hi": "तुरंत कॉल काट दें—भारतीय कानून में 'डिजिटल अरेस्ट' जैसा कोई प्रावधान नहीं है। कोई भी पुलिस, CBI या कस्टम अधिकारी वीडियो कॉल पर गिरफ्तारी या 'वेरिफिकेशन' के लिए पैसे नहीं मांगता। यदि पैसे भेज दिए हैं, तो तुरंत 1930 पर कॉल करें।"
+    },
+    "limits": {
+      "en": "Provides urgent citizen protection guidance; recovery depends on how quickly 1930 freezes funds before withdrawal.",
+      "hi": "यह तत्काल सुरक्षा मार्गदर्शन है; धनराशि की वापसी 1930 पर तुरंत रिपोर्ट करने की गति पर निर्भर करती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 170, 383, 419, 420",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS 2023 replaced IPC impersonation, extortion, and cheating provisions from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNS, 2023 ने IPC की धोखाधड़ी, वसूली व प्रतिरूपण धाराओं का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Screenshots of fake arrest warrant, caller ID, Skype/WhatsApp handles, and chat logs",
+        "Bank UTR / RTGS / IMPS / UPI transaction reference numbers",
+        "Call recordings or screen recordings if captured",
+        "Complaint acknowledgement number from 1930 / cybercrime.gov.in"
+      ],
+      "hi": [
+        "नकली वारंट, कॉलर नंबर और व्हाट्सएप/स्काइप चैट के स्क्रीनशॉट",
+        "बैंक ट्रांसफर का UTR / IMPS / UPI ट्रांजैक्शन नंबर",
+        "कॉल या स्क्रीन रिकॉर्डिंग (यदि उपलब्ध हो)",
+        "1930 या cybercrime.gov.in का शिकायत नंबर"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Disconnect the call immediately and tell a trusted family member—do NOT transfer any further money.",
+        "If money was sent, call 1930 immediately (within minutes/hours) and file on cybercrime.gov.in under 'Report Cyber Crime'.",
+        "Notify your bank branch in writing to flag the fraudulent beneficiary account and file a Zero FIR / Cyber Police Station FIR."
+      ],
+      "hi": [
+        "तुरंत वीडियो कॉल काटें, परिवार को बताएं और कोई भी पैसा ट्रांसफर न करें।",
+        "यदि पैसे कट चुके हैं, तो तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें।",
+        "अपने बैंक को लिखित सूचना दें और नजदीकी साइबर थाने में FIR दर्ज कराएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Cyber Crime Helpline (1930) / cybercrime.gov.in / Local Police (112)",
+        "helpline": "1930 / 112",
+        "url": "https://cybercrime.gov.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय साइबर अपराध हेल्पलाइन (1930) / cybercrime.gov.in / पुलिस (112)",
+        "helpline": "1930 / 112",
+        "url": "https://cybercrime.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "cyber_blackmail_or_fraud",
+      "cyber_shared_otp_or_not"
+    ],
+    "notice_template": {
+      "en": "Subject: Urgent Cyber Fraud Freeze Request — 'Digital Arrest' Impersonation Scam (UTR [UTR No.])\n\nTo [Bank Branch Manager / Cyber Crime Nodal Officer],\n\nI was defrauded on [Date & Time] by impersonators posing as law enforcement ('digital arrest' scam) and transferred INR [Amount] via [UPI/RTGS/IMPS] (Ref: [UTR No.]) to Account [Beneficiary Account]. I have reported this on 1930 (Ack No. [Ack No.]). Kindly mark an immediate debit freeze/lien on the beneficiary funds and preserve all KYC/IP logs.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: 'डिजिटल अरेस्ट' साइबर ठगी राशि फ्रीज कराने का अनुरोध — UTR [UTR नंबर]\n\nसेवा में [बैंक शाखा प्रबंधक / साइबर नोडल अधिकारी],\n\nदिनांक [तारीख व समय] को नकली पुलिस बनकर 'डिजिटल अरेस्ट' ठगी के जरिए मुझसे रुपये [राशि] (Ref: [UTR नंबर]) ट्रांसफर कराए गए। मैंने 1930 पर शिकायत (नं. [नंबर]) दर्ज कर दी है। कृपया लाभार्थी खाते में राशि तुरंत फ्रीज करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 1,
+    "time_limit_note": {
+      "en": "Golden Hour: call 1930 immediately (ideally within minutes to 2 hours) before scammers layer or withdraw funds.",
+      "hi": "गोल्डन आवर: ठगी के तुरंत बाद 1930 पर कॉल करें ताकि पैसा फ्रीज हो सके।"
+    }
+  },
+  {
+    "id": "cyber-bank-account-lien-freeze",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Bank Account Frozen or Lien-Marked Due to Cyber Complaint",
+      "hi": "साइबर शिकायत के कारण बैंक खाता फ्रीज या लियन (Lien) लगने पर उपाय"
+    },
+    "situations": {
+      "en": [
+        "My bank froze my entire bank account due to a cyber cell lien from another state",
+        "I sold goods or did P2P crypto/business trade and now my account has a cyber hold",
+        "Bank put a lien of Rs 5000 on my account blocking my whole salary account",
+        "Police cyber cell marked debit freeze without telling me which FIR or state",
+        "Account frozen in layer-3 cyber complaint even though I am innocent seller",
+        "Bank refuses to lift hold unless cyber police sends NOC",
+        "Entire bank balance blocked because of one small disputed UPI payment",
+        "How to unfreeze bank account after cyber crime lien mark"
+      ],
+      "hi": [
+        "किसी दूसरे राज्य की साइबर पुलिस की शिकायत पर मेरा पूरा बैंक खाता फ्रीज कर दिया गया है",
+        "मैंने पी2पी या सामान बेचकर पेमेंट लिया था और अब खाते पर साइबर लियन लग गया है",
+        "सिर्फ 5000 रुपये के विवाद में मेरा पूरा सैलरी अकाउंट होल्ड पर डाल दिया गया",
+        "mera bank account cyber cell ne freeze / lien mark kar diya hai",
+        "bina galti ke layer-2/3 cyber complaint me account block ho gaya hai",
+        "बैंक कह रहा है कि साइबर पुलिस के एनओसी के बिना खाता नहीं खुलेगा",
+        "बैंक फ्रीज की वजह और पुलिस स्टेशन का नाम भी नहीं बता रहा",
+        "cyber complaint se bank account unfreeze kaise karwayein"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 & RBI Customer Account Freeze Directives",
+      "section": "BNSS Sec 106 & 497 (replaces CrPC 102 & 451)",
+      "passage": "Any seizure/freeze of a bank account by police under BNSS Section 106 must be reported to the concerned Magistrate; courts have repeatedly held that only the disputed amount—not the entire innocent account balance—should ordinarily be lien-marked, and the account holder may seek de-freeze before the IO or Magistrate.",
+      "url": "https://cybercrime.gov.in/"
+    },
+    "plain": {
+      "en": "First obtain the exact Cyber Crime Acknowledgement/FIR number, Investigating Officer (IO) details, and disputed amount in writing from your bank. Innocent recipients can submit trade/invoice proof to the IO for an NOC or petition the concerned Judicial Magistrate under BNSS Section 497/503 to release the rest of the balance.",
+      "hi": "सबसे पहले बैंक से लिखित में साइबर शिकायत नंबर, संबंधित पुलिस स्टेशन/जांच अधिकारी (IO) और विवादित राशि की जानकारी लें। निर्दोष प्राप्तकर्ता अपने लेन-देन के सबूत IO को देकर NOC मांग सकते हैं या संबंधित मजिस्ट्रेट के समक्ष BNSS धारा 497/503 के तहत खाता खोलने का आवेदन दे सकते हैं।"
+    },
+    "limits": {
+      "en": "De-freezing depends on the Investigating Officer's verification or a Magistrate's judicial order; this tool cannot verify whether a transaction is free from investigation.",
+      "hi": "खाता खोलना जांच अधिकारी के सत्यापन या मजिस्ट्रेट के आदेश पर निर्भर करता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Sections 102 & 451/457",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNSS Sections 106 and 497/503 replaced CrPC Sections 102 and 451/457 from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNSS की धारा 106 व 497/503 ने CrPC की धारा 102 व 451/457 का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Bank's written letter/email stating the Cyber Acknowledgement No., Police Station, and disputed amount",
+        "Legitimate invoice, delivery receipt, or P2P trade chat proving bona fide consideration",
+        "Your KYC (PAN/Aadhaar) and bank statement covering the disputed credit",
+        "Written representation sent to the Investigating Officer & Bank Nodal Officer"
+      ],
+      "hi": [
+        "बैंक से प्राप्त लिखित विवरण (साइबर शिकायत नंबर, थाना व विवादित राशि)",
+        "वैध बिल, डिलीवरी रसीद या व्यापार का सबूत",
+        "अपना KYC (पैन/आधार) और उस तारीख का बैंक स्टेटमेंट",
+        "जांच अधिकारी (IO) व बैंक नोडल ऑफिसर को भेजा गया लिखित आवेदन"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Demand the written freeze order, Cyber Crime Acknowledgement number, State Police Station email, and exact lien amount from your bank.",
+        "If your entire account was frozen instead of just the disputed sum, complain to the Bank Nodal Officer & RBI Ombudsman (cms.rbi.org.in).",
+        "Email your invoice/trade proof + KYC to the Investigating Officer requesting an NOC, or file a release application under BNSS Sec 497/503 before the concerned Magistrate."
+      ],
+      "hi": [
+        "बैंक से लिखित में साइबर शिकायत नंबर, संबंधित पुलिस थाना और सटीक विवादित राशि का विवरण मांगें।",
+        "यदि विवादित राशि से अधिक पूरा खाता फ्रीज है, तो बैंक नोडल ऑफिसर व RBI CMS पर शिकायत करें।",
+        "संबंधित पुलिस IO को लेन-देन के सबूत भेजकर NOC मांगें, या मजिस्ट्रेट के समक्ष BNSS 497/503 में आवेदन दें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Bank Nodal Officer / Concerned Cyber Police IO / Judicial Magistrate / RBI CMS",
+        "helpline": "1930 / 14448 / 15100",
+        "url": "https://cms.rbi.org.in/"
+      },
+      "hi": {
+        "authority": "बैंक नोडल अधिकारी / संबंधित साइबर पुलिस IO / मजिस्ट्रेट / RBI CMS",
+        "helpline": "1930 / 14448 / 15100",
+        "url": "https://cms.rbi.org.in/"
+      }
+    },
+    "clarify_chips": [
+      "cyber_blackmail_or_fraud",
+      "police_arrest_questioning"
+    ],
+    "notice_template": {
+      "en": "Subject: Request for Freeze Order Details & Restriction of Lien Only to Disputed Amount — A/c [Account No.]\n\nTo [Bank Branch Manager / Nodal Officer],\n\nMy bank account [Account No.] has been placed under debit freeze/lien without prior notice. Kindly provide within 3 working days the exact Cyber Acknowledgement/FIR number, issuing Police Station contact, and disputed sum, and restrict any hold strictly to the disputed amount rather than freezing my entire legitimate balance.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: साइबर फ्रीज आदेश का विवरण देने व केवल विवादित राशि तक होल्ड सीमित रखने का अनुरोध — खाता [नंबर]\n\nसेवा में [बैंक शाखा प्रबंधक / नोडल अधिकारी],\n\nमेरा खाता [खाता नंबर] बिना पूर्व सूचना के फ्रीज/लियन किया गया है। कृपया 3 कार्यदिवसों में साइबर शिकायत/FIR नंबर, संबंधित पुलिस थाने का पता व विवादित राशि बताएं और पूरे खाते के बजाय केवल विवादित राशि को ही होल्ड पर रखें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 30
+  },
+  {
+    "id": "cyber-sim-swap-aadhaar-fraud",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "SIM Swap Fraud or Unauthorized Aadhaar AePS Bank Withdrawal",
+      "hi": "सिम स्वैप फ्रॉड या आधार बायोमेट्रिक (AePS) से बिना बताए पैसे निकलना"
+    },
+    "situations": {
+      "en": [
+        "My mobile SIM suddenly lost network and money was stolen from my bank via SIM swap",
+        "Money withdrawn from my account using Aadhaar AePS fingerprint without my knowledge",
+        "Someone issued a duplicate SIM in my name and emptied my bank account",
+        "Biometric Aadhaar money transfer fraud happened without any OTP",
+        "Unknown SIM cards are active on my Aadhaar causing cyber fraud",
+        "Phone showed no service and bank OTPs went to fraudster's duplicate SIM",
+        "AePS cash withdrawal SMS came even though I never visited any kiosk",
+        "Unauthorized Aadhaar biometric transaction from rural bank account"
+      ],
+      "hi": [
+        "मेरे मोबाइल का सिम अचानक बंद हो गया और किसी ने डुप्लीकेट सिम निकालकर बैंक से पैसे उड़ा लिए",
+        "बिना मेरी जानकारी के आधार बायोमेट्रिक (AePS) के जरिए खाते से पैसे निकाल लिए गए",
+        "बिना किसी ओटीपी के अंगूठे के निशान से बैंक खाते से पैसा कट गया",
+        "mera mobile SIM suddenly no service ho gaya aur bank se paise kat gaye",
+        "Aadhaar AePS fingerprint se bina bataye paise nikal gaye",
+        "मेरे आधार पर किसी ने फर्जी सिम कार्ड ले लिया है",
+        "सिम स्वैप करके बैंक ओटीपी चोरी कर लिया गया",
+        "AePS biometric fraud ke baad paisa wapas kaise milega"
+      ]
+    },
+    "source": {
+      "act": "Information Technology Act, 2000 & RBI Zero Liability Circular + UIDAI / Sanchar Saathi",
+      "section": "IT Act Sec 43 & 66C + RBI 3-Day Zero Liability",
+      "passage": "Dishonestly making use of the electronic signature, password, or unique identification feature of any other person is punishable under IT Act Section 66C; under RBI rules, third-party breach reported within 3 working days entitles the customer to zero liability.",
+      "url": "https://sancharsaathi.gov.in/"
+    },
+    "plain": {
+      "en": "If your SIM suddenly goes 'No Service' or you get an AePS biometric debit alert, act immediately: call 1930, notify your bank within 3 working days for RBI zero liability, block/check SIMs on Sanchar Saathi (TAFCOP), and lock your Aadhaar biometrics on myAadhaar.",
+      "hi": "यदि आपका सिम अचानक बंद हो जाए या AePS से बिना अनुमति पैसे कटें, तो तुरंत 1930 पर कॉल करें, 3 कार्यदिवसों के भीतर बैंक को सूचित कर RBI शून्य दायित्व (Zero Liability) का दावा करें, Sanchar Saathi पर सिम जांचें और myAadhaar पर बायोमेट्रिक लॉक करें।"
+    },
+    "limits": {
+      "en": "Zero-liability protection under RBI Circular requires prompt reporting within 3 working days and absence of customer negligence.",
+      "hi": "RBI की शून्य दायित्व सुरक्षा के लिए 3 कार्यदिवसों में रिपोर्ट करना आवश्यक है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "SMS/email alerts of unauthorized AePS/banking debits and timestamp of SIM loss",
+        "Telecom operator complaint ticket regarding unauthorized duplicate SIM issuance",
+        "1930 / cybercrime.gov.in acknowledgement and bank dispute reference number",
+        "Screenshot of Aadhaar biometric lock & Sanchar Saathi TAFCOP check"
+      ],
+      "hi": [
+        "अवैध AePS/बैंक कटौती के एसएमएस अलर्ट और सिम बंद होने का समय",
+        "टेलीकॉम कंपनी में की गई डुप्लीकेट सिम की शिकायत का टिकट नंबर",
+        "1930 / cybercrime.gov.in की पावती और बैंक शिकायत नंबर",
+        "myAadhaar बायोमेट्रिक लॉक व Sanchar Saathi का स्क्रीनशॉट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 1930 immediately and report to your bank in writing within 3 working days claiming RBI Zero Liability for third-party breach.",
+        "Lock your Aadhaar biometrics immediately at myaadhaar.uidai.gov.in and audit all mobile numbers linked to your ID on sancharsaathi.gov.in.",
+        "Disable AePS in your bank app if not needed, and escalate to RBI Ombudsman (cms.rbi.org.in) if bank refuses refund after 30 days."
+      ],
+      "hi": [
+        "तुरंत 1930 पर कॉल करें और 3 कार्यदिवसों के भीतर बैंक को लिखित शिकायत देकर RBI शून्य दायित्व की मांग करें।",
+        "myaadhaar.uidai.gov.in पर तुरंत आधार बायोमेट्रिक लॉक करें और sancharsaathi.gov.in पर अपने नाम के सभी सिम जांचें।",
+        "यदि 30 दिनों में बैंक पैसे वापस न करे, तो cms.rbi.org.in पर RBI लोकपाल में शिकायत करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Cyber Helpline (1930) / Bank & RBI Ombudsman / Sanchar Saathi",
+        "helpline": "1930 / 14448 / 1947",
+        "url": "https://sancharsaathi.gov.in/"
+      },
+      "hi": {
+        "authority": "साइबर हेल्पलाइन (1930) / बैंक व RBI लोकपाल / संचार साथी",
+        "helpline": "1930 / 14448 / 1947",
+        "url": "https://sancharsaathi.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "cyber_blackmail_or_fraud"
+    ],
+    "notice_template": {
+      "en": "Subject: Zero-Liability Dispute for Unauthorized SIM-Swap / AePS Biometric Debit — A/c [Account No.]\n\nTo [Bank Branch Manager],\n\nAn unauthorized debit of INR [Amount] occurred on [Date] via SIM-swap/AePS without my consent or OTP. I am reporting this within 3 working days under RBI Zero Liability norms (1930 Ack: [Ack No.]). Kindly shadow-credit and refund the amount while blocking further AePS transactions.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: सिम-स्वैप / AePS बायोमेट्रिक अवैध निकासी पर शून्य-दायित्व विवाद — खाता [नंबर]\n\nसेवा में [बैंक शाखा प्रबंधक],\n\nदिनांक [तारीख] को बिना मेरी सहमति के सिम-स्वैप/AePS द्वारा रुपये [राशि] की अवैध निकासी हुई है। मैं 3 कार्यदिवसों के भीतर RBI नियमों के तहत रिपोर्ट कर रहा हूं (1930 नं.: [नंबर])। कृपया राशि वापस करें और AePS बंद करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 3,
+    "time_limit_note": {
+      "en": "Notify bank within 3 working days for RBI Zero Liability; escalate to RBI Ombudsman after 30 days.",
+      "hi": "RBI शून्य दायित्व हेतु 3 कार्यदिवसों में बैंक को सूचित करें।"
+    }
+  },
+  {
+    "id": "cyber-loan-app-morphed-harassment",
+    "category": "cyber",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Instant Loan App Sending Morphed Photos & Contact Harassment",
+      "hi": "तत्काल लोन ऐप द्वारा मॉर्फ्ड फोटो भेजकर और कॉन्टैक्ट्स को कॉल कर ब्लैकमेल करना"
+    },
+    "situations": {
+      "en": [
+        "Chinese or instant loan app agents are sending my morphed nude photos to my phone contacts",
+        "Even after repaying the 7-day loan app, agents are blackmailing me for double money",
+        "Loan app stole my contact list and gallery and is threatening to defame me on WhatsApp",
+        "Fake loan app harassment forcing me to pay huge interest every week",
+        "Recovery agents from an unverified loan app are calling my boss and relatives",
+        "App deposited Rs 3000 without consent and now demands Rs 8000 with abusive threats",
+        "Blackmail with edited vulgar pictures by illegal digital lending app",
+        "Instant cash app harassing family with abusive WhatsApp groups"
+      ],
+      "hi": [
+        "इंस्टेंट लोन ऐप वाले मेरी मॉर्फ्ड/गंदी फोटो बनाकर मेरे सभी कॉन्टैक्ट्स को भेज रहे हैं",
+        "7-दिन वाले लोन ऐप के पैसे चुकाने के बाद भी एजेंट डबल पैसे मांगकर ब्लैकमेल कर रहे हैं",
+        "लोन ऐप ने मेरे फोन की कॉन्टैक्ट लिस्ट और गैलरी चुराकर बदनामी की धमकी दी है",
+        "loan app wale morphed photo contacts ko bhej kar blackmail kar rahe hain",
+        "7-day loan app repay karne ke baad bhi paise maang rahe aur dhamki de rahe hain",
+        "बिना मांगे खाते में 3000 डालकर अब 8000 मांग रहे हैं और गालियां दे रहे हैं",
+        "अवैध लोन ऐप एजेंट मेरे रिश्तेदारों और ऑफिस में कॉल कर बदनाम कर रहे हैं",
+        "illegal loan app harassment aur blackmail ki complaint kahan karein"
+      ]
+    },
+    "source": {
+      "act": "Information Technology Act, 2000, BNS 2023 & RBI Digital Lending Directions",
+      "section": "IT Act Sec 66E & 67 + BNS Sec 308 (Extortion) & 356",
+      "passage": "Accessing personal contacts/gallery without lawful authority and publishing morphed intimate or obscene images to extort money violates IT Act Sections 66E, 67/67A and BNS Section 308 (extortion); illegal 7-day lending apps operating without RBI registration are criminal syndicates.",
+      "url": "https://sachet.rbi.org.in/"
+    },
+    "plain": {
+      "en": "Stop paying illegal 7-day loan-app extortionists—paying once almost always leads to more demands. File immediately on cybercrime.gov.in (and 1930 if money was extorted), report the app on RBI Sachet, and send one brief advisory message to close contacts stating your phone data was compromised by a cyber scam.",
+      "hi": "अवैध 7-दिन वाले लोन ऐप ब्लैकमेलरों को और पैसे न भेजें—पैसे देने से उनकी मांग बंद नहीं होती। तुरंत 1930 व cybercrime.gov.in पर शिकायत दर्ज करें, ऐप को RBI Sachet पर रिपोर्ट करें और अपने नजदीकी लोगों को संक्षिप्त सूचना दें कि एक साइबर ठगी ऐप ने आपका डेटा चुराया है।"
+    },
+    "limits": {
+      "en": "Does not verify whether a lender is RBI-registered; verify legitimate NBFCs at rbi.org.in.",
+      "hi": "यह ऐप के RBI पंजीकरण की लाइव जांच नहीं करता; वैध NBFC की जांच rbi.org.in पर करें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 383, 500, 506",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS 2023 criminal extortion, defamation, and intimidation sections apply from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNS, 2023 की वसूली, मानहानि व धमकी संबंधी धाराएं लागू हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Screenshots of morphed photos, abusive WhatsApp messages, and UPI IDs/accounts used by extortionists",
+        "App APK / Play Store link, permissions screen, and loan repayment receipts",
+        "Call logs and phone numbers used by agents",
+        "1930 / cybercrime.gov.in acknowledgement receipt"
+      ],
+      "hi": [
+        "मॉर्फ्ड फोटो, गाली-गलौज वाले व्हाट्सएप चैट व ठगों की UPI ID के स्क्रीनशॉट",
+        "ऐप का नाम/लिंक और पहले किए गए भुगतान की रसीदें",
+        "एजेंटों के कॉल लॉग व फोन नंबर",
+        "1930 व cybercrime.gov.in की शिकायत रसीद"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Do NOT pay further extortion money; preserve screenshots and revoke app permissions / uninstall only after saving evidence.",
+        "Report immediately on cybercrime.gov.in and call 1930 (or 112/181 if feeling threatened or distressed).",
+        "Report the illegal app on RBI Sachet (sachet.rbi.org.in) and alert close contacts briefly so blackmail loses leverage."
+      ],
+      "hi": [
+        "ब्लैकमेलरों को और पैसे न दें; सभी स्क्रीनशॉट सहेजकर ऐप की परमिशन हटाएं और अनइंस्टॉल करें।",
+        "तुरंत cybercrime.gov.in व 1930 पर रिपोर्ट करें (तनाव या खतरे में 112/181/14416 पर कॉल करें)।",
+        "अवैध ऐप की रिपोर्ट RBI Sachet (sachet.rbi.org.in) पर करें और नजदीकी लोगों को साइबर हमले की सूचना दें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "National Cyber Crime Portal (1930) / RBI Sachet / Police (112)",
+        "helpline": "1930 / 112 / 181",
+        "url": "https://sachet.rbi.org.in/"
+      },
+      "hi": {
+        "authority": "राष्ट्रीय साइबर अपराध पोर्टल (1930) / RBI सचेत / पुलिस (112)",
+        "helpline": "1930 / 112 / 181",
+        "url": "https://sachet.rbi.org.in/"
+      }
+    },
+    "clarify_chips": [
+      "cyber_blackmail_or_fraud"
+    ],
+    "notice_template": {
+      "en": "Subject: Criminal Complaint Against Illegal Loan App Extortion & Morphed Image Circulation\n\nTo [Station House Officer / Cyber Crime Police Station],\n\nOperators of the unverified loan app [App Name] have illegally harvested my contacts and are circulating morphed/defamatory images to extort money using phone numbers [Numbers] and UPI IDs [UPI IDs]. Attached are screenshots and payment proofs. Kindly register an FIR under IT Act Sec 66E/67 and BNS Sec 308/356 and block the extortionist handles.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: अवैध लोन ऐप द्वारा मॉर्फ्ड फोटो प्रसारित कर ब्लैकमेल करने की शिकायत\n\nसेवा में [थाना प्रभारी / साइबर क्राइम पुलिस स्टेशन],\n\nअवैध लोन ऐप [ऐप का नाम] के संचालकों ने मेरे फोन कॉन्टैक्ट्स चुराकर मेरी मॉर्फ्ड फोटो भेजकर पैसे वसूलने के लिए ब्लैकमेल शुरू किया है (फोन नं.: [नंबर], UPI ID: [ID])। कृपया IT Act 66E/67 व BNS 308 के तहत FIR दर्ज कर कार्रवाई करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 1
+  }
+]

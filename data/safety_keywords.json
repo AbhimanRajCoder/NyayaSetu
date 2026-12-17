@@ -1,0 +1,76 @@
+{
+  "immediate_danger": {
+    "helplines": ["112", "181", "1098"],
+    "keywords": [
+      "suicide",
+      "kill myself",
+      "end my life",
+      "self harm",
+      "want to die",
+      "acid attack",
+      "death threat",
+      "kill me",
+      "murder threat",
+      "beating me right now",
+      "locked me inside",
+      "domestic violence",
+      "beating child",
+      "sexual assault",
+      "rape",
+      "kidnap",
+      "abduct",
+      "weapon",
+      "knife",
+      "gun threat",
+      "आत्महत्या",
+      "खुदकुशी",
+      "जान से मारने",
+      "मार डालूंगा",
+      "तेजाब",
+      "बंद कर दिया",
+      "मारपीट कर रहा है",
+      "jaan se maarne",
+      "mar dalega",
+      "khudkushi",
+      "aatmahatya",
+      "tezab",
+      "maarpeet kar raha"
+    ],
+    "message": {
+      "en": "If you or someone nearby is in immediate physical danger, call 112 (Emergency), 181 (Women Helpline), or 1098 (Childline) right now before reading further.",
+      "hi": "यदि आप या आपके आसपास कोई तत्काल शारीरिक खतरे में है, तो कृपया आगे पढ़ने से पहले तुरंत 112 (आपातकाल), 181 (महिला हेल्पलाइन) या 1098 (चाइल्डलाइन) पर कॉल करें।"
+    }
+  },
+  "cyber_golden_hour": {
+    "helplines": ["1930"],
+    "keywords": [
+      "unauthorized debit",
+      "upi fraud",
+      "scam",
+      "otp",
+      "phishing",
+      "money deducted",
+      "bank account hacked",
+      "anydesk",
+      "sextortion",
+      "digital arrest",
+      "fake cbi",
+      "skype arrest",
+      "loan app",
+      "डिजिटल अरेस्ट",
+      "ओटीपी",
+      "यूपीआई",
+      "पैसे कट गए",
+      "ठगी",
+      "फ्रॉड",
+      "paise kat gaye",
+      "upi se paise",
+      "fraud ho gaya",
+      "account hack"
+    ],
+    "message": {
+      "en": "Time-critical financial/cyber alert: Call 1930 immediately and report on cybercrime.gov.in to maximize chances of freezing defrauded funds.",
+      "hi": "तत्काल साइबर/वित्तीय चेतावनी: ठगी गई राशि को फ्रीज कराने के लिए तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर रिपोर्ट करें।"
+    }
+  }
+}

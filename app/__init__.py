@@ -1,0 +1,1 @@
+"""NyayaSetu FastAPI backend package."""

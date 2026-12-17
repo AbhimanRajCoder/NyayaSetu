@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  /* Maze Editorial Journal Colors */
+  --color-bone: #f5f4f0;
+  --color-paper: #ffffff;
+  --color-ink: #1c1c1c;
+  --color-charcoal: #000000;
+  --color-fossil: #706f6c;
+  --color-pebble: #9e9b94;
+  --color-smoke: #3c3c3c;
+  --color-sand: #eae6e1;
+  --color-ash: #d2cec6;
+  --color-chartreuse: #dbf570;
+  --color-olive: #4b5b0a;
+
+  /* Lattice Botanical Parchment & Specimen Pastels */
+  --color-parchment: #f7f6f2;
+  --color-forest-ink: #001f1f;
+  --color-lichen: #5c7070;
+  --color-stone: #6a7878;
+  --color-slate: #455252;
+  --color-mist: #889494;
+  --color-meadow: #cdface;
+  --color-mint-surface: #e4f7f9;
+  --color-lime-surface: #f8fbe7;
+  --color-lavender-surface: #e1e1fa;
+  --color-lavender-wash: #e8e2fb;
+  --color-blush-surface: #fcf2fe;
+  --color-buttercream: #fff3c2;
+  --color-sage-glow: #eff5ce;
+  --color-petal: #fde5ff;
+  --color-saffron: #a36a14;
+  --color-alert-bg: #fff1f0;
+  --color-alert-ink: #8b1e1e;
+
+  /* Fonts */
+  --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), var(--font-devanagari), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-badge: 4px;
+  --radius-pill: 22px;
+  --radius-input: 8px;
+  --radius-button: 8px;
+  --radius-card: 12px;
+  --radius-frame: 16px;
+
+  /* Subtle Lattice Elevation */
+  --shadow-frame: 0 12px 12px -6px rgba(0, 31, 31, 0.04),
+    0 6px 6px -3px rgba(0, 31, 31, 0.04),
+    0 1px 1px -0.5px rgba(0, 31, 31, 0.08),
+    0 0 0 1px rgba(0, 31, 31, 0.06);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bone);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Editorial tight display headings (Maze signature) */
+.font-editorial-hero {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+.font-editorial-display {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+.font-editorial-heading {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+/* Subtle nav link underline grow (150ms) */
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 150ms ease-out;
+}
+
+.nav-link-underline:hover::after {
+  transform: scaleX(1);
+}
+
+/* Card reveal */
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise-in {
+  animation: riseIn 180ms ease-out both;
+}
+
+/* Clean 1-2 page Action Sheet Print Styles (Requirement F9) */
+@media print {
+  @page {
+    margin: 14mm;
+    size: A4;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #1c1c1c !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    position: static !important;
+    inset: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    background: #ffffff !important;
+  }
+}

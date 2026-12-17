@@ -1,0 +1,999 @@
+[
+  {
+    "id": "criminal-threats-intimidation",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Criminal Intimidation and Threats to Life, Property, or Reputation",
+      "hi": "जान से मारने, नुकसान पहुंचाने या बदनाम करने की धमकी (आपराधिक धमकी)"
+    },
+    "situations": {
+      "en": [
+        "My neighbour threatened to beat me up or damage my car if I park outside",
+        "Someone is sending death threats on phone and WhatsApp",
+        "Local goons threatened to burn my shop unless I vacate",
+        "Ex-colleague threatens to ruin my reputation with false messages",
+        "Person shouted threats outside my house today",
+        "Anonymous caller threatening harm to my family",
+        "Contractor threatened violence when I asked for my money back",
+        "Someone threatened to throw acid or hurt me"
+      ],
+      "hi": [
+        "मेरा पड़ोसी मुझे मारने या मेरी गाड़ी तोड़ने की धमकी दे रहा है",
+        "कोई फोन और व्हाट्सएप पर जान से मारने की धमकी दे रहा है",
+        "कुछ दबंग दुकान खाली करने के लिए आग लगाने या मारपीट की धमकी दे रहे हैं",
+        "padosi mujhe aur parivar ko maarne ki dhamki de raha hai",
+        "whatsapp par jaan se maarne ki dhamki aa rahi hai",
+        "paise wapas maangne par thekedar gundagardi aur dhamki de raha hai",
+        "koi jhoothi baat faila kar badnaam karne ki dhamki de raha hai",
+        "raaste me rok kar dhamkaya hai"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "Section 351",
+      "passage": "Whoever threatens another by any means, with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause alarm to that person, or to cause that person to do any act which he is not legally bound to do, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat, commits criminal intimidation.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Threatening anyone (in person, by phone, or online) with harm to body, property, or reputation to scare them or force them to act against their will is Criminal Intimidation under BNS Section 351 (replacing IPC 503/506). Threats to cause death or grievous hurt carry up to 7 years imprisonment.",
+      "hi": "किसी व्यक्ति या उसके प्रियजन के शरीर, संपत्ति या प्रतिष्ठा को नुकसान पहुंचाने की धमकी देना BNS धारा 351 (पुरानी IPC 503/506) के तहत 'आपराधिक धमकी' का अपराध है। जान से मारने या गंभीर चोट की धमकी पर 7 वर्ष तक की सजा का प्रावधान है।"
+    },
+    "limits": {
+      "en": "If there is immediate physical danger right now, call 112 immediately rather than waiting to file paperwork.",
+      "hi": "यदि अभी तत्काल शारीरिक खतरा है, तो कागजी प्रक्रिया का इंतजार करने के बजाय तुरंत 112 पर कॉल करें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 503 & 506",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "IPC 503 & 506 were replaced by BNS Section 351 effective 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी IPC धारा 503 और 506 की जगह BNS धारा 351 लागू है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Call recordings, voice notes, or threatening WhatsApp/SMS screenshots",
+        "CCTV footage or independent witness names",
+        "Phone number / caller ID details"
+      ],
+      "hi": [
+        "कॉल रिकॉर्डिंग, वॉइस नोट या धमकी भरे व्हाट्सएप/एसएमएस के स्क्रीनशॉट",
+        "सीसीटीवी फुटेज या प्रत्यक्षदर्शियों के नाम",
+        "धमकी देने वाले का फोन नंबर व विवरण"
+      ]
+    },
+    "steps": {
+      "en": [
+        "If danger is immediate, call 112 right away.",
+        "Preserve unedited recordings/screenshots and file a written complaint at your nearest police station citing BNS Section 351.",
+        "For anonymous/repeat threats, also seek preventive peace-bond action before the Executive Magistrate."
+      ],
+      "hi": [
+        "तत्काल खतरा होने पर तुरंत 112 डायल करें।",
+        "बिना छेड़छाड़ किए कॉल रिकॉर्डिंग/स्क्रीनशॉट सुरक्षित करें और थाने में BNS धारा 351 के तहत शिकायत दें।",
+        "लगातार धमकी मिलने पर कार्यपालक मजिस्ट्रेट के समक्ष शांति-भंग बांड की कार्रवाई की मांग भी कर सकते हैं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Nearest Police Station / Emergency Response",
+        "helpline": "112 (Emergency) / 15100 (Legal Aid)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      "hi": {
+        "authority": "नजदीकी पुलिस थाना / आपातकालीन सेवा",
+        "helpline": "112 (आपातकाल) / 15100 (कानूनी सहायता)",
+        "url": "https://www.indiacode.nic.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat"
+    ]
+  },
+  {
+    "id": "criminal-cheating-fraud",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Cheating, Job Scam, or Dishonest Financial Fraud",
+      "hi": "धोखाधड़ी, फर्जी नौकरी का झांसा या बेईमानी से ठगी (Cheating)"
+    },
+    "situations": {
+      "en": [
+        "Agent took Rs 1 lakh promising a government job and gave a fake offer letter",
+        "Someone sold me a plot of land using forged ownership papers",
+        "Broker took advance money for visa and disappeared with my passport",
+        "Business partner induced me to invest in a fake company and vanished",
+        "Used car dealer hid accidental damage and rolled back odometer to cheat me",
+        "Person promised high returns in a chit/ponzi scheme and ran away",
+        "Someone deceived me into transferring property or cash under false promises",
+        "What replaced IPC 420 cheating under the new BNS law"
+      ],
+      "hi": [
+        "एक एजेंट ने नौकरी दिलाने के नाम पर 1 लाख रुपये लिए और नकली जॉइनिंग लेटर दे दिया",
+        "फर्जी कागजात दिखाकर किसी ने मुझे जमीन बेचने के नाम पर ठग लिया",
+        "वीजा लगवाने के नाम पर एजेंट ने पैसे और पासपोर्ट लेकर फोन बंद कर लिया",
+        "naukri lagwane ke naam par 50000 le liye aur ab gayab hai",
+        "nakli kagaz dikha kar plot ya flat bech kar dhokha diya",
+        "visa agent ne paise hadap liye aur phone band kar diya",
+        "IPC 420 ki jagah naye BNS kanoon me kaunsi dhara hai",
+        "high return investment ke naam par paisa thag liya"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "Section 318",
+      "passage": "Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Deceiving someone to obtain money, documents, or property is 'Cheating' under BNS Section 318 (which replaced the well-known IPC Section 420). Cheating and dishonestly inducing delivery of property under Section 318(4) is cognizable and carries up to 7 years imprisonment plus fine.",
+      "hi": "झूठे वादे या नकली दस्तावेज से धोखा देकर किसी से पैसा या संपत्ति ऐंठना BNS धारा 318 (पुरानी IPC धारा 420) के तहत 'धोखाधड़ी' (Cheating) है। धारा 318(4) के अंतर्गत संपत्ति हड़पने पर 7 वर्ष तक की सजा और जुर्माना हो सकता है।"
+    },
+    "limits": {
+      "en": "An ordinary unpaid commercial debt or business failure without dishonest intention from the beginning is usually a civil dispute, not criminal cheating. Dishonest intent at the time of inducement is key.",
+      "hi": "शुरुआत से धोखा देने की नीयत के बिना केवल व्यापारिक घाटा या उधार न चुका पाना आमतौर पर दीवानी (Civil) मामला होता है, फौजदारी नहीं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 415 & 420",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "IPC Sections 415 & 420 were replaced by BNS Section 318 on 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी IPC धारा 415 और 420 की जगह BNS धारा 318 लागू हो गई है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Bank transfers, UPI receipts, or signed cash receipts",
+        "Fake offer letter, forged property papers, or brochures",
+        "WhatsApp/email messages showing false assurances made by the accused"
+      ],
+      "hi": [
+        "बैंक ट्रांसफर, यूपीआई रसीद या नकद भुगतान की रसीद",
+        "नकली जॉब लेटर, जाली कागजात या ब्रोशर",
+        "झूठे आश्वासनों वाले व्हाट्सएप/ईमेल संदेश"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Compile all payment proofs and fake documents in chronological order.",
+        "File a written FIR complaint at the police station (or Economic Offences Wing for large sums) citing BNS Section 318.",
+        "If the fraud happened purely online via UPI/phishing, also report immediately on 1930."
+      ],
+      "hi": [
+        "सभी भुगतान प्रमाण और नकली दस्तावेज तारीख के क्रम में इकट्ठा करें।",
+        "नजदीकी थाने (या बड़ी राशि पर आर्थिक अपराध शाखा) में BNS धारा 318 के तहत लिखित शिकायत दें।",
+        "यदि ठगी ऑनलाइन हुई है तो तुरंत 1930 पर भी रिपोर्ट करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Nearest Police Station / Economic Offences Wing (EOW)",
+        "helpline": "1930 (Online Fraud) / 15100 (Legal Aid)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      "hi": {
+        "authority": "नजदीकी पुलिस थाना / आर्थिक अपराध शाखा",
+        "helpline": "1930 (ऑनलाइन फ्रॉड) / 15100 (कानूनी सहायता)",
+        "url": "https://www.indiacode.nic.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat"
+    ]
+  },
+  {
+    "id": "criminal-breach-of-trust",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Criminal Breach of Trust: Entrusted Property or Money Misappropriated",
+      "hi": "अमानत में खयानत: विश्वास पर सौंपा गया पैसा या सामान हड़पना"
+    },
+    "situations": {
+      "en": [
+        "I lent my car to an acquaintance and he sold it or refuses to return it",
+        "Company accountant siphoned off firm funds entrusted to him",
+        "Jeweller kept my gold ornaments given for repair and refuses to return them",
+        "Friend kept my laptop safely while I travelled and now sold it",
+        "Housing society treasurer misappropriated maintenance money collected from members",
+        "Tailor or repair shop sold the expensive item I handed over for servicing",
+        "Distributor took goods on consignment trust and never returned stock or money",
+        "What replaced IPC 406 criminal breach of trust under BNS"
+      ],
+      "hi": [
+        "मैंने अपनी गाड़ी परिचित को चलाने के लिए दी थी और अब वह वापस नहीं कर रहा",
+        "सुनार को मरम्मत के लिए सोना दिया था लेकिन उसने गबन कर लिया",
+        "सोसायटी के कोषाध्यक्ष ने मेंटेनेंस का जमा पैसा अपने निजी उपयोग में खर्च कर लिया",
+        "dost ko apna laptop ya bike rakhne ko di thi ab wapas nahi de raha",
+        "company ke accountant ne bharose par diya paisa hadap liya",
+        "sunar ne repair ke liye diya sona wapas nahi kiya",
+        "amanat me khayanat IPC 406 ki jagah naye kanoon me kaunsi dhara hai",
+        "saman sambhalne ke liye diya tha par bech diya"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "Section 316",
+      "passage": "Whoever, being in any manner entrusted with property, or with any dominion over property, dishonestly misappropriates or converts to his own use that property, or dishonestly uses or disposes of that property in violation of any direction of law prescribing the mode in which such trust is to be discharged, or of any legal contract, express or implied, commits criminal breach of trust.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "When you entrust money, vehicle, jewellery, or goods to someone for safekeeping, repair, or a specific purpose, and they dishonestly keep, sell, or misuse it, it is Criminal Breach of Trust under BNS Section 316 (replacing IPC 405/406).",
+      "hi": "जब आप किसी पर भरोसा करके पैसा, वाहन, गहने या सामान सुरक्षित रखने या किसी तय काम के लिए सौंपते हैं और वह उसे हड़प ले या बेच दे, तो यह BNS धारा 316 (पुरानी IPC 405/406) के तहत 'आपराधिक विश्वासघात' (Criminal Breach of Trust) है।"
+    },
+    "limits": {
+      "en": "A simple unpaid personal loan without specific entrustment for safekeeping or earmarked purpose is generally treated as a civil loan recovery matter rather than breach of trust.",
+      "hi": "साधारण उधार दिए गए पैसे न लौटाना (जहां कोई विशेष अमानत न हो) आमतौर पर दीवानी वसूली का मामला होता है, अमानत में खयानत नहीं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 405, 406 & 409",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "IPC Sections 405–409 were consolidated into BNS Section 316 on 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी IPC धारा 405–409 की जगह BNS धारा 316 लागू हो गई है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Ownership invoice/RC/receipt of the entrusted vehicle, gold, or goods",
+        "Repair slip, consignment note, WhatsApp chats acknowledging entrustment",
+        "Written demand asking for return and refusal/evasion proof"
+      ],
+      "hi": [
+        "सौंपी गई गाड़ी, सोने या सामान का मालिकाना बिल या आरसी",
+        "मरम्मत रसीद, कंसाइनमेंट नोट या सामान लेने की स्वीकारोक्ति वाले चैट",
+        "वापस मांगने का लिखित संदेश और टालमटोल का सबूत"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a final written notice demanding return of your entrusted property within 7 days.",
+        "If refused, file a complaint at the police station under BNS Section 316.",
+        "Provide ownership documents and proof of entrustment to the Investigating Officer."
+      ],
+      "hi": [
+        "7 दिन में सामान वापस करने की मांग करते हुए एक लिखित नोटिस भेजें।",
+        "वापसी न होने पर पुलिस थाने में BNS धारा 316 के तहत शिकायत दर्ज कराएं।",
+        "जांच अधिकारी को मालिकाना हक और सामान सौंपने के सबूत दें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Nearest Police Station / Judicial Magistrate",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      "hi": {
+        "authority": "नजदीकी पुलिस थाना / न्यायिक मजिस्ट्रेट",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://www.indiacode.nic.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat"
+    ]
+  },
+  {
+    "id": "criminal-theft-snatching",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Theft of Phone/Vehicle/Valuables or Sudden Snatching",
+      "hi": "मोबाइल, वाहन या सामान की चोरी तथा झपटमारी (Snatching)"
+    },
+    "situations": {
+      "en": [
+        "Two men on a bike snatched my phone from my hand while I was walking",
+        "My motorcycle was stolen from outside my apartment building last night",
+        "Chain snatching incident happened near the market today",
+        "Someone picked my pocket in the metro and took wallet and phone",
+        "House break-in while family was away and cash jewellery stolen",
+        "Laptop stolen from my car after breaking the window glass",
+        "How to report vehicle theft for insurance claim and FIR",
+        "Difference between theft and snatching under new BNS law"
+      ],
+      "hi": [
+        "बाइक सवार दो लड़कों ने मेरे हाथ से चलते हुए मोबाइल छीन लिया",
+        "कल रात मेरे घर के बाहर से मेरी मोटरसाइकिल चोरी हो गई",
+        "बाजार में किसी ने गले से चेन झपट ली",
+        "bike par aaye ladko ne hath se phone chheen liya",
+        "ghar ke bahar se scooty ya bike chori ho gayi hai",
+        "metro me jeb kat gayi aur purse phone chori ho gaya",
+        "gaadi ka sheesha tod kar laptop chori kar liya",
+        "insurance claim ke liye gadi chori ki FIR kaise karwaye"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "Sections 303 & 304",
+      "passage": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft. Theft is snatching if, in order to commit theft, the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "The BNS 2023 introduced 'Snatching' as a distinct, standalone offence under Section 304 (separately from Theft under Section 303, which replaced IPC 379). Register an FIR immediately (not just a Lost Report) so police investigate, and so you can claim vehicle insurance or block a stolen phone on CEIR.",
+      "hi": "नए कानून BNS 2023 ने चोरी (धारा 303, पुरानी IPC 379) के साथ-साथ 'झपटमारी' (Snatching) को धारा 304 के तहत एक अलग सख्त अपराध बनाया है। बीमा क्लेम और जांच के लिए गुमशुदगी की जगह तुरंत चोरी/झपटमारी की एफआईआर दर्ज कराएं।"
+    },
+    "limits": {
+      "en": "For motor vehicle theft, notify your insurance company immediately (within 24–48 hours) along with the FIR copy; late intimation can jeopardize insurance claims.",
+      "hi": "वाहन चोरी होने पर 24–48 घंटे के भीतर बीमा कंपनी को भी लिखित सूचना व एफआईआर की प्रति देना अत्यंत आवश्यक है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Section 379 (Theft); Snatching newly added in BNS 304",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS Section 303 replaced IPC 379, and BNS Section 304 added a dedicated provision for Snatching effective 1 July 2024.",
+        "hi": "1 जुलाई 2024 से चोरी के लिए BNS 303 और झपटमारी (Snatching) के लिए नई धारा BNS 304 लागू है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Vehicle RC / insurance policy OR phone bill with 15-digit IMEI number",
+        "Exact location, time, and nearby CCTV camera locations",
+        "FIR copy (required for insurance claim and CEIR IMEI blocking)"
+      ],
+      "hi": [
+        "वाहन की आरसी/बीमा पॉलिसी या मोबाइल बिल व 15 अंकों का IMEI नंबर",
+        "घटना का सटीक स्थान, समय और आसपास के सीसीटीवी कैमरों की जानकारी",
+        "एफआईआर की कॉपी (बीमा क्लेम और फोन ब्लॉक करने के लिए अनिवार्य)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 112 immediately if the snatcher/thief just fled so nearby PCR vans can intercept.",
+        "Register an FIR (via e-FIR or nearest station under Zero FIR) under BNS 303 or 304.",
+        "Block SIM + block stolen phone IMEI on ceir.gov.in; for vehicles, inform insurer and RTO immediately."
+      ],
+      "hi": [
+        "यदि अपराधी अभी भागा है तो तुरंत 112 पर कॉल करें।",
+        "नजदीकी थाने (या ई-एफआईआर) में BNS धारा 303 (चोरी) या 304 (झपटमारी) की एफआईआर दर्ज कराएं।",
+        "चोरी हुए फोन का सिम व IMEI (ceir.gov.in) ब्लॉक करें; वाहन चोरी पर बीमा कंपनी व आरटीओ को तुरंत सूचित करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Nearest Police Station / State e-FIR Portal / CEIR",
+        "helpline": "112 (Emergency)",
+        "url": "https://www.ceir.gov.in/"
+      },
+      "hi": {
+        "authority": "नजदीकी पुलिस थाना / ई-एफआईआर पोर्टल / संचार साथी",
+        "helpline": "112 (आपातकाल)",
+        "url": "https://www.ceir.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat"
+    ]
+  },
+  {
+    "id": "criminal-stalking-harassment",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Stalking, Following, or Persistent Unwanted Online Contact",
+      "hi": "पीछा करना (Stalking) या मना करने पर भी बार-बार ऑनलाइन संपर्क करना"
+    },
+    "situations": {
+      "en": [
+        "A man keeps following me daily on my way back from college",
+        "Guy continues to call and message me from new numbers after I blocked him",
+        "Someone monitors my online activity and sends creepy messages daily",
+        "Ex-boyfriend waits outside my office and refuses to leave me alone",
+        "Stranger keeps stalking my Instagram and threatening me when ignored",
+        "Someone passes lewd comments or gestures at me at the bus stop",
+        "Colleague stalks me after work hours despite clear refusal",
+        "What law protects women against physical and cyber stalking in India"
+      ],
+      "hi": [
+        "एक लड़का कॉलेज से लौटते समय रोज मेरा पीछा करता है",
+        "ब्लॉक करने के बाद भी कोई बार-बार नए नंबरों से फोन व मैसेज कर रहा है",
+        "पूर्व परिचित मेरे ऑफिस के बाहर खड़ा रहता है और पीछा नहीं छोड़ रहा",
+        "koi ladka roz college ya office se aate waqt peecha karta hai",
+        "block karne ke baad bhi alag number se message aur call kar raha hai",
+        "bus stop par gande ishare aur comment karta hai",
+        "online instagram par peecha karke pareshan kar raha hai",
+        "stalking ke khilaf kaunsa kanoon aur helpline hai"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "Sections 78 & 79",
+      "passage": "Any man who follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman; or monitors the use by a woman of the internet, email or any other form of electronic communication, commits the offence of stalking.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Following a woman physically or repeatedly contacting/monitoring her online despite clear disinterest is Stalking under BNS Section 78 (replacing IPC 354D). Insulting a woman's modesty through words, gestures, or sounds is punishable under BNS Section 79 (replacing IPC 509).",
+      "hi": "स्पष्ट अनिच्छा के बावजूद किसी महिला का पीछा करना या बार-बार फोन/इंटरनेट से संपर्क करना BNS धारा 78 (पुरानी IPC 354D) के तहत अपराध है। शब्द, इशारे या हरकत से महिला की मर्यादा का अपमान करना BNS धारा 79 (पुरानी IPC 509) के तहत दंडनीय है।"
+    },
+    "limits": {
+      "en": "First-time stalking under BNS 78 is bailable (up to 3 years) and repeat offence is non-bailable (up to 5 years). Note that Section 78 specifically defines the victim as a woman; men facing harassment can invoke BNS 351 (intimidation) or IT Act provisions.",
+      "hi": "BNS धारा 78 में पहली बार पीछा करने पर 3 वर्ष और दोबारा करने पर 5 वर्ष तक की सजा है। पुरुष उत्पीड़न के मामलों में BNS 351 (धमकी) या आईटी एक्ट की धाराएं लागू हो सकती हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 354D & 509",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "IPC 354D (Stalking) and IPC 509 were replaced by BNS Sections 78 & 79 on 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी IPC 354D और 509 की जगह BNS धारा 78 और 79 लागू हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Clear message telling the person to stop contacting you + screenshots of subsequent calls/messages",
+        "Call logs showing repeated unknown numbers",
+        "CCTV locations, dashcam, or witness details along your route"
+      ],
+      "hi": [
+        "संपर्क न करने की स्पष्ट चेतावनी वाला संदेश और उसके बाद आए कॉल/मैसेज के स्क्रीनशॉट",
+        "बार-बार आने वाले नए नंबरों की कॉल लॉग",
+        "रास्ते के सीसीटीवी कैमरों की जानकारी या गवाहों का विवरण"
+      ]
+    },
+    "steps": {
+      "en": [
+        "If followed right now, move to a crowded safe place and call 112 or Women Helpline 181 / 1091.",
+        "Record your clear 'do not contact me' boundary once and preserve all repeat contact attempts.",
+        "File an FIR at the Women's Help Desk of your police station or on cybercrime.gov.in for online stalking."
+      ],
+      "hi": [
+        "पीछा होने की स्थिति में तुरंत सुरक्षित सार्वजनिक स्थान पर जाएं और 112 या महिला हेल्पलाइन 181 / 1091 पर कॉल करें।",
+        "एक बार स्पष्ट रूप से संपर्क न करने को कहें और उसके बाद के सभी प्रयासों का स्क्रीनशॉट रखें।",
+        "थाने के महिला हेल्प डेस्क पर (या ऑनलाइन स्टॉकिंग के लिए cybercrime.gov.in पर) एफआईआर दर्ज कराएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Police Women Help Desk / Cyber Crime Portal",
+        "helpline": "181 / 1091 (Women Helpline) / 112",
+        "url": "https://cybercrime.gov.in/"
+      },
+      "hi": {
+        "authority": "थाना महिला हेल्प डेस्क / साइबर क्राइम पोर्टल",
+        "helpline": "181 / 1091 (महिला हेल्पलाइन) / 112",
+        "url": "https://cybercrime.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat"
+    ]
+  },
+  {
+    "id": "criminal-assault-hurt",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Physical Assault, Beating, or Voluntarily Causing Hurt",
+      "hi": "मारपीट, शारीरिक हमला या चोट पहुंचाना"
+    },
+    "situations": {
+      "en": [
+        "Someone beat me up during a parking argument and I have bruises",
+        "Road rage incident where driver hit me and broke my nose",
+        "Neighbour hit my father with a stick over a water dispute",
+        "Goons assaulted our shop worker and caused injuries",
+        "Someone attacked me physically what medical and police steps should I take",
+        "Group of people attacked me with rods and fractured my arm",
+        "What replaced IPC 323 and 325 for hurt and grievous hurt",
+        "How do I get an MLC medical report after physical assault"
+      ],
+      "hi": [
+        "पार्किंग के झगड़े में किसी ने मेरे साथ मारपीट की और मुझे चोट आई है",
+        "रोड रेज में दूसरे ड्राइवर ने मुझे मारा और नाक में चोट आई",
+        "पानी के विवाद में पड़ोसी ने मेरे पिता पर लाठी से हमला कर दिया",
+        "kisi ne mere sath marpeet ki hai aur chot aayi hai",
+        "road rage me driver ne haath uthaya aur chot pahunchayi",
+        "marpeet ke baad hospital MLC report kaise banwaye",
+        "IPC 323 ki jagah naye BNS kanoon me kaunsi dhara lagti hai",
+        "jaghde me haddi toot gayi hai police report kaise kare"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "Sections 115, 117 & 131",
+      "passage": "Whoever causes bodily pain, disease or infirmity to any person is said to cause hurt. Whoever voluntarily causes hurt shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both. Causing grievous hurt (such as fracture or permanent disfiguration) attracts up to seven years imprisonment.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Simple physical beating is Voluntarily Causing Hurt under BNS Section 115 (replacing IPC 323). Fractures, severe injuries, or weapon attacks fall under Grievous Hurt (BNS 117/118, replacing IPC 325/326) which is cognizable. Always get a Medico-Legal Case (MLC) injury report at a government hospital immediately.",
+      "hi": "मारपीट या शारीरिक दर्द पहुंचाना BNS धारा 115 (पुरानी IPC 323) के तहत अपराध है। हड्डी टूटने या गंभीर चोट (Grievous Hurt) पर BNS धारा 117/118 लागू होती है। मारपीट के तुरंत बाद सरकारी अस्पताल से MLC (मेडिको-लीगल केस) रिपोर्ट जरूर बनवाएं।"
+    },
+    "limits": {
+      "en": "Simple hurt (BNS 115(2)) without grievous injury or weapon is generally non-cognizable (NCR unless accompanied by cognizable offences like wrongful restraint/criminal intimidation), whereas grievous hurt (BNS 117) or weapon assault (BNS 118) mandates an FIR.",
+      "hi": "साधारण चोट (बिना हथियार या गंभीर चोट के) सामान्यतः असंज्ञेय होती है, जबकि गंभीर चोट (हड्डी टूटना आदि) या हथियार से हमले में तुरंत एफआईआर दर्ज होती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 323, 325 & 351",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "IPC 323/325/351 were replaced by BNS Sections 115, 117 & 131 on 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी IPC 323, 325 की जगह BNS धारा 115 व 117 लागू हो गई हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Medico-Legal Case (MLC) injury report and X-ray/discharge summary from hospital",
+        "Dated photos of visible injuries and torn clothes",
+        "CCTV footage and names of eyewitnesses"
+      ],
+      "hi": [
+        "अस्पताल से बनी MLC चोट रिपोर्ट, एक्स-रे या डिस्चार्ज समरी",
+        "चोट के निशान की तारीख सहित फोटो",
+        "सीसीटीवी फुटेज और प्रत्यक्षदर्शियों के नाम"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 112 immediately for police aid and ambulance if injured.",
+        "Go to the nearest government hospital (or ask police for medical memo) to record an official MLC injury report right away.",
+        "Submit your written complaint with the MLC report at the police station."
+      ],
+      "hi": [
+        "चोट लगने पर तुरंत 112 पर कॉल कर पुलिस और एम्बुलेंस की मदद लें।",
+        "तुरंत नजदीकी सरकारी अस्पताल में जाकर MLC (चोट रिपोर्ट) बनवाएं।",
+        "MLC रिपोर्ट की कॉपी लगाकर थाने में लिखित शिकायत दर्ज कराएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Nearest Police Station / Government Hospital Emergency (MLC)",
+        "helpline": "112 (Emergency) / 108 (Ambulance)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      "hi": {
+        "authority": "नजदीकी पुलिस थाना / सरकारी अस्पताल इमरजेंसी (MLC)",
+        "helpline": "112 (आपातकाल) / 108 (एम्बुलेंस)",
+        "url": "https://www.indiacode.nic.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat"
+    ]
+  },
+  {
+    "id": "criminal-defamation-online-reputation",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "False Public Accusations & Online Defamation (BNS 356)",
+      "hi": "झूठे आरोप लगाकर बदनामी और ऑनलाइन मानहानि (BNS धारा 356)"
+    },
+    "situations": {
+      "en": [
+        "Someone posted false allegations against me on WhatsApp groups and Instagram ruining my reputation",
+        "Ex-colleague or competitor is spreading fake criminal accusations to my clients",
+        "Neighbor put defamatory banners or circulated fake scandal messages in society group",
+        "Someone wrote fake defamatory Google reviews accusing my shop of fraud",
+        "False accusations shared publicly on Facebook or X to destroy my career",
+        "What is the new BNS section replacing IPC 499 and 500 defamation",
+        "Can I send a legal defamation notice and file a complaint for online libel",
+        "Person circulating edited chats to malign my character in office"
+      ],
+      "hi": [
+        "किसी ने व्हाट्सएप ग्रुप या इंस्टाग्राम पर मेरे खिलाफ झूठे आरोप डालकर बदनामी की है",
+        "पुराना सहकर्मी या विरोधी मेरे ग्राहकों को झूठे आरोप भेजकर मेरी छवि खराब कर रहा है",
+        "सोसायटी ग्रुप में किसी ने मेरे चरित्र पर झूठे और अपमानजनक मैसेज फैलाए हैं",
+        "koi social media ya WhatsApp group par jhoothi badnami aur defamation kar raha hai",
+        "IPC 499 aur 500 ki jagah naye kanoon BNS me defamation ki kaunsi dhara hai",
+        "ऑनलाइन झूठे रिव्यू या पोस्ट डालकर मेरे व्यवसाय की छवि धूमिल की जा रही है",
+        "मानहानि का लीगल नोटिस कैसे भेजें और कोर्ट में शिकायत कैसे करें",
+        "fake allegations post karke meri reputation kharab ki ja rahi hai"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023",
+      "section": "Section 356 (replaces IPC Sections 499 & 500)",
+      "passage": "Whoever, by words either spoken or intended to be read, or by signs or by visible representations, makes or publishes any imputation concerning any person intending to harm, or knowing or having reason to believe that such imputation will harm, the reputation of such person, commits defamation.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Criminal defamation is a non-cognizable offence under BNS Section 356 (formerly IPC 499/500), meaning you usually file a private criminal complaint before a Judicial Magistrate (rather than an FIR), and you can also sue for civil damages/injunction or request platform takedown under IT Rules.",
+      "hi": "मानहानि BNS धारा 356 (पहले IPC 499/500) के तहत एक गैर-संज्ञेय अपराध है, जिसके लिए आप सीधे न्यायिक मजिस्ट्रेट के समक्ष आपराधिक शिकायत या सिविल न्यायालय में हर्जाने/रोक (injunction) का मुकदमा दायर कर सकते हैं और सोशल मीडिया प्लेटफॉर्म से पोस्ट हटाने की मांग कर सकते हैं।"
+    },
+    "limits": {
+      "en": "Truthful statements made in good faith for public good and fair comment fall under statutory exceptions in BNS Section 356(1)-(10).",
+      "hi": "जनहित में सद्भावना से कही गई सत्य बातें BNS धारा 356 के अपवादों के अंतर्गत आती हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 499 & 500",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS Section 356 replaced IPC Sections 499 and 500 from 1 July 2024 (adding community service punishment).",
+        "hi": "1 जुलाई 2024 से BNS धारा 356 ने IPC धारा 499 व 500 का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Full URLs, screenshots, and screen recordings of defamatory posts/messages with timestamps",
+        "Witness statements from third parties who read the post and whose estimation lowered",
+        "IT Act Sec 63 BSA (electronic evidence) preservation of original post/device",
+        "Copy of formal Cease-and-Desist / Legal Notice with delivery proof"
+      ],
+      "hi": [
+        "मानहानिकारक पोस्ट/मैसेज के URL, स्क्रीनशॉट व तारीख सहित स्क्रीन रिकॉर्डिंग",
+        "उन लोगों की गवाही जिन्होंने पोस्ट पढ़ी",
+        "इलेक्ट्रॉनिक सबूत (मूल डिवाइस व चैट सुरक्षित रखें)",
+        "भेजे गए लीगल नोटिस (Cease & Desist) की प्रति"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Preserve timestamped screenshots and URLs immediately before the poster deletes them.",
+        "Send a written Cease-and-Desist notice demanding immediate deletion and apology; also report the URL to the platform's Grievance Officer.",
+        "If unaddressed, file a private complaint under BNS Sec 356 before the Magistrate or a civil defamation/injunction suit."
+      ],
+      "hi": [
+        "पोस्ट डिलीट होने से पहले तुरंत तारीख व URL सहित स्क्रीनशॉट/रिकॉर्डिंग सहेज लें।",
+        "लिखित नोटिस भेजकर पोस्ट हटाने व माफी मांगने को कहें और प्लेटफॉर्म के शिकायत अधिकारी को रिपोर्ट करें।",
+        "कार्रवाई न होने पर मजिस्ट्रेट कोर्ट में BNS धारा 356 की शिकायत या सिविल कोर्ट में हर्जाने का केस दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Judicial Magistrate Court (BNS 356) / Civil Court / Platform Grievance Officer",
+        "helpline": "15100 / 1930 (if cyber impersonation)",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "न्यायिक मजिस्ट्रेट न्यायालय (BNS 356) / सिविल कोर्ट / प्लेटफॉर्म शिकायत अधिकारी",
+        "helpline": "15100 / 1930 (if cyber impersonation)",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat"
+    ],
+    "notice_template": {
+      "en": "Subject: Cease & Desist Notice for Defamation under BNS Section 356\n\nTo [Recipient Name],\n\nOn [Date], you published false and defamatory statements against me on [Platform/Group] alleging [Summary]. These imputations are baseless and constitute defamation under Section 356 of the Bharatiya Nyaya Sanhita, 2023. Kindly delete the content and issue a written retraction within 48 hours, failing which I will initiate civil and criminal proceedings.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: BNS धारा 356 के अंतर्गत मानहानि रोकने (Cease & Desist) का नोटिस\n\nसेवा में [प्राप्तकर्ता का नाम],\n\nदिनांक [तारीख] को आपने [प्लेटफॉर्म/ग्रुप] पर मेरे विरुद्ध झूठे व अपमानजनक आरोप प्रकाशित किए हैं, जो BNS, 2023 की धारा 356 के अंतर्गत मानहानि है। कृपया 48 घंटे के भीतर पोस्ट हटाएं व लिखित खेद प्रकट करें, अन्यथा मुझे कानूनी कार्रवाई करनी होगी।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 3.0,
+    "time_limit_note": {
+      "en": "Civil defamation suit limitation is 1 year from publication; criminal defamation limitation under BNSS Sec 514 is 3 years.",
+      "hi": "सिविल मानहानि वाद की समयसीमा 1 वर्ष और आपराधिक शिकायत की समयसीमा 3 वर्ष है।"
+    }
+  },
+  {
+    "id": "criminal-road-accident-hit-and-run",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Road Accident Injury, Hit-and-Run FIR & MACT Compensation",
+      "hi": "सड़क दुर्घटना, हिट-एंड-रन FIR व मोटर एक्सीडेंट क्लेम (MACT)"
+    },
+    "situations": {
+      "en": [
+        "A speeding car hit my bike and fled the scene leaving me injured",
+        "Family member died or was injured in a hit and run road accident",
+        "How to file FIR and claim compensation in motor accident tribunal MACT",
+        "Car driver caused rash driving injury and refuses hospital expenses",
+        "Hit and run vehicle not traced, how to claim government solatium compensation",
+        "Police delaying road accident FIR and medical MLC copy",
+        "What is the new BNS section replacing IPC 279 and 304A rash driving",
+        "Good Samaritan helped accident victim and fears police harassment"
+      ],
+      "hi": [
+        "एक तेज रफ्तार कार ने मेरी बाइक को टक्कर मार दी और ड्राइवर भाग गया",
+        "हिट एंड रन सड़क हादसे में परिवार के सदस्य को गंभीर चोट या मृत्यु हुई है",
+        "सड़क दुर्घटना के बाद MACT ट्रिब्यूनल में मुआवजे का क्लेम कैसे करें",
+        "hit and run accident me gaadi ka number nahi mila toh muavza kaise milega",
+        "road accident FIR aur MACT compensation claim process",
+        "तेज और लापरवाही से गाड़ी चलाने वाले के खिलाफ कौन सी BNS धारा लगती है",
+        "हिट एंड रन मामले में अज्ञात वाहन से मुआवजा योजना क्या है",
+        "accident me madad karne wale Good Samaritan ko police pareshan kar sakti hai kya"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023 & Motor Vehicles Act, 1988",
+      "section": "BNS Sec 281 & 106 + MV Act Sec 161 & 166",
+      "passage": "Rash driving on a public way is punishable under BNS Section 281 (replaces IPC 279), and causing death by rash or negligent act under BNS Section 106 (replaces IPC 304A). Under Motor Vehicles Act Sections 161 & 166, victims can claim Solatium (untraced hit-and-run) or MACT compensation.",
+      "url": "https://morth.nic.in/"
+    },
+    "plain": {
+      "en": "Seek emergency treatment first (Golden Hour cashless rules & Good Samaritan protection under MV Act Sec 134A protect helpers from harassment). Register an FIR promptly, collect the Medico-Legal Case (MLC) and Detailed Accident Report (DAR), and file before the Motor Accidents Claims Tribunal (MACT) within 6 months (or District Collector for untraced hit-and-run solatium).",
+      "hi": "सबसे पहले घायल का इलाज कराएं (मोटर वाहन अधिनियम धारा 134A के तहत मदद करने वाले Good Samaritan को पुलिस उत्पीड़न से सुरक्षा है)। तुरंत FIR दर्ज कराकर MLC व DAR रिपोर्ट लें, और 6 महीने के भीतर MACT ट्रिब्यूनल में (या अज्ञात वाहन होने पर जिला कलेक्टर के पास हिट-एंड-रन मुआवजा) दावा दायर करें।"
+    },
+    "limits": {
+      "en": "MACT claim limitation under amended MV Act Sec 166(3) is 6 months from accident date (check current judicial directions on condonation).",
+      "hi": "संशोधित मोटर वाहन अधिनियम धारा 166(3) के अंतर्गत MACT क्लेम की सामान्य समयसीमा 6 महीने है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 279, 337, 338 & 304A",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS Sections 281, 125, and 106 replaced IPC Sections 279, 337/338, and 304A from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNS धारा 281, 125 व 106 ने IPC धारा 279, 337/338 व 304A का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "FIR copy, spot Panchnama, and Police Detailed Accident Report (DAR)",
+        "Hospital MLC, discharge summary, medical bills, and disability certificate (if any)",
+        "Offending vehicle number, RC/insurance details (or hit-and-run witness details)",
+        "Income proof / salary slips / ITR of the injured or deceased victim for MACT calculation"
+      ],
+      "hi": [
+        "FIR की कॉपी, घटनास्थल पंचनामा और पुलिस DAR रिपोर्ट",
+        "अस्पताल की MLC, डिस्चार्ज समरी, मेडिकल बिल व दिव्यांगता प्रमाण पत्र",
+        "टक्कर मारने वाले वाहन का नंबर व बीमा विवरण (या अज्ञात वाहन के गवाह)",
+        "मुआवजा गणना के लिए घायल/मृतक की आय का प्रमाण"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 112/108 for ambulance & police; ensure MLC is recorded at the hospital.",
+        "Ensure FIR is registered under BNS 281/125/106; obtain FIR copy & insurance details of the offending vehicle.",
+        "File a MACT claim petition within 6 months (or Hit-and-Run Solatium Form I before District Claims Enquiry Officer if vehicle is untraced)."
+      ],
+      "hi": [
+        "तुरंत 112/108 पर कॉल कर अस्पताल में इलाज व MLC दर्ज कराएं।",
+        "BNS 281/125/106 में FIR दर्ज कराएं और वाहन व बीमा की कॉपी प्राप्त करें।",
+        "6 महीने के भीतर MACT ट्रिब्यूनल में क्लेम (या अज्ञात वाहन होने पर जिला अधिकारी के पास हिट-एंड-रन मुआवजा फॉर्म) दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Emergency 112 / Motor Accidents Claims Tribunal (MACT) / District Collector (Hit & Run)",
+        "helpline": "112 / 108 / 15100",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "आपातकाल 112 / मोटर दुर्घटना दावा अधिकरण (MACT) / जिला कलेक्टर",
+        "helpline": "112 / 108 / 15100",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "criminal_money_or_threat"
+    ],
+    "notice_template": {
+      "en": "Subject: Request for Road Accident FIR Copy & Detailed Accident Report (DAR) — Incident [Date]\n\nTo [Station House Officer, Police Station],\n\nFollowing the road accident on [Date] at [Location] involving [Vehicle Reg No. / Unknown Vehicle], kindly provide a certified copy of the FIR, MLC, seizure/inspection report, and Detailed Accident Report (DAR) for filing the MACT claim.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: सड़क दुर्घटना FIR, MLC व DAR रिपोर्ट की प्रति देने का अनुरोध — घटना दिनांक [तारीख]\n\nसेवा में [थाना प्रभारी, पुलिस स्टेशन],\n\nदिनांक [तारीख] को [स्थान] पर हुई सड़क दुर्घटना (वाहन नं. [नंबर/अज्ञात]) के संबंध में MACT क्लेम दायर करने हेतु कृपया FIR, MLC और DAR रिपोर्ट की प्रमाणित प्रति उपलब्ध कराएं।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 180,
+    "time_limit_note": {
+      "en": "MV Act Sec 166(3) prescribes 6 months from the accident occurrence to file MACT claim.",
+      "hi": "मोटर वाहन अधिनियम धारा 166(3) के अनुसार 6 महीने में MACT क्लेम दायर करें।"
+    }
+  },
+  {
+    "id": "criminal-trespass-property-encroachment",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Illegal House Trespass, Breaking Lock, or Land Encroachment",
+      "hi": "ताला तोड़कर अवैध कब्जा या घर/जमीन में अनधिकृत प्रवेश (BNS 329)"
+    },
+    "situations": {
+      "en": [
+        "Someone broke the lock of my house while I was out of town and entered illegally",
+        "Neighbor encroached on my plot and built a wall or boundary",
+        "Goons entered my shop threatening my staff and refusing to leave",
+        "Relative illegally occupied my locked ancestral flat by breaking padlock",
+        "What is the new BNS section replacing IPC 441 and 448 house trespass",
+        "Someone refuses to leave my property after permission ended",
+        "Police say property trespass is a civil matter even though lock was broken",
+        "How to stop illegal encroachment and trespass on private land"
+      ],
+      "hi": [
+        "मेरे बाहर जाने पर किसी ने घर का ताला तोड़कर अवैध रूप से अंदर प्रवेश कर लिया",
+        "पड़ोसी ने मेरी जमीन पर अवैध कब्जा करके दीवार खड़ी कर दी है",
+        "कुछ लोग मेरी दुकान में घुसकर धमका रहे हैं और बाहर नहीं निकल रहे",
+        "kisi ne mere makaan ka tala tod kar kabza kar liya hai",
+        "IPC 441 aur 448 ki jagah naye kanoon BNS me house trespass ki dhara kya hai",
+        "ताला तोड़कर घुसने के बावजूद पुलिस इसे सिविल मामला बताकर FIR नहीं लिख रही",
+        "रिश्तेदार ने खाली पड़े फ्लैट का ताला तोड़कर सामान रख लिया है",
+        "zameen ya ghar me illegal trespass ki police complaint kaise karein"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023 & Specific Relief Act, 1963",
+      "section": "BNS Sec 329 & 332 (replaces IPC 441/447/448) + SRA Sec 6",
+      "passage": "Whoever enters into or upon property in the possession of another with intent to commit an offence or to intimidate, insult or annoy any person in possession of such property, or lawfully remains there with such intent, commits criminal trespass (BNS Sec 329); breaking in is house-breaking (Sec 330).",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "While pure title disputes go to Civil Court, breaking a lock, forcible entry, or intimidation on property in your settled possession is a cognizable criminal offence under BNS Sections 329/330/332 (replaces IPC 441/447/448). You can also file a summary suit for restoration of possession under Specific Relief Act Sec 6 within 6 months.",
+      "hi": "केवल मालिकाना हक का विवाद सिविल मामला होता है, लेकिन आपके कब्जे वाली संपत्ति का ताला तोड़ना या जबरन घुसना BNS धारा 329/330/332 (पहले IPC 441/448) के तहत संज्ञेय अपराध है। साथ ही 6 महीने के भीतर Specific Relief Act धारा 6 के तहत कब्जा वापसी का सिविल वाद भी दायर किया जा सकता है।"
+    },
+    "limits": {
+      "en": "Does not adjudicate underlying ownership/title disputes; civil injunction or Specific Relief Act suit is needed for title/possession decrees.",
+      "hi": "यह मालिकाना हक तय नहीं करता; स्थायी रोक या कब्जे के लिए सिविल न्यायालय का आदेश आवश्यक होता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 441, 447 & 448",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS Sections 329–332 replaced IPC Sections 441–448 from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNS धारा 329–332 ने IPC धारा 441–448 का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Sale deed, property tax/electricity bills, and photos proving prior settled possession",
+        "Photos/videos of broken lock, damaged gate, or unauthorized construction",
+        "CCTV footage and neighbor witness statements",
+        "Written complaint to SHO / SP and 112 call log"
+      ],
+      "hi": [
+        "रजिस्ट्री, बिजली बिल या टैक्स रसीद जो आपका पूर्व कब्जा साबित करे",
+        "टूटे हुए ताले, गेट या अवैध निर्माण की फोटो/वीडियो",
+        "CCTV फुटेज और पड़ोसियों के बयान",
+        "थाने/SP को दी गई शिकायत और 112 कॉल का रिकॉर्ड"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Call 112 immediately if forcible break-in is happening right now; film the broken lock safely.",
+        "File a written criminal complaint citing BNS Sec 329/330 (house-trespass / house-breaking), attaching prior possession proof.",
+        "Simultaneously approach a Civil Court for an urgent temporary injunction and/or Specific Relief Act Sec 6 suit (within 6 months of dispossession)."
+      ],
+      "hi": [
+        "यदि अभी ताला तोड़ा जा रहा है तो तुरंत 112 पर कॉल करें और सुरक्षित दूरी से वीडियो बनाएं।",
+        "पूर्व कब्जे के सबूतों के साथ BNS धारा 329/330 के तहत लिखित FIR दर्ज कराएं।",
+        "तत्काल रोक (Injunction) और 6 महीने के भीतर Specific Relief Act धारा 6 के तहत कब्जा वापसी का सिविल केस दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Police (112 / SHO / SP) & Civil Court (Injunction / SRA Sec 6)",
+        "helpline": "112 / 15100",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "पुलिस (112 / थाना प्रभारी / SP) व सिविल न्यायालय",
+        "helpline": "112 / 15100",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "criminal_money_or_threat"
+    ],
+    "notice_template": {
+      "en": "Subject: Criminal Complaint for House-Trespass & Breaking Lock under BNS Sec 329/330 — Property [Address]\n\nTo [Station House Officer, Police Station],\n\nI am in lawful settled possession of [Property Address]. On [Date], [Name/Unknown persons] broke the lock/illegally entered the premises and threatened me. Enclosed are my electricity bill/possession proof and photos of the broken lock. Kindly register an FIR under BNS Sec 329/330 and take preventive action.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: ताला तोड़कर अवैध प्रवेश (BNS धारा 329/330) की FIR दर्ज करने हेतु शिकायत — संपत्ति [पता]\n\nसेवा में [थाना प्रभारी, पुलिस स्टेशन],\n\nसंपत्ति [पता] मेरे वैध कब्जे में है। दिनांक [तारीख] को [नाम] ने ताला तोड़कर अवैध रूप से प्रवेश किया व धमकी दी। पूर्व कब्जे के सबूत व टूटे ताले की फोटो संलग्न हैं। कृपया BNS धारा 329/330 के तहत FIR दर्ज करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 180,
+    "time_limit_note": {
+      "en": "Summary suit for forcible dispossession under Specific Relief Act Section 6 must be filed within 6 months.",
+      "hi": "Specific Relief Act धारा 6 के तहत जबरन बेदखली के विरुद्ध 6 महीने में वाद दायर करना आवश्यक है।"
+    }
+  },
+  {
+    "id": "criminal-forged-document-property-fraud",
+    "category": "criminal",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Forged Signature, Fake Sale Deed, or Fabricated Document Fraud",
+      "hi": "फर्जी हस्ताक्षर, जाली रजिस्ट्री या नकली दस्तावेज बनाने की धोखाधड़ी (BNS 336/338)"
+    },
+    "situations": {
+      "en": [
+        "Someone forged my signature on a loan guarantee or rent agreement",
+        "Fraudster sold my ancestral land using a fake power of attorney or forged sale deed",
+        "Business partner fabricated fake invoices or forged cheque signatures",
+        "Someone created a fake Aadhaar/PAN or forged NOC in my name",
+        "What is the new BNS section replacing IPC 465, 467, and 468 forgery",
+        "Fake agreement to sell filed in court using my forged signature",
+        "Someone impersonated me at the sub-registrar office to register fake deed",
+        "Forged resignation letter created by employer to deny dues"
+      ],
+      "hi": [
+        "किसी ने लोन गारंटी या एग्रीमेंट पर मेरे नकली हस्ताक्षर (फर्जी साइन) कर दिए हैं",
+        "धोखेबाज ने जाली पावर ऑफ अटॉर्नी या नकली रजिस्ट्री बनाकर मेरी जमीन बेच दी",
+        "किसी ने मेरे नाम का फर्जी एनओसी या जाली दस्तावेज तैयार कर लिया है",
+        "kisi ne mere forged signature se fake agreement ya sale deed bana li hai",
+        "IPC 465, 467, 468 forgery ki jagah BNS me kaunsi dhara hai",
+        "सब-रजिस्ट्रार ऑफिस में किसी और को खड़ा करके नकली बैनामा करा लिया गया",
+        "कंपनी ने मेरा जाली इस्तीफा दिखाकर बकाया रोक लिया",
+        "fake document aur jaali sign ki complaint kahan aur kaise karein"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nyaya Sanhita (BNS), 2023 & Specific Relief Act, 1963",
+      "section": "BNS Sec 336, 338 & 340 (replaces IPC 465, 467, 468, 471)",
+      "passage": "Making any false document or electronic record with intent to cause damage or injury, or to support any claim or title, is forgery under BNS Section 336; forgery of a valuable security, will, or authority to transfer property is punishable up to imprisonment for life under BNS Section 338.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Forging signatures, sale deeds, wills, or electronic records is a serious criminal offence under BNS Sections 336/338/340 (replaces IPC 465/467/468/471). Report to Police/EOW for handwriting/thumbprint forensic comparison, and if it is a registered land deed, file a Civil Suit under Specific Relief Act Sec 31 for cancellation.",
+      "hi": "जाली हस्ताक्षर, रजिस्ट्री, वसीयत या इलेक्ट्रॉनिक दस्तावेज बनाना BNS धारा 336/338/340 (पहले IPC 465/467/468/471) के तहत गंभीर अपराध है। पुलिस/EOW में फॉरेंसिक जांच हेतु FIR दर्ज कराएं, और जाली रजिस्ट्री रद्द कराने के लिए सिविल न्यायालय में Specific Relief Act धारा 31 का वाद दायर करें।"
+    },
+    "limits": {
+      "en": "Criminal courts punish forgery, while only a Civil Court can cancel a registered sale deed under Specific Relief Act Section 31.",
+      "hi": "पंजीकृत जाली रजिस्ट्री को रद्द करने का अधिकार केवल सिविल न्यायालय (SRA धारा 31) के पास होता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Sections 465, 467, 468 & 471",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS Sections 336, 338, and 340 replaced IPC forgery provisions from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNS धारा 336, 338 व 340 ने IPC की जालसाजी धाराओं का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Copy of the suspected forged document / certified copy from Sub-Registrar office",
+        "Original genuine signature samples (bank specimen, passport, old registered deeds)",
+        "Alibi proof showing you were elsewhere on the execution date",
+        "Written objection submitted to the Sub-Registrar / Bank / Authority"
+      ],
+      "hi": [
+        "संदिग्ध जाली दस्तावेज या सब-रजिस्ट्रार ऑफिस से ली गई प्रमाणित प्रति",
+        "आपके असली हस्ताक्षरों के पुराने प्रमाण (बैंक, पासपोर्ट, पुरानी रजिस्ट्री)",
+        "दस्तावेज बनने की तारीख पर आपकी अन्यत्र उपस्थिति का प्रमाण",
+        "संबंधित सब-रजिस्ट्रार या बैंक को दी गई लिखित आपत्ति"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Obtain a certified copy of the forged deed/document and immediately alert the Sub-Registrar or bank in writing.",
+        "File a criminal complaint under BNS Sec 336/338/340 requesting forensic handwriting/biometric examination.",
+        "For forged property deeds, file a Civil Suit for declaration and cancellation of the void instrument under Specific Relief Act Sec 31."
+      ],
+      "hi": [
+        "जाली दस्तावेज की प्रमाणित प्रति निकालें और तुरंत सब-रजिस्ट्रार या बैंक को लिखित आपत्ति दें।",
+        "BNS धारा 336/338/340 के तहत FIR दर्ज कराकर हस्ताक्षर/अंगूठे की फॉरेंसिक जांच की मांग करें।",
+        "जाली जमीन रजिस्ट्री रद्द कराने हेतु सिविल कोर्ट में Specific Relief Act धारा 31 का मुकदमा दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Police / Economic Offences Wing (EOW) & Civil Court (SRA Sec 31)",
+        "helpline": "112 / 15100",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "पुलिस / आर्थिक अपराध शाखा (EOW) व सिविल न्यायालय (SRA धारा 31)",
+        "helpline": "112 / 15100",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "criminal_money_or_threat"
+    ],
+    "notice_template": {
+      "en": "Subject: Criminal Complaint for Forgery & Use of Fabricated Document under BNS Sec 336/338/340\n\nTo [Station House Officer / Sub-Registrar],\n\nIt has come to my notice that [Accused Name] has fabricated a forged [Document Name] dated [Date] bearing my forged signature to defraud me of [Property/Money]. I have never executed this document. Kindly register an FIR under BNS Sec 336/338/340, refer the signature for FSL verification, and halt any mutation/transfer.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: जाली हस्ताक्षर व फर्जी दस्तावेज बनाने (BNS धारा 336/338/340) की शिकायत\n\nसेवा में [थाना प्रभारी / सब-रजिस्ट्रार],\n\nमेरे संज्ञान में आया है कि [आरोपी का नाम] ने दिनांक [तारीख] को मेरे नकली हस्ताक्षर से एक जाली [दस्तावेज का नाम] तैयार किया है। मैंने ऐसा कोई दस्तावेज नहीं बनाया। कृपया BNS धारा 336/338/340 के तहत FIR दर्ज कर फॉरेंसिक जांच कराएं और कोई भी नामांतरण रोकें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 3.0,
+    "time_limit_note": {
+      "en": "Civil suit to cancel a forged instrument generally has a 3-year limitation from when facts first become known (Art. 59 Limitation Act).",
+      "hi": "जाली दस्तावेज रद्द कराने का सिविल वाद जानकारी होने के 3 वर्षों के भीतर दायर किया जाना चाहिए।"
+    }
+  }
+]

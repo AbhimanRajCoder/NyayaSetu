@@ -1,0 +1,975 @@
+[
+  {
+    "id": "cheque-bounce-notice",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Cheque Bounced: Mandatory 30-Day Statutory Demand Notice",
+      "hi": "चेक बाउंस होना: 30 दिनों के भीतर अनिवार्य कानूनी नोटिस"
+    },
+    "situations": {
+      "en": [
+        "A cheque given to me bounced due to insufficient funds in the drawer's account",
+        "Bank returned cheque unpaid with stop payment or account closed memo",
+        "How many days do I have to send a legal notice after a cheque bounces",
+        "Buyer gave post-dated cheque that bounced yesterday",
+        "What should I do first when a cheque is dishonoured by the bank",
+        "Person refuses to pay after his cheque bounced at the bank",
+        "Does cheque bounce notice apply if account was closed or signature mismatched",
+        "What is Section 138 cheque bounce notice timeline"
+      ],
+      "hi": [
+        "मुझे दिया गया चेक खाते में पैसे कम होने (Insufficient Funds) से बाउंस हो गया",
+        "पेमेंट रोकने (Stop Payment) या खाता बंद होने से चेक वापस आ गया",
+        "चेक बाउंस होने के कितने दिन के अंदर कानूनी नोटिस भेजना जरूरी होता है",
+        "cheque bounce ho gaya hai ab sabse pehle kya karna chahiye",
+        "party ka diya cheque insufficient funds se return ho gaya",
+        "check bounce hone par kitne din me notice bhejna hota hai",
+        "section 138 cheque dishonour ka process kya hai",
+        "stop payment lagakar cheque bounce karwa diya"
+      ]
+    },
+    "source": {
+      "act": "Negotiable Instruments Act, 1881",
+      "section": "Section 138",
+      "passage": "Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account for the discharge, in whole or in part, of any debt or other liability, is returned by the bank unpaid, either because of the amount of money standing to the credit of that account is insufficient to honour the cheque or that it exceeds the amount arranged to be paid from that account, the payee must make a demand for the payment of the said amount by giving a notice in writing to the drawer within thirty days of the receipt of information by him from the bank regarding the return of the cheque as unpaid.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Under Section 138 of the Negotiable Instruments Act, 1881, you MUST send a written demand notice (via Registered Post AD / Speed Post / Advocate) to the cheque issuer within 30 days of receiving the bank's Cheque Return Memo. Missing this 30-day notice window can bar a Section 138 criminal complaint.",
+      "hi": "परक्राम्य लिखत अधिनियम, 1881 की धारा 138 के तहत, बैंक से 'चेक रिटर्न मेमो' मिलने के 30 दिनों के भीतर चेक देने वाले को लिखित मांग नोटिस भेजना अनिवार्य है। 30 दिन की सीमा चूकने पर धारा 138 का केस नहीं चल पाएगा।"
+    },
+    "limits": {
+      "en": "Section 138 applies only when the cheque was given toward a legally enforceable debt or liability (not merely as a blank gift), and was presented within its 3-month validity period.",
+      "hi": "धारा 138 तभी लागू होती है जब चेक किसी वैध देनदारी/कर्ज को चुकाने के लिए दिया गया हो और 3 महीने की वैधता के भीतर बैंक में लगाया गया हो।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "1989-04-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Original dishonoured cheque and bank's stamped Cheque Return Memo",
+        "Copy of written 30-day demand notice and Speed Post / Registered AD dispatch & delivery receipt",
+        "Underlying invoice, loan proof, or agreement showing the debt"
+      ],
+      "hi": [
+        "मूल बाउंस चेक और बैंक की मुहर लगा हुआ चेक रिटर्न मेमो",
+        "30 दिन के भीतर भेजे गए लिखित नोटिस की प्रति व स्पीड पोस्ट रसीद",
+        "लेन-देन साबित करने वाला बिल, रसीद या समझौता"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Preserve the original bounced cheque and bank Return Memo with its date.",
+        "Send a formal written demand notice within 30 days of the Return Memo giving the drawer 15 days to pay.",
+        "Send via Speed Post / Registered Post AD and keep tracking delivery proof."
+      ],
+      "hi": [
+        "मूल चेक और बैंक के तारीख वाले रिटर्न मेमो को सुरक्षित रखें।",
+        "रिटर्न मेमो की तारीख से 30 दिनों के भीतर 15 दिन की भुगतान मोहलत देते हुए लिखित नोटिस भेजें।",
+        "नोटिस स्पीड पोस्ट / रजिस्टर्ड डाक से भेजें और डिलीवरी रसीद संभालें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Advocate / District Legal Services Authority (DLSA) for Sec 138 Notice",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "अधिवक्ता / जिला विधिक सेवा प्राधिकरण (DLSA)",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "time_limit_days": 30,
+    "time_limit_note": {
+      "en": "Send written demand notice within 30 days of receiving the Cheque Return Memo.",
+      "hi": "चेक रिटर्न मेमो मिलने के 30 दिनों के भीतर लिखित मांग नोटिस भेजना अनिवार्य है।"
+    },
+    "clarify_chips": [
+      "cheque_stage_notice_or_court"
+    ],
+    "notice_template": {
+      "en": "Subject: Statutory Demand Notice under Section 138, Negotiable Instruments Act, 1881\n\nTo [Drawer Name & Address],\n\nCheque No. [Cheque Number] dated [Cheque Date] for INR [Amount] drawn on [Bank Name], issued by you towards [Reason/Debt], was returned unpaid by the bank vide Return Memo dated [Return Memo Date] for the reason '[Reason on Memo]'.\n\nUnder Section 138 of the NI Act, 1881, you are hereby called upon to pay INR [Amount] within 15 days of receipt of this notice, failing which I shall initiate criminal proceedings under Section 138 before the competent Magistrate.\n\nSincerely,\n[Your Name]\n[Date]",
+      "hi": "विषय: परक्राम्य लिखत अधिनियम, 1881 की धारा 138 के अंतर्गत वैधानिक मांग नोटिस\n\nसेवा में [चेक जारीकर्ता का नाम व पता],\n\nआपके द्वारा [कारण/देनदारी] के भुगतान हेतु दिया गया चेक संख्या [चेक नंबर], दिनांक [चेक की तारीख], राशि रुपये [राशि], बैंक द्वारा रिटर्न मेमो दिनांक [मेमो की तारीख] को '[बाउंस का कारण]' के कारण अस्वीकृत कर दिया गया है।\n\nधारा 138 के अंतर्गत आपको सूचित किया जाता है कि इस नोटिस की प्राप्ति के 15 दिनों के भीतर रुपये [राशि] का भुगतान करें, अन्यथा सक्षम न्यायालय में धारा 138 के तहत कार्यवाही की जाएगी।\n\nभवदीय,\n[आपका नाम]"
+    }
+  },
+  {
+    "id": "cheque-bounce-court-filing",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Cheque Bounce Court Case After 15-Day Notice Window Expires",
+      "hi": "नोटिस के 15 दिन बाद भी भुगतान न मिलने पर चेक बाउंस कोर्ट केस"
+    },
+    "situations": {
+      "en": [
+        "I sent a cheque bounce legal notice and 15 days passed with no payment",
+        "Where do I file a Section 138 cheque bounce case in court",
+        "What is the time limit to file cheque bounce complaint after notice",
+        "Person received my cheque bounce notice and still refuses to pay",
+        "Which city court has jurisdiction for a cheque bounce case",
+        "Can the court order interim compensation during a cheque bounce trial",
+        "What punishment can the court award in a Section 138 case",
+        "Missed filing cheque bounce case within 1 month of notice expiry"
+      ],
+      "hi": [
+        "चेक बाउंस का कानूनी नोटिस भेजे 15 दिन बीत गए लेकिन अभी तक पैसे नहीं मिले",
+        "नोटिस की मियाद खत्म होने के बाद कितने दिन में कोर्ट में केस दर्ज करना होता है",
+        "चेक बाउंस का केस किस शहर की अदालत में दायर किया जाता है",
+        "notice ke 15 din baad bhi payment nahi aaya ab court case kaise kare",
+        "section 138 complaint file karne ki last date kya hoti hai",
+        "cheque bounce case kis court me chalta hai",
+        "kya cheque bounce me double fine aur jail ho sakti hai",
+        "15 days notice period khatam hone ke baad kya step le"
+      ]
+    },
+    "source": {
+      "act": "Negotiable Instruments Act, 1881",
+      "section": "Sections 138, 142 & 143A",
+      "passage": "If the drawer fails to make the payment of the said amount of money to the payee within fifteen days of the receipt of the said notice, a complaint must be made within one month of the date on which the cause of action arises under clause (c) of the proviso to section 138, before a Metropolitan Magistrate or Judicial Magistrate of the first class within whose local jurisdiction the branch of the bank where the payee maintains the account is situated.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Once the drawer receives your notice and 15 days expire without payment, you have exactly 1 month (30 days) to file a Section 138 complaint before the Judicial Magistrate where YOUR bank branch (in which you deposited the cheque) is located. The court can impose up to double the cheque amount as fine and up to 2 years imprisonment, plus up to 20% interim compensation (Sec 143A).",
+      "hi": "नोटिस मिलने के 15 दिन तक भुगतान न होने पर, आपको अगले 1 महीने के भीतर उस न्यायिक मजिस्ट्रेट की अदालत में केस दायर करना होता है जहां आपके बैंक की शाखा (जिसमें चेक लगाया गया) स्थित है। अदालत चेक राशि के दोगुने तक जुर्माना, 2 साल तक की सजा और धारा 143A के तहत 20% तक अंतरिम मुआवजा दिला सकती है।"
+    },
+    "limits": {
+      "en": "Strict timelines apply at every step (30 days notice -> 15 days wait -> 1 month to file). Delay beyond 1 month requires a condonation application showing sufficient cause.",
+      "hi": "हर चरण की समयसीमा बहुत सख्त है (30 दिन नोटिस -> 15 दिन प्रतीक्षा -> 1 माह में केस)। 1 माह से अधिक देरी होने पर अदालत में देरी माफी का आवेदन देना होता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2015-06-15",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Original dishonoured cheque and bank Return Memo",
+        "Copy of demand notice and postal delivery proof / unclaimed endorsement",
+        "Copy of bank passbook/statement showing payee's branch jurisdiction"
+      ],
+      "hi": [
+        "मूल बाउंस चेक और बैंक रिटर्न मेमो",
+        "कानूनी नोटिस की प्रति और डाक डिलीवरी/ट्रैकिंग प्रमाण",
+        "अपने बैंक खाते की पासबुक/स्टेटमेंट जिससे शाखा का क्षेत्राधिकार दिखे"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Count 15 days from the date of delivery (or refusal) of the statutory notice.",
+        "File the Section 138 complaint with evidence affidavit before the Judicial Magistrate (your bank branch's jurisdiction) within 1 month thereafter.",
+        "Request 20% interim compensation under Section 143A if the drawer pleads not guilty."
+      ],
+      "hi": [
+        "नोटिस डिलीवर होने (या लेने से इनकार होने) की तारीख से 15 दिन गिनें।",
+        "15 दिन पूरे होने के 1 महीने के भीतर अपनी बैंक शाखा के क्षेत्राधिकार वाले मजिस्ट्रेट कोर्ट में शिकायत दर्ज करें।",
+        "ट्रायल के दौरान धारा 143A के तहत 20% अंतरिम मुआवजे की मांग भी की जा सकती है।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Judicial Magistrate First Class (Payee's Bank Branch Jurisdiction) / DLSA",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "प्रथम श्रेणी न्यायिक मजिस्ट्रेट (आपकी बैंक शाखा का क्षेत्र) / DLSA",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "time_limit_days": 30,
+    "time_limit_note": {
+      "en": "File court complaint within 1 month after the 15-day notice cure period expires.",
+      "hi": "15 दिन की नोटिस अवधि समाप्त होने के 1 माह के भीतर कोर्ट में शिकायत दर्ज करें।"
+    },
+    "clarify_chips": [
+      "cheque_stage_notice_or_court"
+    ]
+  },
+  {
+    "id": "money-friendly-loan-recovery",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Recovering Personal Loan Given to Friend or Relative (No Cheque)",
+      "hi": "दोस्त या परिचित को उधार दिए पैसे वापस पाना (बिना चेक के)"
+    },
+    "situations": {
+      "en": [
+        "I lent Rs 80000 to my friend via UPI and now he refuses to return it",
+        "Relative borrowed money on WhatsApp promise and stopped picking my calls",
+        "How do I recover a personal friendly loan without a formal stamped agreement",
+        "Person signed a promissory note or IOU and is not repaying",
+        "I have bank transfer proof and WhatsApp chats admitting the loan",
+        "Friend keeps delaying repayment of money I lent 1 year ago",
+        "Can WhatsApp chats and UPI statement serve as proof for money recovery",
+        "What is the time limit to file a civil money recovery suit in India"
+      ],
+      "hi": [
+        "मैंने अपने दोस्त को यूपीआई से 50000 रुपये उधार दिए थे अब वह वापस नहीं कर रहा",
+        "रिश्तेदार ने व्हाट्सएप पर वादा करके पैसे उधार लिए और अब फोन नहीं उठा रहा",
+        "बिना स्टांप पेपर के केवल बैंक ट्रांसफर और चैट के आधार पर उधार पैसा कैसे वापस पाएं",
+        "dost ko upi se paise udhar diye the ab wapas nahi de raha",
+        "udhar diya paisa wapas lene ka kanooni tarika kya hai",
+        "kya whatsapp chat aur bank statement se recovery suit chal sakta hai",
+        "personal loan recovery karne ki time limit kitni hoti hai",
+        "promissory note par diya udhar wapas nahi mil raha"
+      ]
+    },
+    "source": {
+      "act": "Indian Contract Act, 1872 & Limitation Act, 1963",
+      "section": "Contract Act Sec 73; Limitation Act Art 19",
+      "passage": "When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken the contract, compensation for any loss or damage caused to him thereby. A suit for money payable for money lent may be instituted within three years from the date when the loan is made (or promised repayment date).",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Even without a formal agreement, bank/UPI transfer records combined with WhatsApp chats or SMS admitting the loan are admissible electronic evidence (under Bharatiya Sakshya Adhiniyam Sec 63). You can send a legal demand notice and file a Civil Money Recovery Suit (or Summary Suit under Order XXXVII CPC if there is a written IOU/promissory note) within 3 years.",
+      "hi": "औपचारिक एग्रीमेंट न होने पर भी बैंक/यूपीआई ट्रांजैक्शन और कर्ज स्वीकार करने वाली व्हाट्सएप चैट सबूत के रूप में मान्य हैं। आप कानूनी नोटिस भेजकर 3 वर्ष के भीतर दीवानी वसूली वाद (Money Recovery Suit) या लिखित दस्तावेज होने पर समरी सूट दायर कर सकते हैं।"
+    },
+    "limits": {
+      "en": "A purely unpaid friendly loan is a civil matter, not a police/criminal case, unless clear dishonest cheating from day one or a bounced cheque is involved.",
+      "hi": "सामान्य उधार न लौटाना एक दीवानी (Civil) मामला है; पुलिस इसमें एफआईआर तब तक नहीं लिखती जब तक शुरुआत से धोखाधड़ी (BNS 318) या चेक बाउंस न हो।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Indian Evidence Act, 1872 (Section 65B -> BSA Section 63 for digital chats)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Electronic records like WhatsApp chats and UPI statements are now governed by Section 63 of the Bharatiya Sakshya Adhiniyam (BSA), 2023.",
+        "hi": "व्हाट्सएप चैट व यूपीआई स्टेटमेंट जैसे डिजिटल सबूत अब भारतीय साक्ष्य अधिनियम (BSA) 2023 की धारा 63 के तहत मान्य हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Bank statement / UPI transaction UTR showing transfer to the borrower's account",
+        "Exported WhatsApp chats, SMS, or emails where borrower admits the loan",
+        "Written promissory note / IOU / witness details if available"
+      ],
+      "hi": [
+        "बैंक स्टेटमेंट या यूपीआई ट्रांजैक्शन UTR जिसमें उधारकर्ता के खाते में पैसे जाना दिखे",
+        "व्हाट्सएप चैट या ईमेल जिसमें उसने उधार स्वीकार किया हो",
+        "प्रॉमिसरी नोट, लिखित पर्ची या गवाह का विवरण (यदि हो)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Export chats with timestamps and download certified bank statements.",
+        "Send a formal written demand notice by Speed Post giving 15 days to repay.",
+        "If unpaid, try pre-litigation mediation / Lok Adalat (via DLSA 15100) or file a Civil Recovery Suit within 3 years."
+      ],
+      "hi": [
+        "तारीख सहित व्हाट्सएप चैट एक्सपोर्ट करें और बैंक स्टेटमेंट डाउनलोड करें।",
+        "स्पीड पोस्ट से 15 दिन का समय देते हुए लिखित मांग नोटिस भेजें।",
+        "पैसा न मिलने पर लोक अदालत (DLSA 15100) में मध्यस्थता या 3 वर्ष के भीतर सिविल रिकवरी सूट दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Civil Court / District Legal Services Authority (Lok Adalat)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "सिविल कोर्ट / जिला विधिक सेवा प्राधिकरण (लोक अदालत)",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "cheque_stage_notice_or_court"
+    ]
+  },
+  {
+    "id": "money-freelance-invoice-unpaid",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Client Refuses to Pay Freelance, Contractor, or Vendor Invoice",
+      "hi": "क्लाइंट या कंपनी द्वारा फ्रीलांसर/वेंडर का बकाया बिल न चुकाना"
+    },
+    "situations": {
+      "en": [
+        "Client approved my freelance design work and refuses to pay the final invoice",
+        "Company stopped responding after I delivered software project as a contractor",
+        "Small business vendor invoice pending for 90 days despite written agreement",
+        "How can an MSME or Udyam registered freelancer recover delayed payment",
+        "Agency deducted 50 percent from agreed invoice arbitrarily after delivery",
+        "What is the 45 day payment rule under MSME Samadhaan",
+        "Client refuses to clear vendor dues after accepting all deliverables",
+        "Freelancer unpaid invoice recovery options in India"
+      ],
+      "hi": [
+        "क्लाइंट ने पूरा काम लेने के बाद भी मेरा फ्रीलांस इनवॉइस का पैसा रोक लिया है",
+        "प्रोजेक्ट डिलीवर करने के बाद कंपनी वेंडर का पेमेंट नहीं कर रही",
+        "एमएसएमई (Udyam) रजिस्टर्ड छोटे व्यापारी का बिल 90 दिन से अटका हुआ है",
+        "freelance work karne ke baad client invoice pay nahi kar raha",
+        "vendor payment 3 mahine se pending hai kaise recover kare",
+        "msme samadhaan portal par unpaid bill ki complaint kaise kare",
+        "contract work poora karne ke baad company paisa nahi de rahi",
+        "client ne delivery lene ke baad payment block kar diya"
+      ]
+    },
+    "source": {
+      "act": "Indian Contract Act, 1872 & MSMED Act, 2006",
+      "section": "Contract Act Sec 73; MSMED Act Sec 15 & 16",
+      "passage": "Where any supplier supplies any goods or renders any services to any buyer, the buyer shall make payment therefor on or before the date agreed upon, and in no case shall the period agreed upon exceed forty-five days from the date of acceptance. On failure to pay, the buyer shall be liable to pay compound interest at three times of the bank rate notified by the Reserve Bank.",
+      "url": "https://samadhaan.msme.gov.in/"
+    },
+    "plain": {
+      "en": "If you delivered agreed work under a contract/email scope, non-payment is a breach of contract recoverable with interest. Additionally, if you hold an Udyam (MSME) registration as a micro/small freelancer or vendor, the MSMED Act mandates payment within 45 days and lets you file online on MSME Samadhaan with compound interest (3x RBI bank rate).",
+      "hi": "तय काम पूरा करने के बाद बिल का भुगतान न करना अनुबंध भंग (Breach of Contract) है। यदि आप एक सूक्ष्म या लघु उद्यम/फ्रीलांसर के रूप में 'उद्यम' (Udyam/MSME) पंजीकृत हैं, तो MSMED एक्ट के तहत खरीदार को 45 दिन में भुगतान करना अनिवार्य है और देरी पर आप MSME Samadhaan पोर्टल पर तिगुनी बैंक ब्याज दर के साथ दावा कर सकते हैं।"
+    },
+    "limits": {
+      "en": "MSME Samadhaan applies only to suppliers registered on Udyam *before* the date of supply/contract. Unregistered freelancers/contractors recover via legal notice and Civil/Commercial Court (within 3 years).",
+      "hi": "MSME समाधान पोर्टल का लाभ केवल उन वेंडरों को मिलता है जिनका उद्यम पंजीकरण काम/अनुबंध से पहले हो चुका हो; अन्य लोग सिविल कोर्ट व कानूनी नोटिस से वसूली कर सकते हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2006-10-02",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Contract, Purchase Order (PO), or scope-of-work approval emails",
+        "Raised tax/commercial invoice and proof of delivery/acceptance",
+        "Udyam Registration Certificate (if claiming under MSME Samadhaan)"
+      ],
+      "hi": [
+        "अनुबंध, परचेज ऑर्डर (PO) या काम की मंजूरी वाले ईमेल",
+        "जारी किया गया बिल (Invoice) और काम डिलीवरी/स्वीकृति का प्रमाण",
+        "उद्यम (Udyam) पंजीकरण प्रमाणपत्र (यदि MSME समाधान में दावा करना हो)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a formal payment reminder + legal demand notice citing invoice number, PO, and delivery proof.",
+        "If Udyam-registered prior to the contract, file an application on samadhaan.msme.gov.in.",
+        "Otherwise file a Summary Suit (Order 37 CPC) or Civil Recovery Suit within 3 years."
+      ],
+      "hi": [
+        "इनवॉइस नंबर और डिलीवरी सबूत के साथ औपचारिक मांग नोटिस भेजें।",
+        "यदि आप अनुबंध से पहले Udyam पंजीकृत थे, तो samadhaan.msme.gov.in पर आवेदन करें।",
+        "अन्यथा 3 वर्ष के भीतर सिविल रिकवरी या समरी सूट (Order 37 CPC) दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "MSME Facilitation Council (Samadhaan) / Civil or Commercial Court",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://samadhaan.msme.gov.in/"
+      },
+      "hi": {
+        "authority": "MSME समाधान काउंसिल / सिविल या कमर्शियल कोर्ट",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://samadhaan.msme.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "cheque_stage_notice_or_court"
+    ]
+  },
+  {
+    "id": "money-security-deposit-non-mh",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Advance Booking Token or Security Deposit Withheld (General Contract)",
+      "hi": "एडवांस बुकिंग टोकन या सिक्योरिटी डिपॉजिट वापस न करना (सामान्य अनुबंध)"
+    },
+    "situations": {
+      "en": [
+        "Landlord in Delhi or Bengaluru is not returning my rental security deposit",
+        "Event hall owner refused to refund my security deposit after event ended cleanly",
+        "PG hostel warden refuses to return caution money deposit after I vacated",
+        "Dealer kept my vehicle booking token money even after I cancelled per terms",
+        "Co-working space refuses to refund security deposit after notice period",
+        "Tenant vacated flat in good condition but owner cut arbitrary painting charges",
+        "Hostel security deposit stuck for 3 months after leaving",
+        "How to send a legal notice to recover withheld rental deposit in India"
+      ],
+      "hi": [
+        "मकान मालिक ने घर खाली करने के बाद भी मेरा सिक्योरिटी डिपॉजिट वापस नहीं किया",
+        "पीजी या हॉस्टल छोड़ने के बाद भी वार्डन सिक्योरिटी मनी नहीं लौटा रहा",
+        "हॉल या दुकान का एडवांस डिपॉजिट बिना किसी नुकसान के रोक लिया गया है",
+        "pg ya hostel chhodne ke baad security deposit wapas nahi mil raha",
+        "delhi ya bangalore me landlord security deposit nahi de raha",
+        "flat khali karne ke baad bina wajah poora deposit kaat liya",
+        "booking token money cancel karne ke baad wapas nahi kar rahe",
+        "security deposit wapas lene ke liye legal notice kaise bheje"
+      ]
+    },
+    "source": {
+      "act": "Indian Contract Act, 1872",
+      "section": "Sections 73 & 74",
+      "passage": "When a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss or damage which naturally arose from such breach. Where a sum is named in the contract as payable in case of breach or forfeiture, the party complaining of the breach is entitled to receive reasonable compensation not exceeding the amount so named, and cannot retain unearned security deposits without actual proven loss.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Across India, a refundable security deposit or advance is governed primarily by your written agreement and the Indian Contract Act, 1872 (plus state Rent/Tenancy laws where applicable). A landlord, hostel, or service provider cannot forfeit your entire deposit arbitrarily without proving actual itemized damages beyond normal wear and tear.",
+      "hi": "पूरे भारत में रिफंडेबल सिक्योरिटी डिपॉजिट मुख्य रूप से आपके लिखित समझौते और भारतीय अनुबंध अधिनियम, 1872 (तथा राज्य किराया कानून) से तय होता है। सामान्य टूट-फूट के अलावा वास्तविक नुकसान साबित किए बिना पूरा डिपॉजिट मनमाने ढंग से नहीं रोका जा सकता।"
+    },
+    "limits": {
+      "en": "State Rent Control / Tenancy Acts differ by state (for Maharashtra-specific Rent Control rules, select Maharashtra as your state). Always verify deduction clauses in your signed agreement.",
+      "hi": "किराया कानून हर राज्य में अलग हैं (महाराष्ट्र के विशेष किराया नियमों के लिए अपना राज्य महाराष्ट्र चुनें)। अपने लिखित एग्रीमेंट की कटौती शर्तें जरूर पढ़ें।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "1872-09-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Signed rent/hostel/booking agreement and deposit payment receipt",
+        "Date-stamped walkthrough video/photos taken when handing over keys",
+        "Key handover acknowledgment and written refund demand messages"
+      ],
+      "hi": [
+        "हस्ताक्षरित एग्रीमेंट और डिपॉजिट भुगतान की रसीद",
+        "चाबी सौंपते समय की तारीख वाली फोटो या वीडियो (कमरे की हालत दिखाते हुए)",
+        "चाबी हैंडओवर रसीद और रिफंड मांगने के संदेश"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a polite itemized message attaching handover photos and demanding deposit refund within 7–15 days.",
+        "If ignored or arbitrarily deducted, send a formal legal notice via Speed Post.",
+        "If unresolved, pursue Lok Adalat mediation (DLSA 15100), Consumer Commission (for hostels/PG/commercial services), or Small Causes / Civil Court within 3 years."
+      ],
+      "hi": [
+        "चाबी सौंपते समय की फोटो संलग्न कर 7-15 दिन में डिपॉजिट वापसी के लिए लिखित मांग भेजें।",
+        "जवाब न मिलने पर स्पीड पोस्ट से औपचारिक कानूनी नोटिस भेजें।",
+        "समाधान न होने पर लोक अदालत (15100), उपभोक्ता आयोग (हॉस्टल/पीजी हेतु) या सिविल/लघु वाद न्यायालय जाएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Lok Adalat (DLSA) / Civil or Small Causes Court / NCH 1915 (for PG/Hostels)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "लोक अदालत (DLSA) / सिविल या लघु वाद कोर्ट / NCH 1915 (पीजी हेतु)",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "cheque_stage_notice_or_court"
+    ]
+  },
+  {
+    "id": "money-illegal-loan-recovery-agents",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Bank or NBFC Loan Recovery Agent Harassment, Abuse, or Odd-Hour Calls",
+      "hi": "बैंक या एनबीएफसी रिकवरी एजेंट द्वारा गाली-गलौज, धमकी या रात में कॉल करना"
+    },
+    "situations": {
+      "en": [
+        "Credit card recovery agents are abusing me and calling my relatives",
+        "NBFC recovery agent came to my office and threatened me in front of staff",
+        "Recovery agents calling at 11 PM at night and early morning at 6 AM",
+        "Loan recovery agent threatening to seize my property without any court order",
+        "Bank recovery agent called my neighbours and boss to shame me for missed EMI",
+        "What are RBI rules on loan recovery agent calling hours and behaviour",
+        "Can a recovery agent enter my house forcefully if I missed two EMIs",
+        "Where to complain against abusive bank loan collection agents"
+      ],
+      "hi": [
+        "क्रेडिट कार्ड या लोन रिकवरी एजेंट गाली दे रहे हैं और रिश्तेदारों को फोन कर रहे हैं",
+        "रिकवरी एजेंट मेरे ऑफिस आकर सबके सामने बेइज्जती और धमकी दे रहे हैं",
+        "लोन एजेंट रात 11 बजे और सुबह 6 बजे फोन करके परेशान कर रहे हैं",
+        "recovery agent ghar aakar dhamki de raha hai aur gaali de raha hai",
+        "emi miss hone par agent mere doston aur office me call kar raha hai",
+        "loan recovery agent ke khilaf rbi me complaint kaise kare",
+        "kya recovery agent raat ko call kar sakte hain",
+        "bina court order ke recovery wale saman utha sakte hain kya"
+      ]
+    },
+    "source": {
+      "act": "RBI Circular on Outsourcing of Financial Services / Fair Practices Code & BNS, 2023",
+      "section": "RBI Recovery Agent Guidelines & BNS Sec 351",
+      "passage": "Regulated Entities and their recovery agents shall not resort to intimidation or harassment of any kind, either verbal or physical, against any person in their debt collection efforts, including acts intended to humiliate publicly or intrude upon the privacy of the debtors' family members, referees and friends, sending inappropriate messages, or calling before 8:00 a.m. and after 7:00 p.m.",
+      "url": "https://cms.rbi.org.in/"
+    },
+    "plain": {
+      "en": "Even if you missed EMIs, RBI guidelines strictly forbid regulated banks/NBFCs and their recovery agents from calling before 8:00 AM or after 7:00 PM, abusing, threatening, contacting your relatives/office to humiliate you, or seizing property without due process. Criminal threats also attract BNS Section 351.",
+      "hi": "ईएमआई चूकने पर भी आरबीआई के नियम बैंकों/एनबीएफसी और उनके रिकवरी एजेंटों को सुबह 8 बजे से पहले या रात 7 बजे के बाद कॉल करने, गाली देने, धमकी देने, या रिश्तेदारों/ऑफिस में बदनाम करने से सख्त मना करते हैं। धमकी देने पर BNS धारा 351 के तहत पुलिस केस भी हो सकता है।"
+    },
+    "limits": {
+      "en": "RBI rules stop unlawful harassment, not the underlying repayment obligation itself. For genuine hardship, request formal restructuring/moratorium from the bank in writing.",
+      "hi": "आरबीआई नियम अवैध उत्पीड़न रोकते हैं, लेकिन मूल कर्ज की जिम्मेदारी समाप्त नहीं करते। आर्थिक कठिनाई होने पर बैंक से लिखित में रीस्ट्रक्चरिंग का अनुरोध करें।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": "2022-08-12",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Call logs showing calls before 8 AM or after 7 PM",
+        "Call recordings, abusive WhatsApp messages, or CCTV footage of agents",
+        "Agent's name, ID card photo (mandatory to carry), and bank authorization letter"
+      ],
+      "hi": [
+        "सुबह 8 बजे से पहले या रात 7 बजे के बाद आई कॉल्स का कॉल लॉग",
+        "कॉल रिकॉर्डिंग, गाली-गलौज वाले मैसेज या घर/ऑफिस का सीसीटीवी",
+        "एजेंट का नाम, आईडी कार्ड व बैंक का ऑथराइजेशन लेटर (यदि दिखाया हो)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Ask the visiting agent for their ID card and bank authorization letter; record interactions peacefully.",
+        "File a written complaint with the Bank/NBFC's Nodal Grievance Officer citing RBI's August 2022 Recovery Guidelines.",
+        "Escalate to RBI Ombudsman (cms.rbi.org.in / 14448) if unresolved, and file a police complaint (112 / BNS 351) for physical threats or trespass."
+      ],
+      "hi": [
+        "आने वाले एजेंट से आईडी कार्ड और बैंक का ऑथराइजेशन लेटर मांगें तथा बातचीत रिकॉर्ड करें।",
+        "बैंक/एनबीएफसी के नोडल अधिकारी को आरबीआई की रिकवरी गाइडलाइन का हवाला देकर लिखित शिकायत करें।",
+        "कार्रवाई न होने पर आरबीआई लोकपाल (cms.rbi.org.in / 14448) और धमकी/जबरन घुसने पर पुलिस (112 / BNS 351) में रिपोर्ट करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Bank Nodal Officer -> RBI Integrated Ombudsman / Local Police",
+        "helpline": "14448 (RBI) / 112 (Emergency Threats)",
+        "url": "https://cms.rbi.org.in/"
+      },
+      "hi": {
+        "authority": "बैंक नोडल अधिकारी -> आरबीआई लोकपाल / स्थानीय पुलिस",
+        "helpline": "14448 (आरबीआई) / 112 (धमकी पर पुलिस)",
+        "url": "https://cms.rbi.org.in/"
+      }
+    },
+    "clarify_chips": [
+      "cheque_stage_notice_or_court"
+    ]
+  },
+  {
+    "id": "cheque-stop-payment-account-closed",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Cheque Dishonoured Due to 'Stop Payment' or 'Account Closed'",
+      "hi": "'स्टॉप पेमेंट' या 'खाता बंद' होने के कारण चेक बाउंस होने पर धारा 138 कार्रवाई"
+    },
+    "situations": {
+      "en": [
+        "Person gave me a cheque and then instructed bank to 'Stop Payment' to avoid paying",
+        "Cheque bounced with return memo reason 'Account Closed' or 'Signature Differs'",
+        "Does NI Act Section 138 still apply if drawer did stop payment instead of insufficient funds",
+        "Drawer deliberately closed bank account after handing over post-dated cheque",
+        "Bank returned cheque saying 'Refer to Drawer' or 'Payment Stopped by Drawer'",
+        "Can I send a 30-day Section 138 notice for a stop-payment cheque bounce",
+        "Cheque returned for signature mismatch by debtor deliberately",
+        "Friend blocked cheque payment after receiving goods from me"
+      ],
+      "hi": [
+        "सामने वाले ने चेक देने के बाद जानबूझकर बैंक में 'Stop Payment' करा दिया",
+        "चेक बाउंस मेमो पर 'Account Closed' या 'Signature Differs' लिखकर चेक वापस आ गया",
+        "क्या स्टॉप पेमेंट या खाता बंद होने पर भी NI Act धारा 138 का केस बनता है",
+        "cheque bounce memo par payment stopped by drawer / account closed likha hai",
+        "kya stop payment cheque par 138 ka notice bhej sakte hain",
+        "देनदार ने पोस्ट-डेटेड चेक देने के बाद बैंक खाता ही बंद करवा दिया",
+        "जानबूझकर गलत साइन करके चेक बाउंस कराया गया है",
+        "goods dene ke baad buyer ne cheque stop payment karwa diya"
+      ]
+    },
+    "source": {
+      "act": "Negotiable Instruments Act, 1881",
+      "section": "Section 138 (SC settled interpretation)",
+      "passage": "The Supreme Court (Modi Cements / Laxmi Dyechem) has settled that dishonour of a cheque on account of 'stop payment' instructions, 'account closed', or 'signature mismatch' attracts Section 138 of the Negotiable Instruments Act, 1881 equally, unless the drawer proves sufficient funds and non-liability.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "'Stop Payment', 'Account Closed', and 'Signature Differs' do NOT save the issuer from Section 138 prosecution. You must still send a written demand notice within 30 days of receiving the bank return memo, give 15 days to pay, and file in Magistrate Court within 1 month thereafter.",
+      "hi": "'Stop Payment', 'Account Closed' या 'Signature Differs' लिखवाने से चेक देने वाला धारा 138 से बच नहीं सकता। सुप्रीम कोर्ट के अनुसार इन सभी मामलों में भी 30 दिनों के भीतर लिखित डिमांड नोटिस भेजकर 15 दिन का समय देना और भुगतान न होने पर 1 महीने में कोर्ट में शिकायत करना मान्य है।"
+    },
+    "limits": {
+      "en": "Strict statutory timelines apply: 30 days from return memo to send notice, 15 days waiting period, and 1 month to file complaint. Cheque must be for a legally enforceable debt.",
+      "hi": "समयसीमा अत्यंत कठोर है: मेमो से 30 दिन में नोटिस, 15 दिन प्रतीक्षा, फिर 1 माह में केस। चेक वैध देनदारी के लिए होना चाहिए।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Original dishonoured cheque and bank Return Memo showing 'Stop Payment' / 'Account Closed'",
+        "Underlying invoice, agreement, or bank transfer proving legally enforceable debt",
+        "Copy of 30-day legal demand notice",
+        "Speed Post / Registered Post receipt and India Post tracking delivery report"
+      ],
+      "hi": [
+        "मूल बाउंस चेक और बैंक रिटर्न मेमो ('Stop Payment' / 'Account Closed')",
+        "लेन-देन साबित करने वाला बिल, एग्रीमेंट या बैंक ट्रांसफर",
+        "30 दिनों के भीतर भेजे गए डिमांड नोटिस की प्रति",
+        "स्पीड पोस्ट रसीद व डिलीवरी ट्रैकिंग रिपोर्ट"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Keep the original cheque and bank return memo safe; note the exact date you received the memo.",
+        "Send a statutory Section 138 demand notice within 30 days by Registered/Speed Post giving 15 days to pay.",
+        "If unpaid after 15 days of delivery, file a Section 138 complaint before the Judicial Magistrate within 30 days."
+      ],
+      "hi": [
+        "मूल चेक व बैंक रिटर्न मेमो संभालकर रखें और मेमो मिलने की तारीख नोट करें।",
+        "मेमो मिलने के 30 दिनों के भीतर स्पीड पोस्ट से धारा 138 का नोटिस भेजकर 15 दिन का समय दें।",
+        "15 दिन में भुगतान न होने पर अगले 1 महीने के भीतर मजिस्ट्रेट कोर्ट में केस दायर करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Judicial Magistrate First Class (JMFC) / Metropolitan Magistrate Court",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "प्रथम श्रेणी न्यायिक मजिस्ट्रेट (JMFC) / मेट्रोपॉलिटन मजिस्ट्रेट कोर्ट",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "cheque_stage_notice_or_court"
+    ],
+    "notice_template": {
+      "en": "Subject: Statutory Demand Notice under Section 138, NI Act, 1881 (Dishonour: Stop Payment / Account Closed)\n\nTo [Drawer Name],\n\nCheque No. [Cheque No.] dated [Date] for INR [Amount] issued by you towards [Debt/Invoice] was returned unpaid on [Memo Date] with remarks '[Stop Payment / Account Closed / Signature Differs]'. Under settled law, this attracts Section 138, NI Act, 1881. Kindly pay INR [Amount] within 15 days of receipt of this notice, failing which I will file a criminal complaint.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: परक्राम्य लिखत अधिनियम की धारा 138 के अंतर्गत वैधानिक नोटिस (स्टॉप पेमेंट / खाता बंद)\n\nसेवा में [चेक देने वाले का नाम],\n\nआपका चेक नं. [नंबर], दिनांक [तारीख], राशि रुपये [राशि] दिनांक [मेमो तारीख] को '[Stop Payment / Account Closed]' टिप्पणी के साथ बाउंस हो गया। कानूनन यह धारा 138 के अंतर्गत अपराध है। कृपया नोटिस प्राप्ति के 15 दिनों में रुपये [राशि] अदा करें, अन्यथा केस दायर होगा।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 30,
+    "time_limit_note": {
+      "en": "Send Section 138 notice within 30 days of receiving the bank return memo.",
+      "hi": "बैंक रिटर्न मेमो मिलने के 30 दिनों के भीतर धारा 138 नोटिस भेजना अनिवार्य है।"
+    }
+  },
+  {
+    "id": "money-rera-builder-delay-refund",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Builder Delaying Flat Possession — RERA Refund With Interest",
+      "hi": "बिल्डर द्वारा फ्लैट पजेशन में देरी होने पर RERA के तहत ब्याज सहित रिफंड"
+    },
+    "situations": {
+      "en": [
+        "Builder has delayed handing over my booked flat by 3 years past agreement date",
+        "Real estate developer stopped construction and refuses to refund my booking money",
+        "Can I demand full refund with interest from builder under RERA Section 18",
+        "Builder gave incomplete flat without Occupancy Certificate and demands final payment",
+        "Developer changed flat layout or carpet area without buyer consent",
+        "Builder promising possession every 6 months for years and not paying delay interest",
+        "Booked flat in RERA registered project and builder went silent",
+        "How to file RERA complaint for flat possession delay compensation"
+      ],
+      "hi": [
+        "बिल्डर ने तय तारीख से 3 साल बाद भी फ्लैट का पजेशन नहीं दिया है",
+        "बिल्डर ने प्रोजेक्ट का काम रोक दिया है और बुकिंग के पैसे भी वापस नहीं कर रहा",
+        "क्या RERA धारा 18 के तहत बिल्डर से ब्याज सहित पूरा रिफंड मिल सकता है",
+        "builder ne flat possession delay kar diya hai, RERA me refund kaise lein",
+        "bina Occupancy Certificate (OC) ke builder flat handover lene ka dabav bana raha hai",
+        "बिल्डर हर 6 महीने में नई तारीख दे रहा है और देरी का ब्याज भी नहीं दे रहा",
+        "बिना सहमति के फ्लैट का नक्शा या कारपेट एरिया बदल दिया गया है",
+        "RERA complaint for builder delay and interest"
+      ]
+    },
+    "source": {
+      "act": "Real Estate (Regulation and Development) Act, 2016 (RERA)",
+      "section": "Section 18(1)",
+      "passage": "If the promoter fails to complete or is unable to give possession of an apartment, plot or building in accordance with the terms of the agreement for sale, he shall be liable on demand to the allottees, in case the allottee wishes to withdraw from the project, to return the amount received with interest at such rate as may be prescribed, or pay interest for every month of delay till handing over of possession.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Under RERA Section 18, if a builder misses the promised possession date, the homebuyer has an unqualified statutory choice: either withdraw and get 100% refund with prescribed interest, or stay and receive monthly delay interest until valid possession (with Occupancy Certificate). Consumer Commissions (e-Jagriti) also hear builder-delay cases.",
+      "hi": "RERA की धारा 18 के तहत यदि बिल्डर तय समय पर पजेशन नहीं देता, तो खरीदार के पास दो अधिकार हैं: या तो प्रोजेक्ट से हटकर ब्याज सहित 100% रिफंड लें, या वैध पजेशन (OC सहित) मिलने तक हर महीने की देरी पर ब्याज पाएं। आप राज्य RERA या e-Jagriti में शिकायत कर सकते हैं।"
+    },
+    "limits": {
+      "en": "RERA registration exemptions apply to small projects under 500 sq m / 8 apartments; Consumer Commission remedy remains available even for non-RERA projects.",
+      "hi": "बहुत छोटे प्रोजेक्ट (500 वर्ग मीटर / 8 फ्लैट से कम) RERA पंजीकरण से बाहर हो सकते हैं, लेकिन उनके लिए भी उपभोक्ता आयोग उपलब्ध है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Registered Agreement for Sale / Allotment Letter showing promised possession date",
+        "All payment receipts, bank loan disbursement statements, and demand letters",
+        "Project RERA registration number and State RERA portal status",
+        "Written notice demanding Section 18 refund or monthly delay interest"
+      ],
+      "hi": [
+        "रजिस्टर्ड एग्रीमेंट फॉर सेल / अलॉटमेंट लेटर जिसमें पजेशन की तारीख दर्ज हो",
+        "सभी भुगतान रसीदें व होम लोन डिस्बर्समेंट स्टेटमेंट",
+        "प्रोजेक्ट का RERA पंजीकरण नंबर",
+        "धारा 18 के तहत रिफंड या देरी ब्याज मांगने का लिखित नोटिस"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Check the project's RERA registration number and revised dates on your State RERA website (e.g. MahaRERA, UP RERA, Haryana RERA).",
+        "Send a written demand to the builder exercising your option under RERA Sec 18 (either refund + interest OR delay interest).",
+        "File an online complaint before your State RERA Authority (or e-Jagriti Consumer Commission; avoid splitting identical relief across both simultaneously)."
+      ],
+      "hi": [
+        "राज्य के RERA पोर्टल पर प्रोजेक्ट का RERA नंबर व स्थिति जांचें।",
+        "बिल्डर को लिखित नोटिस भेजकर RERA धारा 18 के तहत अपना विकल्प (ब्याज सहित रिफंड या मासिक देरी ब्याज) स्पष्ट करें।",
+        "राज्य RERA प्राधिकरण (या e-Jagriti उपभोक्ता आयोग) में ऑनलाइन शिकायत दर्ज करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "State RERA Authority (e.g. MahaRERA / UP RERA) / e-Jagriti Consumer Commission",
+        "helpline": "1915 / 15100",
+        "url": "https://maharera.maharashtra.gov.in/"
+      },
+      "hi": {
+        "authority": "राज्य RERA प्राधिकरण / ई-जागृति उपभोक्ता आयोग",
+        "helpline": "1915 / 15100",
+        "url": "https://maharera.maharashtra.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "consumer_defective_refund"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Refund with Interest / Delay Interest under Section 18, RERA, 2016 — Unit [Flat/Unit No.]\n\nTo [Builder / Developer Name],\n\nUnder the Agreement for Sale dated [Date], possession of [Unit No.] in [Project Name] was due on [Due Date]. Despite paying INR [Amount], possession has not been handed over with a valid Occupancy Certificate. Under Section 18 of RERA, 2016, kindly process a full refund with prescribed interest [or pay monthly delay interest] within 15 days.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: RERA, 2016 की धारा 18 के अंतर्गत ब्याज सहित रिफंड / देरी ब्याज की मांग — यूनिट [नंबर]\n\nसेवा में [बिल्डर / डेवलपर का नाम],\n\nदिनांक [तारीख] के एग्रीमेंट के अनुसार [प्रोजेक्ट] में यूनिट [नंबर] का पजेशन [तय तारीख] तक मिलना था। रुपये [राशि] लेने के बाद भी वैध OC सहित पजेशन नहीं मिला है। कृपया RERA धारा 18 के तहत 15 दिनों में ब्याज सहित रिफंड [अथवा मासिक ब्याज] दें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 2.0
+  },
+  {
+    "id": "money-credit-card-cibil-dispute",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Wrong CIBIL Default Entry, Closed-Loan Error, or Card Overcharge",
+      "hi": "लोन चुकाने के बाद भी गलत CIBIL डिफॉल्ट या क्रेडिट कार्ड ओवरचार्ज विवाद"
+    },
+    "situations": {
+      "en": [
+        "I already paid off my full loan with NOC yet bank still shows default on my CIBIL report",
+        "Wrong loan or unknown credit card is showing in my CIBIL credit score",
+        "Bank failed to update my closed loan status within 30 days ruining my new loan",
+        "Credit card company charging unauthorized late fees or annual fee on free card",
+        "Bank rejected my dispute for wrong CIBIL entry and refuses to correct it",
+        "CIBIL score dropped because lender reported wrong overdue after full repayment",
+        "How to get Rs 100/day compensation for delayed CIBIL correction under RBI rules",
+        "Unknown personal loan appearing in my credit bureau report due to identity theft"
+      ],
+      "hi": [
+        "पूरा लोन चुकाने व एनओसी मिलने के बाद भी बैंक मेरी CIBIL रिपोर्ट में डिफॉल्ट दिखा रहा है",
+        "मेरी CIBIL रिपोर्ट में कोई अनजान लोन या फर्जी क्रेडिट कार्ड दिख रहा है",
+        "लोन बंद होने के 30 दिन बाद भी बैंक ने CIBIL स्कोर अपडेट नहीं किया",
+        "loan pay karne ke baad bhi CIBIL me default dikha raha hai",
+        "meri credit report me fake / unknown loan show ho raha hai",
+        "क्रेडिट कार्ड कंपनी बंद कार्ड या लाइफटाइम फ्री कार्ड पर अवैध शुल्क लगा रही है",
+        "गलत CIBIL एंट्री ठीक न करने पर RBI के 100 रुपये प्रतिदिन मुआवजे का नियम क्या है",
+        "credit bureau dispute reject ho gaya, RBI Ombudsman me kaise jayein"
+      ]
+    },
+    "source": {
+      "act": "Credit Information Companies (Regulation) Act, 2005 & RBI Compensation Framework (Oct 2023)",
+      "section": "CICRA Sec 21(3) & RBI 30-Day Correction Compensation",
+      "passage": "Every credit institution and credit information company must resolve credit report disputes within 30 calendar days; under RBI's October 2023 framework, complainants are entitled to INR 100 per calendar day of delay beyond 30 days if the bank/bureau fails to resolve and notify.",
+      "url": "https://cms.rbi.org.in/"
+    },
+    "plain": {
+      "en": "If a bank/NBFC keeps a wrong default or unknown loan on your CIBIL/Experian/CRIF/Equifax report, file a dispute simultaneously with the lender and the credit bureau. Under RBI's binding framework, they must resolve it within 30 calendar days or pay INR 100/day delay compensation.",
+      "hi": "यदि लोन बंद होने के बाद भी CIBIL/क्रेडिट ब्यूरो रिपोर्ट में गलत बकाया या अनजान लोन दिख रहा है, तो तुरंत बैंक व क्रेडिट ब्यूरो दोनों के पास विवाद दर्ज करें। RBI के नियम के तहत 30 दिनों में सुधार न होने पर आपको 100 रुपये प्रतिदिन विलंब मुआवजा पाने का अधिकार है।"
+    },
+    "limits": {
+      "en": "Legitimate settled/written-off statuses ('Settled' vs 'Closed') are governed by actual settlement terms; compensation applies when resolution exceeds 30 calendar days.",
+      "hi": "यदि लोन कम राशि में 'Settled' हुआ है (पूर्ण 'Closed' नहीं), तो वह रिकॉर्ड वैध माना जाता है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Loan Closure Certificate / No Dues Certificate (NOC) and final payment receipt",
+        "Copy of Credit Bureau report highlighting the erroneous account/overdue",
+        "Dispute Reference Numbers raised with both the Bank and Credit Bureau (CIBIL/CRIF/Experian/Equifax)",
+        "30-day wait proof before escalating to RBI Ombudsman"
+      ],
+      "hi": [
+        "लोन क्लोजर सर्टिफिकेट / No Dues Certificate (NOC) व अंतिम रसीद",
+        "क्रेडिट रिपोर्ट की कॉपी जिसमें गलत एंट्री दिखे",
+        "बैंक व क्रेडिट ब्यूरो दोनों में दर्ज विवाद का रेफरेंस नंबर",
+        "30 दिन बीतने का प्रमाण (RBI लोकपाल में जाने हेतु)"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Raise a written dispute with BOTH the Bank/NBFC Nodal Officer (attaching NOC) AND the Credit Bureau's online dispute portal.",
+        "If an unknown loan appears (identity theft), also report on cybercrime.gov.in and demand KYC records from the lender.",
+        "If unresolved after 30 calendar days, file on RBI Integrated Ombudsman (cms.rbi.org.in) claiming correction + INR 100/day compensation."
+      ],
+      "hi": [
+        "बैंक/NBFC के नोडल ऑफिसर (NOC सहित) और क्रेडिट ब्यूरो पोर्टल दोनों पर एक साथ विवाद दर्ज करें।",
+        "यदि रिपोर्ट में अनजान लोन दिख रहा है, तो cybercrime.gov.in पर भी रिपोर्ट करें।",
+        "30 दिनों में सुधार न होने पर cms.rbi.org.in (RBI लोकपाल) पर सुधार व 100 रुपये प्रतिदिन मुआवजे की शिकायत करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Credit Bureau Dispute Portal / Bank Nodal Officer / RBI Integrated Ombudsman",
+        "helpline": "14448 (RBI Contact Centre)",
+        "url": "https://cms.rbi.org.in/"
+      },
+      "hi": {
+        "authority": "क्रेडिट ब्यूरो विवाद पोर्टल / बैंक नोडल अधिकारी / RBI एकीकृत लोकपाल",
+        "helpline": "14448 (RBI Contact Centre)",
+        "url": "https://cms.rbi.org.in/"
+      }
+    },
+    "clarify_chips": [
+      "cyber_shared_otp_or_not",
+      "consumer_defective_refund"
+    ],
+    "notice_template": {
+      "en": "Subject: Formal Dispute of Erroneous Credit Bureau Entry & RBI 30-Day Resolution Notice — Loan/Card [No.]\n\nTo [Nodal Officer, Bank/NBFC Name],\n\nDespite full repayment / closure on [Date] (NOC attached) [or: I never availed Loan No. [No.]], my credit report continues to show overdue/active status. Kindly rectify the reporting across all four credit bureaus within 30 calendar days under CICRA & RBI's Compensation Framework, failing which I will approach the RBI Ombudsman for correction and INR 100/day compensation.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: गलत CIBIL/क्रेडिट ब्यूरो एंट्री सुधार व RBI 30-दिवसीय नोटिस — लोन/कार्ड [नंबर]\n\nसेवा में [नोडल अधिकारी, बैंक/NBFC],\n\nदिनांक [तारीख] को पूर्ण भुगतान / NOC मिलने के बावजूद [अथवा मेरे द्वारा न लिए गए लोन पर] मेरी क्रेडिट रिपोर्ट में गलत बकाया दिख रहा है। कृपया RBI नियमों के तहत 30 दिनों के भीतर सभी ब्यूरो में सुधार कराएं, अन्यथा मैं RBI लोकपाल में 100 रुपये/दिन मुआवजे हेतु शिकायत करूंगा।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 30,
+    "time_limit_note": {
+      "en": "Lenders & credit bureaus get 30 calendar days to resolve disputes before INR 100/day compensation triggers.",
+      "hi": "30 कैलेंडर दिनों में समाधान न होने पर 100 रुपये प्रतिदिन का मुआवजा लागू होता है।"
+    }
+  },
+  {
+    "id": "money-chit-fund-ponzi-default",
+    "category": "cheque_money",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Chit Fund, Committee, or Investment Scheme Defaulted on Payout",
+      "hi": "चिट फंड, कमेटी या निवेश योजना द्वारा मैच्योरिटी पर पैसा हड़पना (BUDS Act)"
+    },
+    "situations": {
+      "en": [
+        "Chit fund or local committee organizer ran away with our monthly deposit money",
+        "Unregulated deposit scheme promised double returns and stopped paying",
+        "Broker collected monthly savings from villagers in a fake scheme and vanished",
+        "Registered or unregistered chit fund is refusing to release prize money after auction",
+        "MLM or crypto-chit deposit scheme defaulted on maturity payout",
+        "Organizer stopped responding after collecting Rs 2 lakh in monthly committee",
+        "Where to complain against unregistered chit fund or Ponzi scam",
+        "Neighbours invested in local society deposit scheme that locked its office"
+      ],
+      "hi": [
+        "चिट फंड या लोकल कमेटी संचालक हर महीने के पैसे इकट्ठा करके भाग गया",
+        "दोगुने रिटर्न का लालच देने वाली निवेश स्कीम ने मैच्योरिटी पर पैसे देने बंद कर दिए",
+        "कमेटी या चिट फंड की बोली जीतने के बाद भी संचालक पैसा नहीं दे रहा",
+        "chit fund / committee wala paise lekar bhaag gaya hai",
+        "ponzi ya unregulated deposit scheme me paise doob gaye, kahan complaint karein",
+        "दुकान या ऑफिस बंद करके निवेश योजना वाले गायब हो गए हैं",
+        "अवैध जमा योजना (BUDS Act) के तहत संपत्ति कुर्क कराकर पैसा वापस कैसे मिलेगा",
+        "committee ke paise wapas lene ke liye police aur collector me complaint"
+      ]
+    },
+    "source": {
+      "act": "Banning of Unregulated Deposit Schemes Act, 2019 (BUDS) & Chit Funds Act, 1982",
+      "section": "BUDS Act Sec 3, 7 & 21 + BNS Sec 318 (Cheating)",
+      "passage": "No deposit taker shall directly or indirectly promote, operate, or accept deposits in pursuance of any Unregulated Deposit Scheme; the State Competent Authority is empowered to provisionally attach properties of defaulting deposit takers for restitution to depositors.",
+      "url": "https://sachet.rbi.org.in/"
+    },
+    "plain": {
+      "en": "Operating an unregistered deposit/Ponzi scheme is a cognizable offence under the BUDS Act, 2019 (carrying strict prison terms and asset attachment by the District Collector/Competent Authority for depositor restitution). Registered chit disputes go to the State Registrar of Chits.",
+      "hi": "बिना पंजीकरण के जमा/पोंजी योजना चलाना BUDS अधिनियम, 2019 के तहत संज्ञेय अपराध है, जिसमें जिला कलेक्टर/सक्षम प्राधिकारी आरोपी की संपत्ति कुर्क कर निवेशकों को पैसा लौटा सकते हैं। पंजीकृत चिट फंड विवाद राज्य रजिस्ट्रार ऑफ चिट्स के पास जाते हैं।"
+    },
+    "limits": {
+      "en": "Recovery from attached assets depends on court confirmation and asset value available.",
+      "hi": "जमा राशि की वापसी कुर्क की गई संपत्ति के मूल्य और न्यायालय के आदेश पर निर्भर करती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "IPC Section 420 (for criminal cheating component)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNS Sec 318 (cheating) applies alongside BUDS Act, 2019 asset-attachment powers.",
+        "hi": "BUDS अधिनियम, 2019 की संपत्ति कुर्की शक्तियों के साथ BNS धारा 318 (धोखाधड़ी) लागू होती है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Passbooks, receipts, stamped slips, or UPI/bank statements showing monthly installments",
+        "Brochures, WhatsApp group chats, and names/addresses of organizers",
+        "Group list of other affected depositors (joint complaint carries strong weight)",
+        "Registrar of Chits / RBI Sachet complaint acknowledgement"
+      ],
+      "hi": [
+        "कमेटी/स्कीम की पासबुक, रसीदें या UPI/बैंक भुगतान का विवरण",
+        "योजना के ब्रोशर, व्हाट्सएप ग्रुप चैट व संचालकों के नाम-पते",
+        "अन्य पीड़ित निवेशकों की सूची (संयुक्त शिकायत अधिक प्रभावी होती है)",
+        "रजिस्ट्रार ऑफ चिट्स / RBI Sachet की पावती"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Collect all receipts and join with other affected depositors to file a collective Police / Economic Offences Wing (EOW) FIR under BUDS Act & BNS Sec 318.",
+        "Simultaneously petition the District Collector / State Competent Authority under BUDS Act to attach the organizer's properties.",
+        "Report the scheme on RBI Sachet (sachet.rbi.org.in) and, if it was a registered chit, file arbitration before the Registrar of Chits."
+      ],
+      "hi": [
+        "सभी रसीदें इकट्ठा कर अन्य पीड़ितों के साथ पुलिस/EOW में BUDS Act व BNS धारा 318 के तहत FIR दर्ज कराएं।",
+        "आरोपी की संपत्ति कुर्क कराने हेतु जिला कलेक्टर / राज्य सक्षम प्राधिकारी (BUDS Act) को आवेदन दें।",
+        "योजना की रिपोर्ट RBI Sachet (sachet.rbi.org.in) पर करें (पंजीकृत चिट होने पर Registrar of Chits में जाएं)।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Police EOW / District Collector (BUDS Competent Authority) / Registrar of Chits / RBI Sachet",
+        "helpline": "112 / 1930 / 15100",
+        "url": "https://sachet.rbi.org.in/"
+      },
+      "hi": {
+        "authority": "पुलिस EOW / जिला कलेक्टर (BUDS सक्षम प्राधिकारी) / रजिस्ट्रार ऑफ चिट्स / RBI सचेत",
+        "helpline": "112 / 1930 / 15100",
+        "url": "https://sachet.rbi.org.in/"
+      }
+    },
+    "clarify_chips": [
+      "criminal_money_or_threat",
+      "police_fir_refused"
+    ],
+    "notice_template": {
+      "en": "Subject: Demand for Return of Matured Deposit / Chit Amount & Notice of BUDS Act Complaint\n\nTo [Organizer / Company Name],\n\nI deposited INR [Amount] across [Months] installments under your scheme/committee. Despite maturity/auction on [Date], payout has been defaulted. Kindly refund INR [Amount] within 7 days, failing which I and other depositors will file an FIR under the BUDS Act, 2019 & BNS Sec 318 and seek property attachment before the Competent Authority.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: चिट फंड / जमा योजना के परिपक्व धन की वापसी की मांग व BUDS Act कार्रवाई की सूचना\n\nसेवा में [संचालक / कंपनी का नाम],\n\nमैंने आपकी योजना/कमेटी में [महीनों] किस्तों में कुल रुपये [राशि] जमा किए। दिनांक [तारीख] को देय होने के बावजूद भुगतान नहीं मिला। कृपया 7 दिनों में रुपये [राशि] वापस करें, अन्यथा BUDS अधिनियम, 2019 व BNS 318 के तहत FIR व संपत्ति कुर्की की कार्रवाई की जाएगी।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_years": 3.0
+  }
+]

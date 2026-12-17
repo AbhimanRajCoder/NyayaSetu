@@ -1,0 +1,990 @@
+[
+  {
+    "id": "police-fir-zero-efir",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Right to File FIR, Zero FIR Anywhere, or Electronic e-FIR",
+      "hi": "एफआईआर (FIR), जीरो एफआईआर और ई-एफआईआर दर्ज कराने का अधिकार"
+    },
+    "situations": {
+      "en": [
+        "Crime happened during train travel in another state can I file FIR in my city",
+        "Police station says incident is outside their jurisdiction so go elsewhere",
+        "How do I file an e-FIR electronically without visiting police station first",
+        "Do I have to pay anything to get a free copy of my FIR",
+        "What is Zero FIR under the new criminal law BNSS",
+        "My wallet was stolen in another city and I am back home now",
+        "Police say go to the other police station because area border is different",
+        "Can police register FIR over electronic communication"
+      ],
+      "hi": [
+        "ट्रेन में या दूसरे शहर में अपराध हुआ तो क्या अपने शहर के थाने में एफआईआर हो सकती है",
+        "पुलिस कह रही है कि यह हमारे थाना क्षेत्र का मामला नहीं है दूसरे थाने जाओ",
+        "ई-एफआईआर (e-FIR) कैसे दर्ज कराएं और क्या एफआईआर की कॉपी मुफ्त मिलती है",
+        "dusre shehar me chori hui kya apne thane me zero fir ho sakti hai",
+        "police bol rahi hai area hamara nahi hai dusre thane jao",
+        "e-fir kaise karwaye aur sign kitne din me karna hota hai",
+        "kya fir ki free copy lene ka adhikar hai",
+        "cognizable crime me fir karwane ka niyam kya hai"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Section 173(1) & 173(2)",
+      "passage": "Every information relating to the commission of a cognizable offence, irrespective of the area where the offence is committed, may be given orally or by electronic communication to an officer in charge of a police station. Information given by electronic communication shall be taken on record on being signed within three days by the person giving it. A copy of the information as recorded shall be given forthwith, free of cost, to the informant or the victim.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "For any cognizable offence, you can file a Zero FIR at ANY police station in India regardless of where the crime happened—police cannot turn you away for jurisdiction. You may also send information electronically (e-FIR) and sign it within 3 days, and you have a right to a free copy of the FIR immediately.",
+      "hi": "किसी भी संज्ञेय अपराध (Cognizable Offence) के लिए आप भारत के किसी भी थाने में 'जीरो एफआईआर' (Zero FIR) दर्ज करा सकते हैं, भले ही घटना कहीं भी हुई हो। ई-एफआईआर भेजने पर 3 दिन में हस्ताक्षर करके इसे रिकॉर्ड कराया जाता है और एफआईआर की मुफ्त कॉपी तुरंत पाने का अधिकार है।"
+    },
+    "limits": {
+      "en": "Applies to cognizable offences (serious offences where police can investigate without Magistrate order). Non-cognizable matters are entered as an NCR under Section 174 BNSS.",
+      "hi": "जीरो एफआईआर संज्ञेय अपराधों (Cognizable Offences) पर लागू होती है। असंज्ञेय मामलों में धारा 174 BNSS के तहत NCR दर्ज होती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "Code of Criminal Procedure (CrPC), 1973 (Section 154)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNSS Section 173 replaced CrPC Section 154 on 1 July 2024 and gave explicit statutory backing to Zero FIR and e-FIR.",
+        "hi": "1 जुलाई 2024 से CrPC धारा 154 की जगह BNSS धारा 173 लागू है, जिसमें Zero FIR और e-FIR को स्पष्ट कानूनी दर्जा दिया गया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Written statement of incident (date, time, place, persons involved)",
+        "Any photos, CCTV location details, medical report, or IMEI/bill",
+        "Identity proof to sign the recorded FIR / e-FIR within 3 days"
+      ],
+      "hi": [
+        "घटना का लिखित विवरण (तारीख, समय, स्थान और घटनाक्रम)",
+        "फोटो, सीसीटीवी जानकारी, मेडिकल रिपोर्ट या बिल",
+        "3 दिन में ई-एफआईआर पर हस्ताक्षर हेतु पहचान पत्र"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Present a written complaint at the nearest police station (or via your state police e-FIR portal).",
+        "If sent electronically, visit the station within 3 days to sign it.",
+        "Collect your free stamped copy of the FIR immediately under Section 173(2)."
+      ],
+      "hi": [
+        "नजदीकी थाने में लिखित शिकायत दें (या राज्य पुलिस पोर्टल पर ई-एफआईआर भेजें)।",
+        "ई-एफआईआर होने पर 3 दिन के भीतर थाने जाकर हस्ताक्षर करें।",
+        "धारा 173(2) के तहत तुरंत एफआईआर की मुफ्त सत्यापित कॉपी प्राप्त करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Any Nearest Police Station / State Citizen Police Portal",
+        "helpline": "112 (Emergency) / 15100 (NALSA Free Legal Aid)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      "hi": {
+        "authority": "कोई भी नजदीकी पुलिस थाना / राज्य पुलिस नागरिक पोर्टल",
+        "helpline": "112 (आपातकाल) / 15100 (नालसा कानूनी सहायता)",
+        "url": "https://www.indiacode.nic.in/"
+      }
+    },
+    "time_limit_days": 3,
+    "time_limit_note": {
+      "en": "Sign e-FIR within 3 days of electronic submission.",
+      "hi": "ई-एफआईआर भेजने के 3 दिन के भीतर हस्ताक्षर करना आवश्यक है।"
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "police_arrest_questioning"
+    ]
+  },
+  {
+    "id": "police-fir-refusal-remedy",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "What to Do If Police Refuse to Register Your FIR",
+      "hi": "पुलिस द्वारा एफआईआर दर्ज करने से मना करने पर क्या करें"
+    },
+    "situations": {
+      "en": [
+        "Police station officer refused to write my FIR and sent me back",
+        "Inspector is refusing to register FIR even for a serious assault or theft",
+        "Police took my complaint on plain paper and gave no receipt or FIR number",
+        "How do I complain to the SP or Magistrate if police won't lodge FIR",
+        "Thana in-charge refuses to take my FIR against an influential person",
+        "What is the remedy under BNSS when SHO refuses FIR",
+        "Can a Magistrate direct police to register an FIR",
+        "Police refused Zero FIR when I went to report a crime"
+      ],
+      "hi": [
+        "थानेदार ने मेरी एफआईआर लिखने से मना कर दिया और भगा दिया",
+        "गंभीर अपराध होने के बाद भी पुलिस एफआईआर दर्ज नहीं कर रही है",
+        "पुलिस ने सादे कागज पर शिकायत ले ली लेकिन कोई रसीद या एफआईआर नंबर नहीं दिया",
+        "police fir likhne se mana kar rahi hai to kya kare",
+        "thane wale fir darj nahi kar rahe SP ko kaise likhe",
+        "magistrate ke paas fir darj karwane ki application kaise de",
+        "sho complaint nahi le raha kya upay hai",
+        "bina fir number ke police ne wapas bhej diya"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Sections 173(4) & 175(3)",
+      "passage": "Any person aggrieved by a refusal on the part of an officer in charge of a police station to record the information may send the substance of such information, in writing and by post, to the Superintendent of Police concerned who, if satisfied that such information discloses the commission of a cognizable offence, shall either investigate the case himself or direct an investigation. On failing which, such aggrieved person may make an application to the Magistrate.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "If a police station refuses to register your FIR, BNSS Section 173(4) gives you a clear two-step ladder: (1) send the written complaint by speed post to the Superintendent of Police (SP/DCP), and (2) if still not registered, apply to the Judicial Magistrate under Section 175(3) supported by an affidavit to order investigation.",
+      "hi": "यदि थाना प्रभारी एफआईआर लिखने से मना करे, तो BNSS धारा 173(4) के तहत आप (1) लिखित शिकायत स्पीड पोस्ट से पुलिस अधीक्षक (SP/DCP) को भेज सकते हैं, और (2) फिर भी कार्रवाई न हो तो शपथपत्र (Affidavit) के साथ मजिस्ट्रेट के पास धारा 175(3) के तहत आवेदन दे सकते हैं।"
+    },
+    "limits": {
+      "en": "For offences punishable 3–7 years, police may conduct a preliminary enquiry (up to 14 days) with DSP permission before registering FIR under Section 173(3) BNSS.",
+      "hi": "3 से 7 वर्ष तक की सजा वाले मामलों में पुलिस डीएसपी की अनुमति से 14 दिनों के भीतर प्रारंभिक जांच कर सकती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Sections 154(3) & 156(3)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "CrPC 154(3) & 156(3) were replaced by BNSS Sections 173(4) & 175(3) on 1 July 2024.",
+        "hi": "CrPC धारा 154(3) और 156(3) की जगह 1 जुलाई 2024 से BNSS धारा 173(4) और 175(3) लागू हो गई हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Dated copy of the complaint tendered at the police station",
+        "Speed post receipt and tracking printout of complaint sent to SP/DCP",
+        "Signed affidavit and supporting proof for Magistrate application under Sec 175(3)"
+      ],
+      "hi": [
+        "थाने में दी गई लिखित शिकायत की तारीख सहित प्रति",
+        "SP/DCP को भेजे गए स्पीड पोस्ट की रसीद और ट्रैकिंग कॉपी",
+        "मजिस्ट्रेट के समक्ष धारा 175(3) आवेदन के लिए शपथपत्र और सबूत"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send your written complaint by Registered/Speed Post to the Superintendent of Police (SP) or DCP.",
+        "Keep the postal receipt and online delivery confirmation safely.",
+        "If no FIR is registered, approach the Judicial Magistrate (or District Legal Services Authority on 15100) for an application under Section 175(3) BNSS."
+      ],
+      "hi": [
+        "अपनी लिखित शिकायत स्पीड पोस्ट या रजिस्टर्ड डाक से जिला पुलिस अधीक्षक (SP/DCP) को भेजें।",
+        "डाक रसीद और डिलीवरी रिपोर्ट संभाल कर रखें।",
+        "फिर भी एफआईआर न होने पर न्यायिक मजिस्ट्रेट (या मुफ्त मदद हेतु 15100 / DLSA) के माध्यम से धारा 175(3) के तहत आवेदन करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Superintendent of Police (SP/DCP) -> Judicial Magistrate / DLSA",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "पुलिस अधीक्षक (SP/DCP) -> न्यायिक मजिस्ट्रेट / जिला विधिक सेवा प्राधिकरण",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "time_limit_years": 3.0,
+    "clarify_chips": [
+      "police_fir_refused",
+      "police_arrest_questioning"
+    ]
+  },
+  {
+    "id": "police-notice-before-arrest",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Police Notice to Appear for Questioning (Up to 7-Year Offences)",
+      "hi": "पूछताछ के लिए पुलिस का नोटिस और बिना वारंट गिरफ्तारी से सुरक्षा"
+    },
+    "situations": {
+      "en": [
+        "Police called me on phone to come to the station without any written notice",
+        "What is a BNSS 35(3) notice before arrest",
+        "Can police arrest me immediately in a case with less than 7 years punishment",
+        "Police issued notice asking me to appear for enquiry next week",
+        "Officer threatens arrest in a civil or minor dispute if I don't pay",
+        "I received a police notice under section 41A or BNSS 35",
+        "Should I go to police station if called verbally without written notice",
+        "When is arrest not allowed if person cooperates with police notice"
+      ],
+      "hi": [
+        "पुलिस बिना किसी लिखित नोटिस के फोन करके थाने बुला रही है",
+        "क्या 7 साल से कम सजा वाले मामले में पुलिस सीधे गिरफ्तार कर सकती है",
+        "मुझे पूछताछ के लिए पुलिस से धारा 35(3) का नोटिस मिला है क्या करूं",
+        "police bina notice ke phone karke thane bula rahi hai",
+        "41A ya BNSS 35(3) notice kya hota hai",
+        "kya minor case me police turant arrest kar sakti hai",
+        "police inquiry ke liye bula rahi hai kya rights hain",
+        "notice milne par cooperate karne se arrest bachta hai kya"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Section 35(3) to 35(6)",
+      "passage": "The police officer shall, in all cases where the arrest of a person is not required under sub-section (1), issue a notice directing the person against whom a reasonable complaint has been made, or credible information has been received, to appear before him or at such other place as may be specified in the notice. Where such a person complies and continues to comply with the notice, he shall not be arrested in respect of the offence referred to in the notice unless, for reasons to be recorded, the police officer is of the opinion that he ought to be arrested.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "For offences punishable with imprisonment up to 7 years, police normally must issue a written notice to appear under BNSS Section 35(3) (formerly CrPC 41A) rather than arresting straightaway. As long as you appear and cooperate with the notice, you generally cannot be arrested without recorded legal justification.",
+      "hi": "7 वर्ष तक की सजा वाले मामलों में पुलिस सामान्यतः सीधे गिरफ्तारी के बजाय BNSS धारा 35(3) (पुरानी CrPC 41A) के तहत पेश होने का लिखित नोटिस जारी करती है। यदि आप नोटिस का पालन कर जांच में सहयोग करते हैं, तो बिना ठोस लिखित कारण के गिरफ्तारी नहीं की जाती।"
+    },
+    "limits": {
+      "en": "For serious offences (> 7 years punishment) or where arrest is legally necessary (e.g., risk of absconding or tampering with evidence) under Section 35(1), arrest without notice is permitted. Consult a lawyer before making formal statements.",
+      "hi": "7 वर्ष से अधिक सजा वाले गंभीर अपराधों या फरार होने/सबूत मिटाने की आशंका में बिना नोटिस गिरफ्तारी हो सकती है। बयान देने से पहले वकील से परामर्श लें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Section 41A (Notice of Appearance)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "CrPC Section 41A was re-enacted as BNSS Section 35(3) effective 1 July 2024.",
+        "hi": "1 जुलाई 2024 से पुरानी धारा 41A अब BNSS की धारा 35(3) बन गई है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Copy/photo of the written notice under Section 35(3) BNSS",
+        "Dated acknowledgement receipt of your attendance at the station",
+        "Record of any phone call demanding money or threatening illegal arrest"
+      ],
+      "hi": [
+        "धारा 35(3) BNSS के लिखित नोटिस की कॉपी या फोटो",
+        "थाने में उपस्थिति दर्ज कराने की तारीख सहित पावती",
+        "अवैध धमकी या पैसे मांगने के किसी कॉल का रिकॉर्ड"
+      ]
+    },
+    "steps": {
+      "en": [
+        "If called only by phone, politely ask for the notice details/case number and consult a lawyer or Legal Aid (15100).",
+        "Attend on the specified date with a written acknowledgement of your appearance.",
+        "If you fear arrest in a cognizable case, seek advice on anticipatory bail (Section 482 BNSS)."
+      ],
+      "hi": [
+        "यदि केवल फोन आया है तो केस नंबर/लिखित नोटिस की जानकारी मांगें और वकील या 15100 से सलाह लें।",
+        "नोटिस की तारीख पर उपस्थित होकर अपनी उपस्थिति की लिखित पावती लें।",
+        "गिरफ्तारी की आशंका होने पर अग्रिम जमानत (BNSS धारा 482) के बारे में कानूनी सलाह लें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Concerned Police Station / District Legal Services Authority (DLSA)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "संबंधित पुलिस थाना / जिला विधिक सेवा प्राधिकरण",
+        "helpline": "15100 (नालसा निःशुल्क कानूनी सहायता)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "police_arrest_questioning"
+    ]
+  },
+  {
+    "id": "police-arrest-rights-memo",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Your Legal Rights During Arrest: Arrest Memo, Family Info & Lawyer",
+      "hi": "गिरफ्तारी के समय कानूनी अधिकार: अरेस्ट मेमो, परिवार को सूचना और वकील"
+    },
+    "situations": {
+      "en": [
+        "Police picked up my brother without telling us where they are taking him",
+        "Officer refused to give arrest memo or tell the reason for arrest",
+        "Does an arrested person have the right to call a lawyer and family member",
+        "Can police arrest a woman after sunset at night",
+        "Police arrested someone in plain clothes without name tag",
+        "What documents must police prepare when arresting someone",
+        "My friend was arrested and police won't tell us the charges",
+        "Medical examination rights when someone is arrested by police"
+      ],
+      "hi": [
+        "पुलिस मेरे भाई को उठाकर ले गई और कारण या पता नहीं बता रही है",
+        "गिरफ्तारी के समय पुलिस ने अरेस्ट मेमो नहीं दिया और वकील से बात नहीं करने दी",
+        "क्या रात में सूरज ढलने के बाद किसी महिला को गिरफ्तार किया जा सकता है",
+        "police bhai ko pakad kar le gayi aur kuch bata nahi rahi",
+        "arrest hone par kya kya adhikar hote hain",
+        "kya police raat ko mahila ko giraftar kar sakti hai",
+        "giraftari par parivar aur vakil ko batane ka niyam kya hai",
+        "bina name plate ke plain kapdo me police arrest kar sakti hai kya"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Sections 36, 43(5), 47 & 48",
+      "passage": "Every police officer while making an arrest shall bear an accurate, visible and clear identification of his name, prepare a memorandum of arrest attested by at least one witness (a family member or respectable person) and countersigned by the person arrested, inform the person arrested of the grounds of arrest and right to bail, and forthwith give information regarding such arrest and place of detention to any friend or relative nominated by him.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "When arresting anyone, police must wear visible name IDs, prepare an arrest memo signed by a witness/family member, state the grounds of arrest (and bail right if bailable), inform a nominated relative/friend immediately, and allow meeting an advocate during interrogation. Women generally cannot be arrested after sunset and before sunrise except in exceptional cases with prior Judicial Magistrate permission.",
+      "hi": "गिरफ्तारी के समय पुलिस अधिकारी पर नाम की स्पष्ट पट्टी होनी चाहिए, गवाह/परिजन के हस्ताक्षर वाला 'अरेस्ट मेमो' बनना चाहिए, गिरफ्तारी का कारण बताना और नामित परिजन/मित्र को तुरंत सूचना देना अनिवार्य है। महिला की गिरफ्तारी सूर्यास्त के बाद और सूर्योदय से पहले सामान्यतः मजिस्ट्रेट की पूर्व अनुमति के बिना नहीं हो सकती।"
+    },
+    "limits": {
+      "en": "While a person has the right to meet an advocate during interrogation, the advocate may not remain present continuously throughout every minute of interrogation (Section 38 BNSS).",
+      "hi": "पूछताछ के दौरान व्यक्ति अपने वकील से मिल सकता है, लेकिन पूरी पूछताछ के हर समय वकील की मौजूदगी अनिवार्य नहीं होती (धारा 38 BNSS)।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Sections 41B, 46(4), 50 & 50A",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "Arrest safeguards from CrPC 41B/50/50A and DK Basu guidelines are consolidated in BNSS Sections 36, 43, 47, 48 & 53.",
+        "hi": "गिरफ्तारी से जुड़े सुरक्षा नियम 1 जुलाई 2024 से BNSS की धारा 36, 43, 47, 48 और 53 में समाहित हैं।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Copy of the Arrest Memo and medical examination record (Sec 53 BNSS)",
+        "Time and date when custody began and witnesses who saw the pickup",
+        "Station diary / designated district control room arrest list details"
+      ],
+      "hi": [
+        "अरेस्ट मेमो की प्रति और मेडिकल जांच रिकॉर्ड (धारा 53 BNSS)",
+        "हिरासत में लेने का समय, तारीख और गवाहों का विवरण",
+        "जिले के पुलिस नियंत्रण कक्ष में प्रदर्शित गिरफ्तारी सूची"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Ask immediately for the Arrest Memo, grounds of arrest, and place of detention.",
+        "Request medical examination (Section 53) and contact an advocate or Legal Aid (15100) right away.",
+        "Verify whether the offence is bailable (right to bail at police station under Sec 478 BNSS)."
+      ],
+      "hi": [
+        "तुरंत अरेस्ट मेमो, गिरफ्तारी का कारण और हिरासत के स्थान की जानकारी मांगें।",
+        "मेडिकल जांच (धारा 53) करवाएं और तुरंत वकील या मुफ्त कानूनी सहायता (15100) से संपर्क करें।",
+        "जांचें कि अपराध जमानती है या नहीं (जमानती होने पर धारा 478 के तहत थाने से जमानत का अधिकार)।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "District Legal Services Authority (DLSA) / Duty Magistrate",
+        "helpline": "15100 (NALSA Free Legal Aid) / 112",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "जिला विधिक सेवा प्राधिकरण (DLSA) / ड्यूटी मजिस्ट्रेट",
+        "helpline": "15100 (नालसा कानूनी सहायता) / 112",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "police_arrest_questioning"
+    ]
+  },
+  {
+    "id": "police-24hr-magistrate",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Detained Over 24 Hours Without Being Taken Before a Magistrate",
+      "hi": "बिना मजिस्ट्रेट के सामने पेश किए 24 घंटे से अधिक हिरासत में रखना"
+    },
+    "situations": {
+      "en": [
+        "Police have kept my relative in lockup for 2 days without taking him to court",
+        "How long can police hold someone in custody without Magistrate order",
+        "My husband was detained 36 hours ago and not yet produced in court",
+        "Illegal police detention beyond 24 hours without remand",
+        "Can police keep a suspect in the police station for 3 days without bail hearing",
+        "What should family do if police don't produce arrested person in 24 hours",
+        "Does 24 hour limit exclude travel time to Magistrate court",
+        "Police holding person illegally in custody without recording arrest"
+      ],
+      "hi": [
+        "पुलिस ने मेरे रिश्तेदार को 2 दिन से थाने में बंद कर रखा है और कोर्ट में पेश नहीं किया",
+        "बिना मजिस्ट्रेट के आदेश के पुलिस किसी को कितने घंटे हिरासत में रख सकती है",
+        "36 घंटे बीतने के बाद भी गिरफ्तार व्यक्ति को जज के सामने पेश नहीं किया गया",
+        "police ne 2 din se lockup me rakha hai court me pesh nahi kiya",
+        "24 ghante se zyada police custody me rakhna kanooni hai kya",
+        "illegal police detention hone par parivar kya kare",
+        "giraftari ke kitni der me magistrate ke samne pesh karna hota hai",
+        "bina arrest dikhaye 2 din se thane me baitha rakha hai"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 & Constitution of India",
+      "section": "BNSS Section 58 & Article 22(2)",
+      "passage": "No police officer shall detain in custody a person arrested without warrant for a longer period than under all the circumstances of the case is reasonable, and such period shall not, in the absence of a special order of a Magistrate under section 187, exceed twenty-four hours exclusive of the time necessary for the journey from the place of arrest to the Magistrate's Court.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Under Article 22(2) of the Constitution and BNSS Section 58 (formerly CrPC 57), police CANNOT detain an arrested person beyond 24 hours (excluding travel time) without producing them before a Judicial Magistrate. Holding someone illegally past 24 hours violates fundamental rights.",
+      "hi": "संविधान के अनुच्छेद 22(2) और BNSS धारा 58 (पुरानी CrPC 57) के तहत, पुलिस किसी गिरफ्तार व्यक्ति को (यात्रा समय छोड़कर) 24 घंटे से अधिक हिरासत में नहीं रख सकती—उसे मजिस्ट्रेट के सामने पेश करना अनिवार्य है। इससे अधिक रखना मौलिक अधिकारों का उल्लंघन है।"
+    },
+    "limits": {
+      "en": "In urgent cases of unrecorded illegal detention, immediate legal intervention (Habeas Corpus / Magistrate application) via an advocate or DLSA is critical.",
+      "hi": "गिरफ्तारी दर्ज किए बिना अवैध हिरासत होने पर तुरंत वकील या जिला विधिक सेवा प्राधिकरण (15100) के जरिए मजिस्ट्रेट या हाई कोर्ट में आवेदन करना आवश्यक है।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Section 57",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNSS Section 58 replaced CrPC Section 57 while preserving the constitutional 24-hour production rule.",
+        "hi": "1 जुलाई 2024 से CrPC धारा 57 की जगह BNSS धारा 58 लागू है, जिसमें 24 घंटे का संवैधानिक नियम बरकरार है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Proof of exact time of pickup (CCTV footage, witness statements, call records)",
+        "Copies of messages/emails sent to SP/control room reporting custody",
+        "Station diary entry or arrest memo if provided"
+      ],
+      "hi": [
+        "थाने ले जाने के सटीक समय का प्रमाण (सीसीटीवी, गवाह, कॉल रिकॉर्ड)",
+        "एसपी/कंट्रोल रूम को भेजी गई सूचना की प्रति",
+        "अरेस्ट मेमो या स्टेशन डायरी का विवरण"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Send a written telegram/email/message immediately to the SP/DCP and State Human Rights Commission stating exact time of pickup.",
+        "Contact DLSA on 15100 or a criminal advocate immediately to move an urgent application before the Chief Judicial Magistrate (or Habeas Corpus in High Court).",
+        "Attend the Magistrate production to raise any illegal detention or custodial ill-treatment directly before the judge."
+      ],
+      "hi": [
+        "हिरासत में लेने के सटीक समय का उल्लेख करते हुए तुरंत SP/DCP को ईमेल/लिखित सूचना भेजें।",
+        "तुरंत 15100 (DLSA) या वकील से संपर्क कर मुख्य न्यायिक मजिस्ट्रेट (या हाई कोर्ट में बंदी प्रत्यक्षीकरण) के समक्ष अर्जेंट आवेदन लगवाएं।",
+        "मजिस्ट्रेट के सामने पेशी पर अवैध हिरासत या दुर्व्यवहार की बात जज को बताएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Chief Judicial Magistrate / High Court / DLSA Legal Aid",
+        "helpline": "15100 (NALSA Free Legal Aid) / 112",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "मुख्य न्यायिक मजिस्ट्रेट / उच्च न्यायालय / DLSA कानूनी सहायता",
+        "helpline": "15100 (नालसा कानूनी सहायता) / 112",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "police_arrest_questioning"
+    ]
+  },
+  {
+    "id": "police-lost-document-ncr",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Lost Phone, Documents, or Non-Cognizable Report (NCR)",
+      "hi": "मोबाइल/दस्तावेज खोने या असंज्ञेय अपराध की एनसीआर (NCR) रिपोर्ट"
+    },
+    "situations": {
+      "en": [
+        "I lost my Aadhaar card, PAN card, and driving licence and need a police report",
+        "My mobile phone fell somewhere and was lost (not stolen), how to block IMEI",
+        "How do I file a Non-Cognizable Report (NCR) for verbal abuse or minor dispute",
+        "Passport lost while travelling, bank and embassy asking for police lost report",
+        "Where to get lost document certificate online from police",
+        "How to block a lost phone using CEIR Sanchar Saathi portal",
+        "Police registered NCR instead of FIR for minor scuffle without injury",
+        "Lost original property sale deed or degree certificate"
+      ],
+      "hi": [
+        "मेरा आधार कार्ड, पैन कार्ड या पासपोर्ट खो गया है पुलिस रिपोर्ट कैसे बनवाएं",
+        "मेरा मोबाइल कहीं गिर गया है उसका सिम और आईएमईआई कैसे ब्लॉक कराएं",
+        "मामूली झगड़े या गाली-गलौज की एनसीआर (NCR) रिपोर्ट कैसे दर्ज होती है",
+        "mobile kho gaya hai lost report aur IMEI block kaise kare",
+        "original documents ghum gaye hain police lost report kaise milegi",
+        "passport kho gaya hai police certificate kahan se milega",
+        "chhote jhagde me police ne NCR likhi hai FIR nahi",
+        "sanchar saathi par kho gaya phone kaise block kare"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Section 174",
+      "passage": "When information is given to an officer in charge of a police station of the commission within the limits of such station of a non-cognizable offence, he shall enter or cause to be entered the substance of the information in a book to be kept by such officer in such form as the State Government may prescribe in this behalf, and refer the informant to the Magistrate, and forward the daily diary report of all such cases fortnightly to the Magistrate.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "For lost documents/phones (with no theft) or non-cognizable offences, police record a Lost Report / NCR under BNSS Section 174 (replacing CrPC 155). Most states provide instant online Lost Document Reports, and lost phones can be blocked nationwide on Sanchar Saathi (ceir.gov.in) using the police report.",
+      "hi": "दस्तावेज/फोन गुम होने (बिना चोरी के) या असंज्ञेय मामलों में पुलिस BNSS धारा 174 (पुरानी CrPC 155) के तहत गुमशुदगी रिपोर्ट या NCR दर्ज करती है। अधिकांश राज्यों में यह ऑनलाइन उपलब्ध है और खोए फोन को इस रिपोर्ट के आधार पर Sanchar Saathi (ceir.gov.in) पर ब्लॉक किया जा सकता है।"
+    },
+    "limits": {
+      "en": "For an NCR (unlike an FIR), police cannot investigate or arrest without a Magistrate's permission under Section 174(2) BNSS. If your phone was snatched or stolen, insist on an FIR under BNS 303/304 rather than a Lost Report.",
+      "hi": "NCR में पुलिस बिना मजिस्ट्रेट के आदेश के जांच नहीं कर सकती। यदि आपका फोन छीना या चोरी हुआ है, तो गुमशुदगी के बजाय चोरी (BNS 303/304) की एफआईआर दर्ज कराएं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Section 155 (Non-Cognizable Report)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNSS Section 174 replaced CrPC Section 155 on 1 July 2024.",
+        "hi": "1 जुलाई 2024 से CrPC धारा 155 की जगह BNSS धारा 174 लागू है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Phone purchase invoice and 15-digit IMEI number (for lost phone)",
+        "Photocopy or number of lost ID/passport/certificate",
+        "Date, approximate time, and place where item was lost"
+      ],
+      "hi": [
+        "मोबाइल का बिल और 15 अंकों का IMEI नंबर (खोए फोन के लिए)",
+        "खोए दस्तावेज की फोटोकॉपी या नंबर",
+        "गुम होने की तारीख, अनुमानित समय और स्थान"
+      ]
+    },
+    "steps": {
+      "en": [
+        "File an online Lost Report on your State Police Citizen Portal (or at the local police station).",
+        "For lost mobile phones: block your SIM via telecom provider, get a duplicate SIM, then block the IMEI on ceir.gov.in (Sanchar Saathi).",
+        "Use the downloaded PDF report for re-issuing Aadhaar, PAN, Passport, or DL."
+      ],
+      "hi": [
+        "अपने राज्य पुलिस के नागरिक पोर्टल पर ऑनलाइन 'Lost Report' (या थाने में NCR) दर्ज करें।",
+        "खोए फोन के लिए: पहले सिम ब्लॉक कर नया सिम लें, फिर ceir.gov.in (संचार साथी) पर IMEI ब्लॉक करें।",
+        "डाउनलोड की गई रिपोर्ट से नया आधार, पैन, पासपोर्ट या डीएल बनवाएं।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "State Police Citizen Portal / Sanchar Saathi (CEIR)",
+        "helpline": "112 / Sanchar Saathi Portal",
+        "url": "https://www.ceir.gov.in/"
+      },
+      "hi": {
+        "authority": "राज्य पुलिस नागरिक पोर्टल / संचार साथी (CEIR)",
+        "helpline": "112 / संचार साथी पोर्टल",
+        "url": "https://www.ceir.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused",
+      "police_arrest_questioning"
+    ]
+  },
+  {
+    "id": "police-anticipatory-bail-guide",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Fear of False FIR or Arrest — Anticipatory Bail Rights",
+      "hi": "झूठी FIR या गिरफ्तारी की आशंका होने पर अग्रिम जमानत (Anticipatory Bail)"
+    },
+    "situations": {
+      "en": [
+        "Someone filed a false criminal case against me and I fear police arrest",
+        "In-laws or business rival threatened to put me in jail with a false non-bailable FIR",
+        "How do I apply for anticipatory bail before police arrest me",
+        "Police are calling me repeatedly without notice in a non-bailable allegation",
+        "Can I get transit anticipatory bail if FIR is registered in another state",
+        "Family member fears immediate arrest in a false property or cheating FIR",
+        "Need protection from arrest while cooperating with investigation",
+        "What is the new BNSS section replacing CrPC 438 anticipatory bail"
+      ],
+      "hi": [
+        "मेरे खिलाफ झूठी एफआईआर दर्ज कराई गई है और मुझे गिरफ्तारी का डर है",
+        "बिजनेस या पारिवारिक विवाद में झूठे केस में जेल भिजवाने की धमकी मिल रही है",
+        "गिरफ्तारी से पहले अग्रिम जमानत (Anticipatory Bail) कैसे मिलेगी",
+        "jhoothi FIR me giraftari se bachne ke liye anticipatory bail kaise lein",
+        "doosre rajya me FIR hui hai toh transit anticipatory bail mil sakti hai kya",
+        "पुलिस बिना नोटिस के बार-बार बुला रही है और गिरफ्तारी की आशंका है",
+        "CrPC 438 की जगह नए कानून BNSS में अग्रिम जमानत की धारा क्या है",
+        "non-bailable case me arrest protection ke liye kahan apply karein"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Section 482 (replaces CrPC Section 438)",
+      "passage": "When any person has reason to believe that he may be arrested on an accusation of having committed a non-bailable offence, he may apply to the High Court or the Court of Session for a direction that in the event of such arrest he shall be released on bail.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "If you reasonably fear arrest in a non-bailable offence, you can move the Sessions Court or High Court for Anticipatory Bail under BNSS Section 482 (which replaced CrPC 438). For offences carrying up to 7 years, police must also first issue a BNSS Section 35(3) notice before arrest.",
+      "hi": "यदि आपको किसी गैर-जमानती अपराध में गिरफ्तारी की ठोस आशंका है, तो आप सत्र न्यायालय (Sessions Court) या उच्च न्यायालय में BNSS धारा 482 (पहले CrPC 438) के तहत अग्रिम जमानत की अर्जी दे सकते हैं। 7 साल तक की सजा वाले मामलों में पुलिस को पहले धारा 35(3) का नोटिस देना अनिवार्य है।"
+    },
+    "limits": {
+      "en": "Statutory bars apply under certain special Acts (such as SC/ST Act prima facie cases or NDPS commercial thresholds); consult an advocate or DLSA duty counsel immediately.",
+      "hi": "कुछ विशेष अधिनियमों में अग्रिम जमानत पर कानूनी प्रतिबंध हो सकते हैं; तुरंत वकील या DLSA से परामर्श लें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Section 438",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNSS Section 482 replaced CrPC Section 438 from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNSS धारा 482 ने CrPC धारा 438 का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Copy of FIR (if registered on state police/CCTNS portal) or threat/complaint notice",
+        "Proof of innocence/alibi, chats, invoices, or civil dispute documents",
+        "Identity and permanent residence proof for surety readiness",
+        "Any BNSS Sec 35(3) / CrPC 41A notice received from police"
+      ],
+      "hi": [
+        "FIR की कॉपी (यदि दर्ज हो) या मिली हुई शिकायत/धमकी का सबूत",
+        "बेगुनाही, लोकेशन, चैट, बिल या सिविल विवाद के दस्तावेज",
+        "पहचान पत्र व स्थायी पते का प्रमाण (जमानतदार हेतु)",
+        "पुलिस से प्राप्त कोई BNSS 35(3) नोटिस"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Check if an FIR is already filed on your State Police Citizen Portal / CCTNS and consult an advocate or District Legal Services Authority (15100).",
+        "Do not abscond; file a BNSS Section 482 Anticipatory Bail petition in the Sessions Court (or High Court) offering full cooperation.",
+        "If the FIR is in another state, seek Transit Anticipatory Bail as permitted by Supreme Court precedent (Priya Indoria)."
+      ],
+      "hi": [
+        "राज्य पुलिस पोर्टल पर जांचें कि FIR दर्ज है या नहीं, और तुरंत वकील या DLSA (15100) से संपर्क करें।",
+        "जांच से भागें नहीं; सत्र न्यायालय या हाई कोर्ट में BNSS धारा 482 के तहत अग्रिम जमानत की अर्जी दायर करें।",
+        "यदि FIR दूसरे राज्य में है, तो ट्रांजिट अग्रिम जमानत के लिए आवेदन करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Sessions Court / High Court / District Legal Services Authority (DLSA)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      },
+      "hi": {
+        "authority": "सत्र न्यायालय / उच्च न्यायालय / जिला विधिक सेवा प्राधिकरण (DLSA)",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://nalsa.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_arrest_questioning",
+      "police_fir_refused"
+    ],
+    "notice_template": {
+      "en": "Subject: Written Undertaking to Cooperate with Investigation — Reference [FIR/Complaint No.]\n\nTo [Station House Officer / Investigating Officer],\n\nI have come to know of a complaint/FIR against me. I am a law-abiding citizen residing at [Address] and undertake to appear and cooperate fully with the investigation upon formal written notice under BNSS Section 35(3), while seeking appropriate legal remedies before the Court.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: जांच में पूर्ण सहयोग का लिखित आश्वासन — संदर्भ [FIR/शिकायत नं.]\n\nसेवा में [थाना प्रभारी / जांच अधिकारी],\n\nमुझे अपने विरुद्ध शिकायत/FIR की जानकारी मिली है। मैं [पता] का निवासी हूं और जांच में पूर्ण सहयोग करने के लिए तैयार हूं। कृपया BNSS धारा 35(3) के तहत विधिवत लिखित नोटिस जारी करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    }
+  },
+  {
+    "id": "police-seized-vehicle-phone-release",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Releasing Vehicle, Mobile Phone, or Laptop Seized by Police",
+      "hi": "पुलिस द्वारा जब्त गाड़ी, मोबाइल फोन या लैपटॉप वापस छुड़ाने (सुपुर्दगी) की प्रक्रिया"
+    },
+    "situations": {
+      "en": [
+        "Police seized my bike or car in an accident or case and refuse to return it",
+        "Police took my mobile phone or laptop during investigation and are keeping it for months",
+        "How to get superdari release order from Magistrate for seized vehicle",
+        "Traffic police or local thana seized vehicle and is delaying release",
+        "My phone was taken as witness evidence and police won't give it back",
+        "What is the BNSS section replacing CrPC 451 and 457 for property release",
+        "Police keeping seized scooter in open rain ruining it",
+        "How to apply in court to release seized bike or phone"
+      ],
+      "hi": [
+        "एक्सीडेंट या किसी केस में पुलिस ने मेरी बाइक/कार जब्त कर ली है और वापस नहीं दे रही",
+        "पुलिस ने जांच के नाम पर मेरा मोबाइल फोन या लैपटॉप महीनों से थाने में रख लिया है",
+        "थाने में जब्त गाड़ी को कोर्ट से सुपुर्दगी (Superdari) पर कैसे छुड़ाएं",
+        "police ne bike / car / mobile seize kar liya hai, wapas kaise milega",
+        "thana wale vehicle release nahi kar rahe hain, court me application kaise dein",
+        "गवाह के तौर पर पुलिस ने फोन ले लिया और अब लौटा नहीं रही",
+        "CrPC 451/457 की जगह नए कानून BNSS में जब्त संपत्ति छुड़ाने की धारा क्या है",
+        "police seized property release order from magistrate"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Sections 497 & 503 (replaces CrPC 451 & 457)",
+      "passage": "When any property is produced before or seized by police during investigation, the Court may make such order as it thinks fit for the proper custody or delivery of such property to the person entitled to the possession thereof upon executing a bond (superdari).",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Police cannot keep your vehicle, phone, or laptop indefinitely at the police station—Supreme Court (Sunderbhai Ambalal Desai) directs prompt release so vehicles don't rot in custody. File a Superdari application before the jurisdictional Magistrate under BNSS Section 497 (if produced in court) or 503 (if not yet produced).",
+      "hi": "पुलिस आपकी गाड़ी, फोन या लैपटॉप को अनिश्चितकाल तक थाने में सड़ाने के लिए नहीं रख सकती। आप संबंधित मजिस्ट्रेट की अदालत में BNSS धारा 497 या 503 (पहले CrPC 451/457) के तहत सुपुर्दगी (Superdari) का आवेदन देकर अपनी संपत्ति छुड़ा सकते हैं।"
+    },
+    "limits": {
+      "en": "Release conditions (indemnity bond, photographs, or forensic imaging copy for phones) are decided by the Magistrate.",
+      "hi": "सुपुर्दगी की शर्तें (मुचलका, फोटो या फॉरेंसिक कॉपी) मजिस्ट्रेट द्वारा तय की जाती हैं।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Sections 451 & 457",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNSS Sections 497 and 503 replaced CrPC Sections 451 and 457 from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNSS धारा 497 व 503 ने CrPC धारा 451 व 457 का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Police seizure memo (Panchnama) copy",
+        "Vehicle RC, insurance, Driving Licence (for vehicles) or IMEI invoice (for phone/laptop)",
+        "FIR number and Police Station details",
+        "ID proof for furnishing Superdari bond"
+      ],
+      "hi": [
+        "पुलिस जब्ती मेमो (पंचनामा) की कॉपी",
+        "गाड़ी की RC, बीमा, लाइसेंस या फोन/लैपटॉप का IMEI बिल",
+        "FIR नंबर और संबंधित थाने का नाम",
+        "सुपुर्दगी बॉन्ड के लिए पहचान पत्र"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Collect the seizure memo (Panchnama) and FIR/Station Diary number from the police station.",
+        "File a Superdari application before the jurisdictional Judicial Magistrate under BNSS Sec 497 / 503 with RC or purchase bill.",
+        "Once the Magistrate issues the release order (Robkar) and bond is verified, present it at the police station to collect your item."
+      ],
+      "hi": [
+        "थाने से जब्ती मेमो (पंचनामा) और FIR/रोजनामचा नंबर प्राप्त करें।",
+        "संबंधित मजिस्ट्रेट की अदालत में RC या बिल के साथ BNSS धारा 497/503 के तहत सुपुर्दगी आवेदन दें।",
+        "कोर्ट का रिलीज ऑर्डर (रोबकार) मिलने पर थाने में दिखाकर गाड़ी या फोन वापस प्राप्त करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Jurisdictional Judicial Magistrate Court / DLSA Legal Aid",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      },
+      "hi": {
+        "authority": "संबंधित न्यायिक मजिस्ट्रेट न्यायालय / DLSA विधिक सहायता",
+        "helpline": "15100 (NALSA Free Legal Aid)",
+        "url": "https://services.ecourts.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_arrest_questioning"
+    ],
+    "notice_template": {
+      "en": "Subject: Request for Seizure Memo Copy & Forensic Imaging Status — [FIR / DD No.]\n\nTo [Station House Officer, Police Station],\n\nMy [Vehicle Reg No. / Mobile IMEI] was seized on [Date] under [FIR/DD No.]. Kindly provide a copy of the seizure memo and submit your status report promptly to the Hon'ble Magistrate Court so I may seek release on Superdari under BNSS Sec 497/503.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: जब्ती मेमो (पंचनामा) की प्रति व कोर्ट रिपोर्ट भेजने का अनुरोध — [FIR/DD नं.]\n\nसेवा में [थाना प्रभारी, पुलिस स्टेशन],\n\nदिनांक [तारीख] को मेरा [वाहन नंबर / मोबाइल IMEI] जब्त किया गया। कृपया मुझे जब्ती मेमो की प्रति दें और माननीय मजिस्ट्रेट न्यायालय में रिपोर्ट प्रेषित करें ताकि BNSS धारा 497/503 के तहत सुपुर्दगी पर इसे छुड़ाया जा सके।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    }
+  },
+  {
+    "id": "police-women-night-arrest-rule",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Women's Protection Against Night Arrest & Questioning Rights",
+      "hi": "महिलाओं को सूर्यास्त के बाद गिरफ्तारी से सुरक्षा व पूछताछ के अधिकार"
+    },
+    "situations": {
+      "en": [
+        "Police came at 10 PM at night to arrest a woman without a lady officer or Magistrate order",
+        "Can police call a woman to police station late at night for questioning",
+        "Male policemen tried to detain a woman after sunset",
+        "Police calling my wife or sister to thana for witness questioning",
+        "What are women's legal rights during police arrest or search in India",
+        "Lady constable not present while police tried to arrest woman",
+        "Can police arrest a woman after sunset without exceptional Magistrate permission",
+        "Police harassing female family member at night at home"
+      ],
+      "hi": [
+        "रात 10 बजे पुलिस बिना महिला सिपाही या मजिस्ट्रेट के आदेश के महिला को गिरफ्तार करने आ गई",
+        "क्या पुलिस किसी महिला को रात में पूछताछ के लिए थाने बुला सकती है",
+        "सूर्यास्त के बाद पुरुष पुलिसकर्मी महिला को हिरासत में लेने की कोशिश कर रहे हैं",
+        "raat me police mahila ko giraftar karne aayi hai bina magistrate order ke",
+        "kya police mahila ko thane bula sakti hai ya ghar par hi poochtach hogi",
+        "बिना महिला पुलिस अधिकारी के महिला की तलाशी या गिरफ्तारी की जा रही है",
+        "सूर्यास्त के बाद और सूर्योदय से पहले महिला की गिरफ्तारी पर रोक का कानून",
+        "mahila gawah ko poochtach ke liye thane bulana mana hai kya"
+      ]
+    },
+    "source": {
+      "act": "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+      "section": "Sections 43(5), 49 & 179(1) (replaces CrPC 46(4) & 160(1))",
+      "passage": "Save in exceptional circumstances, no woman shall be arrested after sunset and before sunrise, and where such exceptional circumstances exist, the woman police officer shall, by making a written report, obtain the prior permission of the Magistrate. Further, no woman shall be required to attend at any place other than the place in which she resides for witness questioning.",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "plain": {
+      "en": "Under BNSS Section 43(5) (formerly CrPC 46(4)), a woman cannot normally be arrested between sunset and sunrise unless a woman police officer obtains prior written permission from a Judicial Magistrate in exceptional circumstances. Also, under BNSS 179(1), women witnesses cannot be forced to visit a police station.",
+      "hi": "BNSS धारा 43(5) (पहले CrPC 46(4)) के तहत, विशेष परिस्थितियों में मजिस्ट्रेट की पूर्व लिखित अनुमति और महिला पुलिस अधिकारी के बिना किसी महिला को सूर्यास्त के बाद और सूर्योदय से पहले गिरफ्तार नहीं किया जा सकता। साथ ही धारा 179(1) के अनुसार महिला को गवाही के लिए थाने नहीं बुलाया जा सकता।"
+    },
+    "limits": {
+      "en": "Magistrates may grant prior written permission in exceptional urgent cases; call 112/181 immediately if unlawful night detention is attempted.",
+      "hi": "असाधारण मामलों में मजिस्ट्रेट लिखित अनुमति दे सकते हैं; अवैध रात्रि गिरफ्तारी की स्थिति में तुरंत 112/181 पर कॉल करें।"
+    },
+    "status": {
+      "is_replaced_law_alert": true,
+      "replaces": "CrPC Sections 46(4) & 160(1)",
+      "effective_from": "2024-07-01",
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team",
+      "note": {
+        "en": "BNSS Sections 43(5) and 179(1) replaced CrPC Sections 46(4) and 160(1) from 1 July 2024.",
+        "hi": "1 जुलाई 2024 से BNSS धारा 43(5) व 179(1) ने CrPC धारा 46(4) व 160(1) का स्थान लिया है।"
+      }
+    },
+    "evidence": {
+      "en": [
+        "Time-stamped video/CCTV or witness record if police arrive at night",
+        "Badge numbers/names of officers and copy of any notice or Magistrate permission",
+        "112 / 181 call log if emergency helpline was contacted",
+        "Written complaint to SP/DCP and State Women's Commission"
+      ],
+      "hi": [
+        "यदि पुलिस रात में आए तो समय सहित वीडियो/CCTV या गवाहों का विवरण",
+        "पुलिसकर्मियों के नाम/बैज नंबर और किसी लिखित आदेश की कॉपी",
+        "112 या 181 पर की गई कॉल का विवरण",
+        "SP/DCP और महिला आयोग को भेजी गई लिखित शिकायत"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Politely ask whether a woman officer is present and ask to inspect the Magistrate's prior written permission under BNSS Sec 43(5).",
+        "If unlawful night arrest or harassment is attempted, call 112 and 181 (Women Helpline) immediately so a record is logged.",
+        "If a woman is summoned merely for questioning as a witness, cite BNSS Sec 179(1) in writing requesting questioning at her residence."
+      ],
+      "hi": [
+        "विनम्रता से महिला पुलिस अधिकारी की मौजूदगी व BNSS धारा 43(5) के तहत मजिस्ट्रेट की लिखित अनुमति दिखाने को कहें।",
+        "अवैध गिरफ्तारी या दबाव होने पर तुरंत 112 व 181 (महिला हेल्पलाइन) पर कॉल करें।",
+        "यदि गवाही के लिए थाने बुलाया जाए, तो BNSS धारा 179(1) का हवाला देकर घर पर ही बयान दर्ज करने का लिखित अनुरोध करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Emergency 112 / Women Helpline 181 / SP or DCP / National Commission for Women",
+        "helpline": "181 / 112 / 7827170170",
+        "url": "https://ncw.nic.in/"
+      },
+      "hi": {
+        "authority": "आपातकाल 112 / महिला हेल्पलाइन 181 / SP-DCP / राष्ट्रीय महिला आयोग",
+        "helpline": "181 / 112 / 7827170170",
+        "url": "https://ncw.nic.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_arrest_questioning"
+    ],
+    "notice_template": {
+      "en": "Subject: Request for Questioning at Residence under BNSS Sec 179(1) / Compliance with BNSS Sec 43(5)\n\nTo [Station House Officer / Investigating Officer],\n\nWith reference to notice/call dated [Date], [Name] is a woman residing at [Address]. Under Section 179(1) of BNSS, 2023, no woman shall be required to attend at any place other than her residence for questioning. Further, Section 43(5) prohibits night arrest without exceptional prior Magistrate order. Kindly record any statement at her residence during daytime in presence of family.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: BNSS धारा 179(1) के अंतर्गत निवास स्थान पर ही बयान दर्ज करने का अनुरोध\n\nसेवा में [थाना प्रभारी / जांच अधिकारी],\n\nदिनांक [तारीख] के संदर्भ में, [महिला का नाम] निवासी [पता] हैं। BNSS, 2023 की धारा 179(1) के तहत किसी महिला को गवाही/पूछताछ के लिए निवास स्थान से बाहर नहीं बुलाया जा सकता। कृपया दिन के समय घर पर ही बयान दर्ज करें।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    }
+  },
+  {
+    "id": "police-passport-police-verification-delay",
+    "category": "police",
+    "jurisdiction": "IN",
+    "title": {
+      "en": "Passport Police Verification Stuck, Delayed, or Bribe Demanded",
+      "hi": "पासपोर्ट पुलिस वेरिफिकेशन अटकने, देरी होने या रिश्वत मांगने पर शिकायत"
+    },
+    "situations": {
+      "en": [
+        "Local constable is delaying my passport police verification and hinting for bribe",
+        "Passport status shows pending for police verification for over 2 months",
+        "Police submitted adverse report arbitrarily even though I live at that address",
+        "Constable asking for illegal money to clear passport verification",
+        "Passport stuck at SP office after police verification completed",
+        "Where to complain if passport police verification is delayed beyond 21 days",
+        "Police demanding irrelevant documents or bribe for passport report",
+        "My job visa is getting delayed because police verification is pending"
+      ],
+      "hi": [
+        "लोकल पुलिस वाला पासपोर्ट वेरिफिकेशन रोककर रिश्वत का इशारा कर रहा है",
+        "दो महीने से मेरा पासपोर्ट पुलिस वेरिफिकेशन पर अटका हुआ है",
+        "सही पते पर रहने के बाद भी पुलिस ने गलत एडवर्स रिपोर्ट लगा दी",
+        "passport police verification me constable paise maang raha hai",
+        "2 mahine se passport verification pending hai, kahan complain karein",
+        "पुलिस वेरिफिकेशन पूरा होने के बाद भी SP ऑफिस से रिपोर्ट आगे नहीं बढ़ रही",
+        "वीजा/नौकरी में देरी हो रही है क्योंकि पासपोर्ट वेरिफिकेशन लटका है",
+        "passport adverse police report ko kaise challenge karein"
+      ]
+    },
+    "source": {
+      "act": "Passports Act, 1967 & Prevention of Corruption Act, 1988 + CPGRAMS Citizen Charter",
+      "section": "MEA Citizen Charter (21-Day Verification) & Sec 7 PC Act",
+      "passage": "Under the Ministry of External Affairs Passport Seva Citizen Charter, police verification reports are targeted within 21 days; demanding any gratification for performing official duty is an offence under Section 7 of the Prevention of Corruption Act, 1988.",
+      "url": "https://passportindia.gov.in/"
+    },
+    "plain": {
+      "en": "Passport police verification should ordinarily be completed within 21 days. Never pay a bribe—if delayed or if an arbitrary adverse report is filed, escalate to the District SP/DCP Passport Cell, Regional Passport Office (RPO), CPGRAMS (pgportal.gov.in), or State Anti-Corruption Bureau if bribed.",
+      "hi": "पासपोर्ट पुलिस वेरिफिकेशन सामान्यतः 21 दिनों में पूरा होना चाहिए। कभी भी रिश्वत न दें—देरी या गलत रिपोर्ट पर जिला SP/DCP पासपोर्ट सेल, क्षेत्रीय पासपोर्ट कार्यालय (RPO) और CPGRAMS (pgportal.gov.in) पर शिकायत दर्ज करें; रिश्वत मांगने पर एंटी-करप्शन ब्यूरो (1064) को सूचित करें।"
+    },
+    "limits": {
+      "en": "Pending criminal court cases require court permission (NOC) under Passports Act Section 6(2)(f) / GSR 570(E).",
+      "hi": "यदि कोई आपराधिक मामला न्यायालय में लंबित है, तो पासपोर्ट के लिए कोर्ट की अनुमति (NOC) आवश्यक होती है।"
+    },
+    "status": {
+      "is_replaced_law_alert": false,
+      "replaces": null,
+      "effective_from": null,
+      "checked_on": "2026-12-17",
+      "reviewed_by": "NyayaSetu Team"
+    },
+    "evidence": {
+      "en": [
+        "Passport File Number and submission receipt from Passport Seva Kendra",
+        "Online status tracker screenshots showing dates of police dispatch/pending days",
+        "Address proof (Aadhaar, utility bill, registered rent agreement) shown during verification",
+        "Call/audio/message proof if any bribe was demanded"
+      ],
+      "hi": [
+        "पासपोर्ट फाइल नंबर और पासपोर्ट सेवा केंद्र की रसीद",
+        "ऑनलाइन स्टेटस ट्रैकर का स्क्रीनशॉट जिसमें देरी के दिन दिखें",
+        "पते का प्रमाण (आधार, बिजली बिल या रजिस्टर्ड रेंट एग्रीमेंट)",
+        "रिश्वत मांगने पर कॉल/मैसेज का कोई प्रमाण"
+      ]
+    },
+    "steps": {
+      "en": [
+        "Visit or email the District SP/DCP Passport Verification Cell with your File Number and address proof.",
+        "File a grievance on CPGRAMS (pgportal.gov.in -> Ministry of External Affairs / State Home Dept) and Passport Seva Grievance.",
+        "If a bribe is demanded, report to the State Anti-Corruption Bureau / Vigilance helpline (1064 in most states) or CBI ACB."
+      ],
+      "hi": [
+        "फाइल नंबर व पते के सबूत के साथ जिला SP/DCP पासपोर्ट सेल में लिखित शिकायत दें।",
+        "CPGRAMS (pgportal.gov.in) और Passport Seva शिकायत पोर्टल पर ऑनलाइन शिकायत दर्ज करें।",
+        "यदि रिश्वत मांगी जा रही है, तो राज्य एंटी-करप्शन ब्यूरो / विजिलेंस हेल्पलाइन (1064) पर रिपोर्ट करें।"
+      ]
+    },
+    "where_to_go": {
+      "en": {
+        "authority": "Regional Passport Office (RPO) / District SP Passport Cell / CPGRAMS / ACB (1064)",
+        "helpline": "1800-258-1800 / 1064",
+        "url": "https://pgportal.gov.in/"
+      },
+      "hi": {
+        "authority": "क्षेत्रीय पासपोर्ट कार्यालय (RPO) / जिला SP पासपोर्ट सेल / CPGRAMS / ACB (1064)",
+        "helpline": "1800-258-1800 / 1064",
+        "url": "https://pgportal.gov.in/"
+      }
+    },
+    "clarify_chips": [
+      "police_fir_refused"
+    ],
+    "notice_template": {
+      "en": "Subject: Urgent Grievance for Delayed / Adverse Passport Police Verification — File No. [File Number]\n\nTo [Superintendent of Police / Regional Passport Officer],\n\nMy passport application (File No. [File Number]) submitted on [Date] has been pending police verification for over 21 days [or received an inaccurate adverse report despite valid residence proof]. Attached are my residence documents. Kindly expedite re-verification and update the report on the Passport Seva portal.\n\nSincerely,\n[Your Name]\n[Phone / Date]",
+      "hi": "विषय: पासपोर्ट पुलिस वेरिफिकेशन में अत्यधिक देरी / गलत रिपोर्ट पर शिकायत — फाइल नं. [फाइल नंबर]\n\nसेवा में [पुलिस अधीक्षक / क्षेत्रीय पासपोर्ट अधिकारी],\n\nमेरा पासपोर्ट आवेदन (फाइल नं. [फाइल नंबर], दिनांक [तारीख]) 21 दिनों से अधिक समय से पुलिस वेरिफिकेशन के लिए लंबित है [अथवा सही पते के बावजूद गलत रिपोर्ट लगी है]। कृपया संलग्न दस्तावेजों के आधार पर शीघ्र रिपोर्ट अपडेट कराएं।\n\nभवदीय,\n[आपका नाम]\n[मोबाइल / दिनांक]"
+    },
+    "time_limit_days": 21,
+    "time_limit_note": {
+      "en": "Standard Passport Seva Citizen Charter target for police verification is 21 days.",
+      "hi": "पासपोर्ट सेवा नागरिक चार्टर के अनुसार पुलिस वेरिफिकेशन का मानक समय 21 दिन है।"
+    }
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ex-wage-hi",
+    "text": "Mere employer ne 3 mahine se salary nahi di",
+    "lang": "hi",
+    "state": "IN",
+    "expected_category": "wages",
+    "label": {
+      "en": "Unpaid salary (Hinglish)",
+      "hi": "3 महीने से वेतन न मिलना (हिंग्लिश)"
+    }
+  },
+  {
+    "id": "ex-wage-en",
+    "text": "I resigned last month and my company still has not paid my full and final settlement",
+    "lang": "en",
+    "state": "IN",
+    "expected_category": "wages",
+    "label": {
+      "en": "Final dues after resignation",
+      "hi": "नौकरी छोड़ने के बाद FnF बकाया"
+    }
+  },
+  {
+    "id": "ex-consumer-en",
+    "text": "I paid online for a smartphone that arrived broken and the seller refuses a refund",
+    "lang": "en",
+    "state": "IN",
+    "expected_category": "consumer",
+    "label": {
+      "en": "Defective item & refund refused",
+      "hi": "खराब सामान व रिफंड से इनकार"
+    }
+  },
+  {
+    "id": "ex-cyber-hi",
+    "text": "बिना ओटीपी बताए मेरे बैंक खाते से यूपीआई द्वारा पैसे कट गए हैं",
+    "lang": "hi",
+    "state": "IN",
+    "expected_category": "cyber",
+    "label": {
+      "en": "Unauthorized UPI debit (Hindi)",
+      "hi": "बिना ओटीपी यूपीआई फ्रॉड (हिंदी)"
+    }
+  },
+  {
+    "id": "ex-police-en",
+    "text": "The local police station refused to register my FIR saying the theft happened in another city",
+    "lang": "en",
+    "state": "IN",
+    "expected_category": "police",
+    "label": {
+      "en": "Zero FIR / FIR refusal",
+      "hi": "जीरो एफआईआर व थाने का इनकार"
+    }
+  },
+  {
+    "id": "ex-rent-mh",
+    "text": "My Pune landlord has cut off water supply and refuses to return my security deposit",
+    "lang": "en",
+    "state": "MH",
+    "expected_category": "rent",
+    "label": {
+      "en": "Maharashtra rent & water cut",
+      "hi": "महाराष्ट्र किराया व पानी बंद विवाद"
+    }
+  }
+]

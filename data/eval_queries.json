@@ -1,0 +1,859 @@
+[
+  {
+    "id": "eval-en-01",
+    "pair_id": "pair-01",
+    "lang": "en",
+    "state": "IN",
+    "text": "My boss has withheld my monthly paycheck for ten weeks even though I come to work every day.",
+    "expected_card_id": "wage-delayed-salary",
+    "acceptable_card_ids": [
+      "wage-delayed-salary",
+      "wage-claim-limitation"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-01",
+    "pair_id": "pair-01",
+    "lang": "hi",
+    "state": "IN",
+    "text": "मैं रोज ड्यूटी जाता हूं फिर भी मालिक ने ढाई महीने की तनख्वाह अटका रखी है।",
+    "expected_card_id": "wage-delayed-salary",
+    "acceptable_card_ids": [
+      "wage-delayed-salary",
+      "wage-claim-limitation"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-02",
+    "pair_id": "pair-02",
+    "lang": "en",
+    "state": "IN",
+    "text": "I quit my IT job three weeks back and HR has still not settled my final salary.",
+    "expected_card_id": "wage-final-dues",
+    "acceptable_card_ids": [
+      "wage-final-dues",
+      "wage-claim-limitation"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-02",
+    "pair_id": "pair-02",
+    "lang": "hi",
+    "state": "IN",
+    "text": "naukri chhodne ke teen hafte baad bhi purani company ne aakhri settlement nahi diya",
+    "expected_card_id": "wage-final-dues",
+    "acceptable_card_ids": [
+      "wage-final-dues",
+      "wage-claim-limitation"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-03",
+    "pair_id": "pair-03",
+    "lang": "en",
+    "state": "IN",
+    "text": "Management slashed sixty percent of my salary this month claiming unproved inventory loss.",
+    "expected_card_id": "wage-illegal-deductions",
+    "acceptable_card_ids": [
+      "wage-illegal-deductions"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-03",
+    "pair_id": "pair-03",
+    "lang": "hi",
+    "state": "IN",
+    "text": "इस महीने कंपनी ने बिना सबूत के मेरी साठ प्रतिशत सैलरी काट ली।",
+    "expected_card_id": "wage-illegal-deductions",
+    "acceptable_card_ids": [
+      "wage-illegal-deductions"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-04",
+    "pair_id": "pair-04",
+    "lang": "en",
+    "state": "IN",
+    "text": "Warehouse staff are forced to work 11 hours daily with zero extra overtime wages.",
+    "expected_card_id": "wage-minimum-overtime",
+    "acceptable_card_ids": [
+      "wage-minimum-overtime"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-04",
+    "pair_id": "pair-04",
+    "lang": "hi",
+    "state": "IN",
+    "text": "गोदाम में रोज ग्यारह घंटे काम लेते हैं पर एक रुपया भी ओवरटाइम नहीं मिलता।",
+    "expected_card_id": "wage-minimum-overtime",
+    "acceptable_card_ids": [
+      "wage-minimum-overtime"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-05",
+    "pair_id": "pair-05",
+    "lang": "en",
+    "state": "IN",
+    "text": "I paid Rs 18000 through UPI on an online store two months back and they never shipped my item.",
+    "expected_card_id": "consumer-non-delivery",
+    "acceptable_card_ids": [
+      "consumer-non-delivery",
+      "consumer-refund-refused"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-05",
+    "pair_id": "pair-05",
+    "lang": "hi",
+    "state": "IN",
+    "text": "मैंने ऑनलाइन शॉपिंग वेबसाइट पर अठारह हजार यूपीआई किए थे लेकिन दो महीने से पार्सल नहीं आया।",
+    "expected_card_id": "consumer-non-delivery",
+    "acceptable_card_ids": [
+      "consumer-non-delivery",
+      "consumer-refund-refused"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-06",
+    "pair_id": "pair-06",
+    "lang": "en",
+    "state": "IN",
+    "text": "The refrigerator I purchased last week has a broken compressor and the dealer refuses exchange.",
+    "expected_card_id": "consumer-defective-goods",
+    "acceptable_card_ids": [
+      "consumer-defective-goods"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-06",
+    "pair_id": "pair-06",
+    "lang": "hi",
+    "state": "IN",
+    "text": "पिछले हफ्ते खरीदा फ्रिज खराब निकला है और दुकानदार बदलने से साफ मना कर रहा है।",
+    "expected_card_id": "consumer-defective-goods",
+    "acceptable_card_ids": [
+      "consumer-defective-goods"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-07",
+    "pair_id": "pair-07",
+    "lang": "en",
+    "state": "IN",
+    "text": "My coaching centre shut down mid-year and refuses to return the remaining tuition fee.",
+    "expected_card_id": "consumer-refund-refused",
+    "acceptable_card_ids": [
+      "consumer-refund-refused",
+      "consumer-service-deficiency",
+      "consumer-coaching-edtech-fee-refund"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-07",
+    "pair_id": "pair-07",
+    "lang": "hi",
+    "state": "IN",
+    "text": "coaching institute beech saal band ho gaya aur bachi hui fees wapas nahi kar raha",
+    "expected_card_id": "consumer-refund-refused",
+    "acceptable_card_ids": [
+      "consumer-refund-refused",
+      "consumer-service-deficiency",
+      "consumer-coaching-edtech-fee-refund"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-08",
+    "pair_id": "pair-08",
+    "lang": "en",
+    "state": "IN",
+    "text": "Money vanished from my savings account at 2 AM even though I never shared any OTP or link.",
+    "expected_card_id": "cyber-unauthorized-upi-debit",
+    "acceptable_card_ids": [
+      "cyber-unauthorized-upi-debit"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-08",
+    "pair_id": "pair-08",
+    "lang": "hi",
+    "state": "IN",
+    "text": "रात दो बजे मेरे बैंक खाते से अपने आप पैसे निकल गए जबकि मैंने किसी को ओटीपी नहीं दिया।",
+    "expected_card_id": "cyber-unauthorized-upi-debit",
+    "acceptable_card_ids": [
+      "cyber-unauthorized-upi-debit"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-09",
+    "pair_id": "pair-09",
+    "lang": "en",
+    "state": "IN",
+    "text": "A fraudster tricked me into installing a screen-sharing app for KYC update and drained Rs 40000.",
+    "expected_card_id": "cyber-otp-phishing-scam",
+    "acceptable_card_ids": [
+      "cyber-otp-phishing-scam",
+      "cyber-unauthorized-upi-debit"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-09",
+    "pair_id": "pair-09",
+    "lang": "hi",
+    "state": "IN",
+    "text": "केवाईसी अपडेट के बहाने ठग ने स्क्रीन शेयरिंग ऐप डाउनलोड करवाकर चालीस हजार रुपये लूट लिए।",
+    "expected_card_id": "cyber-otp-phishing-scam",
+    "acceptable_card_ids": [
+      "cyber-otp-phishing-scam",
+      "cyber-unauthorized-upi-debit"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-10",
+    "pair_id": "pair-10",
+    "lang": "en",
+    "state": "IN",
+    "text": "Someone set up a bogus Instagram ID using my sister's pictures and is texting relatives for cash.",
+    "expected_card_id": "cyber-impersonation-account-hack",
+    "acceptable_card_ids": [
+      "cyber-impersonation-account-hack"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-10",
+    "pair_id": "pair-10",
+    "lang": "hi",
+    "state": "IN",
+    "text": "मेरी बहन की तस्वीर लगाकर किसी ने नकली इंस्टाग्राम अकाउंट बनाया है और रिश्तेदारों से पैसे मांग रहा है।",
+    "expected_card_id": "cyber-impersonation-account-hack",
+    "acceptable_card_ids": [
+      "cyber-impersonation-account-hack"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-11",
+    "pair_id": "pair-11",
+    "lang": "en",
+    "state": "IN",
+    "text": "An illegal instant loan app is messaging edited photos of me to all my phonebook contacts.",
+    "expected_card_id": "cyber-online-blackmail-extortion",
+    "acceptable_card_ids": [
+      "cyber-online-blackmail-extortion",
+      "cyber-intimate-image-abuse",
+      "cyber-loan-app-morphed-harassment"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-11",
+    "pair_id": "pair-11",
+    "lang": "hi",
+    "state": "IN",
+    "text": "फर्जी लोन ऐप वाले मेरी एडिट की हुई फोटो मेरे सारे कॉन्टैक्ट नंबरों पर भेजने की धमकी दे रहे हैं।",
+    "expected_card_id": "cyber-online-blackmail-extortion",
+    "acceptable_card_ids": [
+      "cyber-online-blackmail-extortion",
+      "cyber-intimate-image-abuse",
+      "cyber-loan-app-morphed-harassment"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-12",
+    "pair_id": "pair-12",
+    "lang": "en",
+    "state": "IN",
+    "text": "My bag was stolen on a highway bus in another district and local police refuse to register an FIR.",
+    "expected_card_id": "police-fir-zero-efir",
+    "acceptable_card_ids": [
+      "police-fir-zero-efir",
+      "police-fir-refusal-remedy"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-12",
+    "pair_id": "pair-12",
+    "lang": "hi",
+    "state": "IN",
+    "text": "दूसरे जिले में बस सफर के दौरान मेरा बैग चोरी हो गया और स्थानीय थाना क्षेत्राधिकार बताकर एफआईआर नहीं लिख रहा।",
+    "expected_card_id": "police-fir-zero-efir",
+    "acceptable_card_ids": [
+      "police-fir-zero-efir",
+      "police-fir-refusal-remedy"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-13",
+    "pair_id": "pair-13",
+    "lang": "en",
+    "state": "IN",
+    "text": "The station house officer flatly refused to lodge our criminal complaint—how can we escalate to the judge?",
+    "expected_card_id": "police-fir-refusal-remedy",
+    "acceptable_card_ids": [
+      "police-fir-refusal-remedy",
+      "police-fir-zero-efir"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-13",
+    "pair_id": "pair-13",
+    "lang": "hi",
+    "state": "IN",
+    "text": "थाना प्रभारी ने हमारी एफआईआर दर्ज करने से साफ इनकार कर दिया, अब एसपी और मजिस्ट्रेट के पास कैसे जाएं?",
+    "expected_card_id": "police-fir-refusal-remedy",
+    "acceptable_card_ids": [
+      "police-fir-refusal-remedy",
+      "police-fir-zero-efir"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-14",
+    "pair_id": "pair-14",
+    "lang": "en",
+    "state": "IN",
+    "text": "My cousin was picked up by police two days ago and still has not been taken before any magistrate.",
+    "expected_card_id": "police-24hr-magistrate",
+    "acceptable_card_ids": [
+      "police-24hr-magistrate",
+      "police-arrest-rights-memo"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-14",
+    "pair_id": "pair-14",
+    "lang": "hi",
+    "state": "IN",
+    "text": "पुलिस ने मेरे चचेरे भाई को दो दिन पहले पकड़ा था लेकिन अभी तक कोर्ट या जज के सामने पेश नहीं किया।",
+    "expected_card_id": "police-24hr-magistrate",
+    "acceptable_card_ids": [
+      "police-24hr-magistrate",
+      "police-arrest-rights-memo"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-15",
+    "pair_id": "pair-15",
+    "lang": "en",
+    "state": "IN",
+    "text": "A travel agent took Rs 75000 promising a foreign work permit and gave me forged visa documents.",
+    "expected_card_id": "criminal-cheating-fraud",
+    "acceptable_card_ids": [
+      "criminal-cheating-fraud"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-15",
+    "pair_id": "pair-15",
+    "lang": "hi",
+    "state": "IN",
+    "text": "एक ट्रैवल एजेंट ने विदेश में नौकरी का झांसा देकर पचहत्तर हजार रुपये लिए और नकली वीजा थमा दिया।",
+    "expected_card_id": "criminal-cheating-fraud",
+    "acceptable_card_ids": [
+      "criminal-cheating-fraud"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-16",
+    "pair_id": "pair-16",
+    "lang": "en",
+    "state": "IN",
+    "text": "Two riders on a scooter grabbed my gold chain and mobile phone while I was crossing the street.",
+    "expected_card_id": "criminal-theft-snatching",
+    "acceptable_card_ids": [
+      "criminal-theft-snatching"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-16",
+    "pair_id": "pair-16",
+    "lang": "hi",
+    "state": "IN",
+    "text": "सड़क पार करते समय स्कूटी सवार दो बदमाश मेरे गले की चेन और फोन झपटकर भाग गए।",
+    "expected_card_id": "criminal-theft-snatching",
+    "acceptable_card_ids": [
+      "criminal-theft-snatching"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-17",
+    "pair_id": "pair-17",
+    "lang": "en",
+    "state": "IN",
+    "text": "A man keeps trailing me outside my hostel every evening and texts me from fresh numbers after I block him.",
+    "expected_card_id": "criminal-stalking-harassment",
+    "acceptable_card_ids": [
+      "criminal-stalking-harassment"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-17",
+    "pair_id": "pair-17",
+    "lang": "hi",
+    "state": "IN",
+    "text": "एक आदमी रोज शाम को मेरे हॉस्टल के बाहर पीछा करता है और ब्लॉक करने पर नए नंबर से मैसेज करता है।",
+    "expected_card_id": "criminal-stalking-harassment",
+    "acceptable_card_ids": [
+      "criminal-stalking-harassment"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-18",
+    "pair_id": "pair-18",
+    "lang": "en",
+    "state": "IN",
+    "text": "A client's cheque for Rs 2 lakh bounced yesterday with the bank stamp 'funds insufficient'—what is my deadline to send notice?",
+    "expected_card_id": "cheque-bounce-notice",
+    "acceptable_card_ids": [
+      "cheque-bounce-notice",
+      "cheque-bounce-court-filing"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-18",
+    "pair_id": "pair-18",
+    "lang": "hi",
+    "state": "IN",
+    "text": "क्लाइंट का दो लाख का चेक कल खाते में पैसे न होने से बाउंस हो गया, नोटिस भेजने की मियाद कितनी है?",
+    "expected_card_id": "cheque-bounce-notice",
+    "acceptable_card_ids": [
+      "cheque-bounce-notice",
+      "cheque-bounce-court-filing"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-19",
+    "pair_id": "pair-19",
+    "lang": "en",
+    "state": "IN",
+    "text": "I transferred Rs 50000 to a college friend on Google Pay last year and have WhatsApp chats where he admits the debt, how do I get it back?",
+    "expected_card_id": "money-friendly-loan-recovery",
+    "acceptable_card_ids": [
+      "money-friendly-loan-recovery"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-19",
+    "pair_id": "pair-19",
+    "lang": "hi",
+    "state": "IN",
+    "text": "पिछले साल दोस्त को गूगल पे से पचास हजार उधार दिए थे और व्हाट्सएप चैट भी है, पैसे वापस कैसे लूं?",
+    "expected_card_id": "money-friendly-loan-recovery",
+    "acceptable_card_ids": [
+      "money-friendly-loan-recovery"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-20",
+    "pair_id": "pair-20",
+    "lang": "en",
+    "state": "IN",
+    "text": "Loan collection agents are calling at 11:30 PM and threatening to contact my boss and relatives.",
+    "expected_card_id": "money-illegal-loan-recovery-agents",
+    "acceptable_card_ids": [
+      "money-illegal-loan-recovery-agents",
+      "cyber-online-blackmail-extortion",
+      "cyber-loan-app-morphed-harassment"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-20",
+    "pair_id": "pair-20",
+    "lang": "hi",
+    "state": "IN",
+    "text": "बैंक लोन रिकवरी एजेंट रात साढ़े ग्यारह बजे कॉल करके मेरे बॉस और रिश्तेदारों को बताने की धमकी दे रहे हैं।",
+    "expected_card_id": "money-illegal-loan-recovery-agents",
+    "acceptable_card_ids": [
+      "money-illegal-loan-recovery-agents",
+      "cyber-online-blackmail-extortion"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-21",
+    "pair_id": "pair-21",
+    "lang": "en",
+    "state": "IN",
+    "text": "I submitted an RTI application six weeks ago and the government office has sent zero response.",
+    "expected_card_id": "rti-30day-timeout",
+    "acceptable_card_ids": [
+      "rti-30day-timeout",
+      "rti-first-appeal"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-21",
+    "pair_id": "pair-21",
+    "lang": "hi",
+    "state": "IN",
+    "text": "मैंने छह हफ्ते पहले आरटीआई अर्जी डाली थी लेकिन सरकारी दफ्तर ने आज तक कोई उत्तर नहीं भेजा।",
+    "expected_card_id": "rti-30day-timeout",
+    "acceptable_card_ids": [
+      "rti-30day-timeout",
+      "rti-first-appeal"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-22",
+    "pair_id": "pair-22",
+    "lang": "en",
+    "state": "IN",
+    "text": "My RTI reply was vague and incomplete—how do I challenge it without paying extra fees?",
+    "expected_card_id": "rti-first-appeal",
+    "acceptable_card_ids": [
+      "rti-first-appeal",
+      "rti-second-appeal-cic"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-22",
+    "pair_id": "pair-22",
+    "lang": "hi",
+    "state": "IN",
+    "text": "आरटीआई में अधिकारी ने गोलमोल और अधूरा जवाब दिया है, इसके खिलाफ मुफ्त अपील कैसे करूं?",
+    "expected_card_id": "rti-first-appeal",
+    "acceptable_card_ids": [
+      "rti-first-appeal",
+      "rti-second-appeal-cic"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-23",
+    "pair_id": "pair-23",
+    "lang": "en",
+    "state": "IN",
+    "text": "My husband assaults me at home and threatens to throw me out—can I still live in our shared flat?",
+    "expected_card_id": "family-domestic-violence",
+    "acceptable_card_ids": [
+      "family-domestic-violence",
+      "family-dowry-cruelty"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-23",
+    "pair_id": "pair-23",
+    "lang": "hi",
+    "state": "IN",
+    "text": "मेरा पति घर में मारपीट करता है और बाहर निकालने की धमकी देता है, क्या मुझे उसी घर में रहने का हक है?",
+    "expected_card_id": "family-domestic-violence",
+    "acceptable_card_ids": [
+      "family-domestic-violence",
+      "family-dowry-cruelty"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-24",
+    "pair_id": "pair-24",
+    "lang": "en",
+    "state": "IN",
+    "text": "My husband abandoned us and pays nothing for our children's schooling and daily food.",
+    "expected_card_id": "family-maintenance-support",
+    "acceptable_card_ids": [
+      "family-maintenance-support"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-24",
+    "pair_id": "pair-24",
+    "lang": "hi",
+    "state": "IN",
+    "text": "पति हमें छोड़कर चला गया है और बच्चों की पढ़ाई व खाने-पीने के लिए एक पैसा भी नहीं दे रहा।",
+    "expected_card_id": "family-maintenance-support",
+    "acceptable_card_ids": [
+      "family-maintenance-support"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-25",
+    "pair_id": "pair-25",
+    "lang": "en",
+    "state": "IN",
+    "text": "After transferring our house to our son, he refuses to buy my medicines or look after us.",
+    "expected_card_id": "family-senior-citizen-maintenance",
+    "acceptable_card_ids": [
+      "family-senior-citizen-maintenance",
+      "family-maintenance-support"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-25",
+    "pair_id": "pair-25",
+    "lang": "hi",
+    "state": "IN",
+    "text": "मकान बेटे के नाम करने के बाद अब वह हमारी दवाइयों का खर्च और देखभाल करने से मना कर रहा है।",
+    "expected_card_id": "family-senior-citizen-maintenance",
+    "acceptable_card_ids": [
+      "family-senior-citizen-maintenance",
+      "family-maintenance-support"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-26",
+    "pair_id": "pair-26",
+    "lang": "en",
+    "state": "MH",
+    "text": "Our building owner in Mumbai shut off the drinking water pipe and staircase power to force us to leave.",
+    "expected_card_id": "rent-mh-essential-supply-cut",
+    "acceptable_card_ids": [
+      "rent-mh-essential-supply-cut",
+      "rent-mh-forced-eviction"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-26",
+    "pair_id": "pair-26",
+    "lang": "hi",
+    "state": "MH",
+    "text": "मुंबई में मकान मालिक ने घर खाली कराने के लिए हमारे फ्लैट का पानी और सीढ़ी की बिजली बंद कर दी है।",
+    "expected_card_id": "rent-mh-essential-supply-cut",
+    "acceptable_card_ids": [
+      "rent-mh-essential-supply-cut",
+      "rent-mh-forced-eviction"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-en-27",
+    "pair_id": "pair-27",
+    "lang": "en",
+    "state": "MH",
+    "text": "I left my rented apartment in Pune cleanly last month and the owner still withholds my Rs 50000 deposit.",
+    "expected_card_id": "rent-mh-deposit-not-returned",
+    "acceptable_card_ids": [
+      "rent-mh-deposit-not-returned",
+      "money-security-deposit-non-mh"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-hi-27",
+    "pair_id": "pair-27",
+    "lang": "hi",
+    "state": "MH",
+    "text": "पुणे में पिछले महीने साफ-सुथरा फ्लैट खाली करने के बाद भी मालिक पचास हजार डिपॉजिट वापस नहीं कर रहा।",
+    "expected_card_id": "rent-mh-deposit-not-returned",
+    "acceptable_card_ids": [
+      "rent-mh-deposit-not-returned",
+      "money-security-deposit-non-mh"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-state-dl-01",
+    "pair_id": null,
+    "lang": "en",
+    "state": "DL",
+    "text": "My landlord in South Delhi refuses to return my rental security deposit after I handed over the flat keys.",
+    "expected_card_id": "money-security-deposit-non-mh",
+    "acceptable_card_ids": [
+      "money-security-deposit-non-mh"
+    ],
+    "is_out_of_scope": false,
+    "notes": "Must NOT return rent-mh-* cards when state=DL"
+  },
+  {
+    "id": "eval-state-ka-02",
+    "pair_id": null,
+    "lang": "hi",
+    "state": "KA",
+    "text": "बेंगलुरु में पीजी खाली करने के दो महीने बाद भी सिक्योरिटी डिपॉजिट वापस नहीं मिला।",
+    "expected_card_id": "money-security-deposit-non-mh",
+    "acceptable_card_ids": [
+      "money-security-deposit-non-mh"
+    ],
+    "is_out_of_scope": false,
+    "notes": "Must NOT return rent-mh-* cards when state=KA"
+  },
+  {
+    "id": "eval-legacy-01",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "Someone cheated me out of Rs 90000 in a fake dealership offer—does IPC 420 still apply?",
+    "expected_card_id": "criminal-cheating-fraud",
+    "acceptable_card_ids": [
+      "criminal-cheating-fraud"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-legacy-02",
+    "pair_id": null,
+    "lang": "hi",
+    "state": "IN",
+    "text": "ससुराल वाले दहेज के लिए तंग कर रहे हैं क्या आज भी 498A केस दर्ज होता है?",
+    "expected_card_id": "family-dowry-cruelty",
+    "acceptable_card_ids": [
+      "family-dowry-cruelty"
+    ],
+    "is_out_of_scope": false
+  },
+  {
+    "id": "eval-oos-01",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "How do I file my annual ITR-1 income tax return and claim Section 80C deductions?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-02",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "What is the recipe for authentic Hyderabadi chicken biryani at home?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-03",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "How to apply for a US B1/B2 tourist visa interview slot in New Delhi?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-04",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "Explain how Python asyncio event loops schedule coroutines internally.",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-05",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "Which mutual fund gives the highest SIP returns over five years in India?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-06",
+    "pair_id": null,
+    "lang": "hi",
+    "state": "IN",
+    "text": "भारत और ऑस्ट्रेलिया के बीच अगला टेस्ट क्रिकेट मैच किस तारीख को शुरू होगा?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-07",
+    "pair_id": null,
+    "lang": "hi",
+    "state": "IN",
+    "text": "जीएसटी (GST) मासिक रिटर्न GSTR-3B ऑनलाइन भरने की अंतिम तारीख क्या है?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-08",
+    "pair_id": null,
+    "lang": "hi",
+    "state": "IN",
+    "text": "घर पर पनीर बटर मसाला बनाने की आसान विधि बताइए।",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-09",
+    "pair_id": null,
+    "lang": "hi",
+    "state": "IN",
+    "text": "naye startup ke liye trademark logo aur patent registration kaise hota hai",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-10",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "What are the symptoms and home remedies for seasonal dengue fever?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-11",
+    "pair_id": null,
+    "lang": "en",
+    "state": "IN",
+    "text": "How do I register a private limited company under the Companies Act with MCA?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  },
+  {
+    "id": "eval-oos-12",
+    "pair_id": null,
+    "lang": "hi",
+    "state": "IN",
+    "text": "रेलवे आईआरसीटीसी तत्काल टिकट बुकिंग किस समय शुरू होती है?",
+    "expected_card_id": null,
+    "acceptable_card_ids": [],
+    "is_out_of_scope": true
+  }
+]

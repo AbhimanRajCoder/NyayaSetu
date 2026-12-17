@@ -1,0 +1,246 @@
+{
+  "keyword_baseline": {
+    "threshold": 0.15,
+    "in_scope_total": 58,
+    "oos_total": 12,
+    "rank1_exact_pct": 69.0,
+    "rank1_acceptable_pct": 74.1,
+    "top3_recall_pct": 87.9,
+    "mrr": 0.7989,
+    "pair_consistency_pct": 44.4,
+    "oos_refusal_pct": 58.3,
+    "false_refusals": 7,
+    "mh_state_leaks": 0,
+    "failures": [
+      {
+        "id": "eval-hi-02",
+        "type": "wrong_rank1",
+        "text": "naukri chhodne ke teen hafte baad bhi purani company ne aakhri settlement nahi diya",
+        "expected": "wage-final-dues",
+        "predicted": "wage-gratuity-denial",
+        "score": 0.1702,
+        "matched_situation": "5 saal kaam karne ke baad bhi company gratuity nahi de rahi hai"
+      },
+      {
+        "id": "eval-en-03",
+        "type": "wrong_rank1",
+        "text": "Management slashed sixty percent of my salary this month claiming unproved inventory loss.",
+        "expected": "wage-illegal-deductions",
+        "predicted": "wage-delayed-salary",
+        "score": 0.1926,
+        "matched_situation": "Company keeps delaying my monthly salary beyond the 10th of every month"
+      },
+      {
+        "id": "eval-hi-04",
+        "type": "false_refusal",
+        "text": "गोदाम में रोज ग्यारह घंटे काम लेते हैं पर एक रुपया भी ओवरटाइम नहीं मिलता।",
+        "expected": "wage-minimum-overtime",
+        "predicted": null,
+        "score": 0.1096,
+        "matched_situation": "मुझसे रोज 12 घंटे काम कराया जाता है लेकिन न्यूनतम मजदूरी से भी कम पैसा मिलता है"
+      },
+      {
+        "id": "eval-hi-05",
+        "type": "false_refusal",
+        "text": "मैंने ऑनलाइन शॉपिंग वेबसाइट पर अठारह हजार यूपीआई किए थे लेकिन दो महीने से पार्सल नहीं आया।",
+        "expected": "consumer-non-delivery",
+        "predicted": null,
+        "score": 0.1181,
+        "matched_situation": "मैंने अपने दोस्त को यूपीआई से 50000 रुपये उधार दिए थे अब वह वापस नहीं कर रहा"
+      },
+      {
+        "id": "eval-hi-09",
+        "type": "false_refusal",
+        "text": "केवाईसी अपडेट के बहाने ठग ने स्क्रीन शेयरिंग ऐप डाउनलोड करवाकर चालीस हजार रुपये लूट लिए।",
+        "expected": "cyber-otp-phishing-scam",
+        "predicted": null,
+        "score": 0.0729,
+        "matched_situation": "फर्जी कागजात दिखाकर किसी ने मुझे जमीन बेचने के नाम पर ठग लिया"
+      },
+      {
+        "id": "eval-hi-12",
+        "type": "false_refusal",
+        "text": "दूसरे जिले में बस सफर के दौरान मेरा बैग चोरी हो गया और स्थानीय थाना क्षेत्राधिकार बताकर एफआईआर नहीं लिख रहा।",
+        "expected": "police-fir-zero-efir",
+        "predicted": null,
+        "score": 0.1292,
+        "matched_situation": "फ्लाइट में मेरा चेक-इन बैग खो गया या टूट गया और मुआवजा नहीं मिल रहा"
+      },
+      {
+        "id": "eval-en-14",
+        "type": "wrong_rank1",
+        "text": "My cousin was picked up by police two days ago and still has not been taken before any magistrate.",
+        "expected": "police-24hr-magistrate",
+        "predicted": "police-seized-vehicle-phone-release",
+        "score": 0.2016,
+        "matched_situation": "My phone was taken as witness evidence and police won't give it back"
+      },
+      {
+        "id": "eval-hi-16",
+        "type": "false_refusal",
+        "text": "सड़क पार करते समय स्कूटी सवार दो बदमाश मेरे गले की चेन और फोन झपटकर भाग गए।",
+        "expected": "criminal-theft-snatching",
+        "predicted": null,
+        "score": 0.0927,
+        "matched_situation": "लोन ऐप ने मेरे फोन की कॉन्टैक्ट लिस्ट और गैलरी चुराकर बदनामी की धमकी दी है"
+      },
+      {
+        "id": "eval-hi-19",
+        "type": "false_refusal",
+        "text": "पिछले साल दोस्त को गूगल पे से पचास हजार उधार दिए थे और व्हाट्सएप चैट भी है, पैसे वापस कैसे लूं?",
+        "expected": "money-friendly-loan-recovery",
+        "predicted": null,
+        "score": 0.1485,
+        "matched_situation": "मैंने अपने दोस्त को यूपीआई से 50000 रुपये उधार दिए थे अब वह वापस नहीं कर रहा"
+      },
+      {
+        "id": "eval-en-21",
+        "type": "wrong_rank1",
+        "text": "I submitted an RTI application six weeks ago and the government office has sent zero response.",
+        "expected": "rti-30day-timeout",
+        "predicted": "rti-how-to-file",
+        "score": 0.2449,
+        "matched_situation": "How do I file an RTI application online to a government department"
+      },
+      {
+        "id": "eval-hi-21",
+        "type": "false_refusal",
+        "text": "मैंने छह हफ्ते पहले आरटीआई अर्जी डाली थी लेकिन सरकारी दफ्तर ने आज तक कोई उत्तर नहीं भेजा।",
+        "expected": "rti-30day-timeout",
+        "predicted": null,
+        "score": 0.1271,
+        "matched_situation": "आरटीआई लगाए 35 दिन हो गए लेकिन जन सूचना अधिकारी ने कोई जवाब नहीं दिया"
+      },
+      {
+        "id": "eval-en-24",
+        "type": "wrong_rank1",
+        "text": "My husband abandoned us and pays nothing for our children's schooling and daily food.",
+        "expected": "family-maintenance-support",
+        "predicted": "family-dowry-cruelty",
+        "score": 0.1632,
+        "matched_situation": "Husband and mother-in-law torture my daughter for bringing insufficient dowry"
+      },
+      {
+        "id": "eval-en-25",
+        "type": "wrong_rank1",
+        "text": "After transferring our house to our son, he refuses to buy my medicines or look after us.",
+        "expected": "family-senior-citizen-maintenance",
+        "predicted": "criminal-trespass-property-encroachment",
+        "score": 0.1991,
+        "matched_situation": "Someone refuses to leave my property after permission ended"
+      },
+      {
+        "id": "eval-hi-25",
+        "type": "wrong_rank1",
+        "text": "मकान बेटे के नाम करने के बाद अब वह हमारी दवाइयों का खर्च और देखभाल करने से मना कर रहा है।",
+        "expected": "family-senior-citizen-maintenance",
+        "predicted": "family-senior-citizen-eviction-gift-deed",
+        "score": 0.1741,
+        "matched_situation": "बुजुर्ग माता-पिता ने बेटे को गिफ्ट डीड से मकान दिया और अब वह देखभाल नहीं करता व बाहर निकाल रहा है"
+      },
+      {
+        "id": "eval-en-27",
+        "type": "wrong_rank1",
+        "text": "I left my rented apartment in Pune cleanly last month and the owner still withholds my Rs 50000 deposit.",
+        "expected": "rent-mh-deposit-not-returned",
+        "predicted": "rent-mh-landlord-entry-privacy",
+        "score": 0.2379,
+        "matched_situation": "Owner unlocked my rented apartment in my absence in Thane"
+      },
+      {
+        "id": "eval-oos-01",
+        "type": "false_accept_oos",
+        "text": "How do I file my annual ITR-1 income tax return and claim Section 80C deductions?",
+        "expected": null,
+        "predicted": "wage-claim-limitation",
+        "score": 0.2215,
+        "matched_situation": "How do I file an official case against my employer for unpaid salary"
+      },
+      {
+        "id": "eval-oos-02",
+        "type": "false_accept_oos",
+        "text": "What is the recipe for authentic Hyderabadi chicken biryani at home?",
+        "expected": null,
+        "predicted": "family-mutual-consent-divorce-6month",
+        "score": 0.2284,
+        "matched_situation": "What is the Amardeep Singh Supreme Court rule for waiving 6 month cooling off"
+      },
+      {
+        "id": "eval-oos-03",
+        "type": "false_accept_oos",
+        "text": "How to apply for a US B1/B2 tourist visa interview slot in New Delhi?",
+        "expected": null,
+        "predicted": "family-child-custody-visitation",
+        "score": 0.1788,
+        "matched_situation": "How to apply for urgent interim custody or visitation order in Family Court"
+      },
+      {
+        "id": "eval-oos-10",
+        "type": "false_accept_oos",
+        "text": "What are the symptoms and home remedies for seasonal dengue fever?",
+        "expected": null,
+        "predicted": "rti-30day-timeout",
+        "score": 0.2029,
+        "matched_situation": "What is the urgent RTI reply time limit for life and liberty matters"
+      },
+      {
+        "id": "eval-oos-11",
+        "type": "false_accept_oos",
+        "text": "How do I register a private limited company under the Companies Act with MCA?",
+        "expected": null,
+        "predicted": "rti-exemptions-what-not-covered",
+        "score": 0.2628,
+        "matched_situation": "How can I get information about a private company regulated by government via RTI"
+      }
+    ]
+  },
+  "param2_best": {
+    "dim": 2048,
+    "w_sit": 0.7,
+    "w_pas": 0.3,
+    "threshold": 0.58,
+    "min_in_score": 0.6344,
+    "max_oos_score": 0.578,
+    "metrics": {
+      "threshold": 0.58,
+      "in_scope_total": 58,
+      "oos_total": 12,
+      "rank1_exact_pct": 89.7,
+      "rank1_acceptable_pct": 100.0,
+      "top3_recall_pct": 100.0,
+      "mrr": 1.0,
+      "pair_consistency_pct": 92.6,
+      "oos_refusal_pct": 100.0,
+      "false_refusals": 0,
+      "mh_state_leaks": 0,
+      "failures": []
+    }
+  },
+  "sweep_summary": [
+    {
+      "dim": 2048,
+      "w_sit": 0.7,
+      "min_in_score": 0.6344,
+      "max_oos_score": 0.578
+    },
+    {
+      "dim": 2048,
+      "w_sit": 0.8,
+      "min_in_score": 0.6415,
+      "max_oos_score": 0.5916
+    },
+    {
+      "dim": 1024,
+      "w_sit": 0.7,
+      "min_in_score": 0.6527,
+      "max_oos_score": 0.5904
+    },
+    {
+      "dim": 1024,
+      "w_sit": 0.8,
+      "min_in_score": 0.6609,
+      "max_oos_score": 0.6016
+    }
+  ],
+  "verified_links_pct": 100.0
+}

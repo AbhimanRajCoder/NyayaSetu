@@ -1,0 +1,225 @@
+{
+  "chips": {
+    "still_employed": {
+      "group": "employment_status",
+      "label": {
+        "en": "Still employed there",
+        "hi": "अभी भी वहीं नौकरी कर रहे हैं"
+      },
+      "boost_cards": ["wage-delayed-salary", "wage-illegal-deductions", "wage-minimum-overtime"],
+      "demote_cards": ["wage-final-dues"],
+      "extra_note": {
+        "en": "Since you are still employed, monthly wages are due before the 7th of the following month (Section 17(1)) and deductions cannot exceed 50% (Section 18).",
+        "hi": "चूंकि आप अभी कार्यरत हैं, मासिक वेतन अगले महीने की 7 तारीख से पहले देय है (धारा 17(1)) और कुल कटौती 50% से अधिक नहीं हो सकती (धारा 18)।"
+      },
+      "extra_steps": {
+        "en": ["Keep attendance and payslip screenshots before raising a formal HR email."],
+        "hi": ["आधिकारिक ईमेल भेजने से पहले हाजिरी और सैलरी स्लिप के स्क्रीनशॉट सुरक्षित कर लें।"]
+      }
+    },
+    "left_or_removed": {
+      "group": "employment_status",
+      "label": {
+        "en": "Resigned, fired, or left",
+        "hi": "इस्तीफा दिया या निकाल दिया गया"
+      },
+      "boost_cards": ["wage-final-dues", "wage-claim-limitation"],
+      "demote_cards": ["wage-delayed-salary"],
+      "extra_note": {
+        "en": "Because your employment ended, Section 17(2) of the Code on Wages mandates payment of due wages within 2 working days of exit.",
+        "hi": "नौकरी समाप्त होने की स्थिति में वेतन संहिता की धारा 17(2) के तहत 2 कार्यदिवसों के भीतर बकाया वेतन देना अनिवार्य है।"
+      },
+      "extra_steps": {
+        "en": ["Preserve your resignation acceptance/termination email and asset handover receipt."],
+        "hi": ["इस्तीफा स्वीकृति या बर्खास्तगी ईमेल और लैपटॉप/सामान वापसी रसीद संभाल कर रखें।"]
+      }
+    },
+    "consumer_paid_undelivered": {
+      "group": "consumer_issue_type",
+      "label": {
+        "en": "Paid, never delivered / refund stuck",
+        "hi": "पैसे दिए पर डिलीवरी या रिफंड नहीं मिला"
+      },
+      "boost_cards": ["consumer-non-delivery", "consumer-refund-refused", "consumer-ecommerce-grievance"],
+      "demote_cards": ["consumer-defective-goods"],
+      "extra_note": {
+        "en": "Highlight your transaction UTR and demand a full bank refund rather than forced store wallet credit.",
+        "hi": "अपने पेमेंट UTR का हवाला दें और स्टोर वॉलेट के बजाय बैंक खाते में पूरा रिफंड मांगें।"
+      },
+      "extra_steps": {
+        "en": ["If paid via credit/debit card, also request a bank chargeback dispute concurrently."],
+        "hi": ["यदि कार्ड से भुगतान हुआ हो, तो साथ ही बैंक में चार्जबैक विवाद भी दर्ज करें।"]
+      }
+    },
+    "consumer_defective_refund": {
+      "group": "consumer_issue_type",
+      "label": {
+        "en": "Received defective item / poor service",
+        "hi": "खराब सामान मिला या खराब सर्विस"
+      },
+      "boost_cards": ["consumer-defective-goods", "consumer-service-deficiency", "consumer-how-to-file"],
+      "demote_cards": ["consumer-non-delivery"],
+      "extra_note": {
+        "en": "A 'no return / no refund' stamp on a bill does not override your statutory rights against defective goods.",
+        "hi": "बिल पर 'नो रिटर्न/नो रिफंड' लिखा होना खराब या दोषपूर्ण सामान के खिलाफ आपके अधिकार को खत्म नहीं करता।"
+      },
+      "extra_steps": {
+        "en": ["Capture clear dated photos/videos of the defect and any service-centre job sheet."],
+        "hi": ["खराबी के तारीख सहित फोटो/वीडियो और सर्विस सेंटर की जॉब शीट सुरक्षित रखें।"]
+      }
+    },
+    "cyber_shared_otp_or_not": {
+      "group": "cyber_liability",
+      "label": {
+        "en": "Did NOT share OTP/PIN (unauthorized debit)",
+        "hi": "ओटीपी/पिन नहीं बताया (बिना अनुमति कटे)"
+      },
+      "boost_cards": ["cyber-unauthorized-upi-debit", "cyber-bank-escalation-ombudsman"],
+      "demote_cards": [],
+      "extra_note": {
+        "en": "Since you did not share credentials, notify your bank within 3 working days of alert to claim RBI Zero Liability and provisional credit within 10 working days.",
+        "hi": "चूंकि आपने ओटीपी/पिन नहीं बताया, अलर्ट के 3 कार्यदिवसों में बैंक को लिखित सूचना देकर RBI Zero Liability और 10 कार्यदिवसों में अस्थायी रिफंड का दावा करें।"
+      },
+      "extra_steps": {
+        "en": ["Call 1930 first, then email your bank's Principal Nodal Officer with the SMS alert timestamp."],
+        "hi": ["पहले 1930 पर कॉल करें, फिर SMS अलर्ट के समय के साथ बैंक के नोडल अधिकारी को ईमेल करें।"]
+      }
+    },
+    "cyber_blackmail_or_fraud": {
+      "group": "cyber_liability",
+      "label": {
+        "en": "Scammed via link/call OR blackmailed online",
+        "hi": "लिंक/कॉल से ठगी हुई या ऑनलाइन ब्लैकमेल"
+      },
+      "boost_cards": ["cyber-otp-phishing-scam", "cyber-online-blackmail-extortion", "cyber-intimate-image-abuse"],
+      "demote_cards": [],
+      "extra_note": {
+        "en": "Do not pay blackmailers or delete chats. Call 1930 immediately for money scams or report under Women/Child at cybercrime.gov.in for intimate image threats.",
+        "hi": "ब्लैकमेलर को पैसे न दें और चैट डिलीट न करें। पैसों की ठगी पर तुरंत 1930 पर कॉल करें या निजी तस्वीरों के मामले में cybercrime.gov.in पर रिपोर्ट करें।"
+      },
+      "extra_steps": {
+        "en": ["Save exact profile URLs, UTR numbers, and unedited chat screenshots."],
+        "hi": ["प्रोफाइल लिंक (URL), UTR नंबर और बिना एडिट किए चैट स्क्रीनशॉट सेव करें।"]
+      }
+    },
+    "police_fir_refused": {
+      "group": "police_stage",
+      "label": {
+        "en": "Police refused FIR / jurisdiction issue",
+        "hi": "पुलिस ने FIR लिखने से मना किया"
+      },
+      "boost_cards": ["police-fir-refusal-remedy", "police-fir-zero-efir"],
+      "demote_cards": ["police-arrest-rights-memo"],
+      "extra_note": {
+        "en": "Police cannot refuse a cognizable FIR on jurisdiction grounds (Zero FIR, BNSS 173). On refusal, send your complaint by Speed Post to the SP/DCP (BNSS 173(4)).",
+        "hi": "पुलिस क्षेत्राधिकार का बहाना बनाकर संज्ञेय अपराध की FIR से मना नहीं कर सकती (Zero FIR, BNSS 173)। इनकार पर SP/DCP को स्पीड पोस्ट से शिकायत भेजें (BNSS 173(4))।"
+      },
+      "extra_steps": {
+        "en": ["Keep the Speed Post receipt safely—it is mandatory before approaching the Magistrate under BNSS 175(3)."],
+        "hi": ["स्पीड पोस्ट की रसीद संभाल कर रखें—मजिस्ट्रेट के पास धारा 175(3) में जाने के लिए यह जरूरी है।"]
+      }
+    },
+    "police_arrest_questioning": {
+      "group": "police_stage",
+      "label": {
+        "en": "Called for questioning or someone arrested",
+        "hi": "पूछताछ के लिए बुलाया या गिरफ्तारी हुई"
+      },
+      "boost_cards": ["police-notice-before-arrest", "police-arrest-rights-memo", "police-24hr-magistrate"],
+      "demote_cards": ["police-lost-document-ncr"],
+      "extra_note": {
+        "en": "For <=7-year offences, police normally issue a Section 35(3) BNSS appearance notice. Upon arrest, an Arrest Memo, relative notification, and Magistrate production within 24 hours (Sec 58) are mandatory.",
+        "hi": "7 वर्ष तक की सजा वाले मामलों में सामान्यतः BNSS धारा 35(3) का नोटिस दिया जाता है। गिरफ्तारी होने पर अरेस्ट मेमो, परिजन को सूचना और 24 घंटे में मजिस्ट्रेट के सामने पेशी (धारा 58) अनिवार्य है।"
+      },
+      "extra_steps": {
+        "en": ["Call NALSA Free Legal Aid on 15100 or a criminal advocate immediately."],
+        "hi": ["तुरंत नालसा निःशुल्क कानूनी सहायता (15100) या अधिवक्ता से संपर्क करें।"]
+      }
+    },
+    "criminal_money_or_threat": {
+      "group": "criminal_nature",
+      "label": {
+        "en": "Physical threat / assault vs financial cheating",
+        "hi": "धमकी/मारपीट बनाम पैसों की ठगी"
+      },
+      "boost_cards": ["criminal-threats-intimidation", "criminal-assault-hurt", "criminal-cheating-fraud"],
+      "demote_cards": [],
+      "extra_note": {
+        "en": "Note that from 1 July 2024, IPC sections were replaced by the Bharatiya Nyaya Sanhita (BNS), 2023 (e.g., IPC 420 -> BNS 318; IPC 506 -> BNS 351; IPC 323 -> BNS 115).",
+        "hi": "ध्यान दें कि 1 जुलाई 2024 से पुरानी IPC धाराओं की जगह भारतीय न्याय संहिता (BNS) 2023 लागू है (जैसे IPC 420 -> BNS 318; IPC 506 -> BNS 351)।"
+      },
+      "extra_steps": {
+        "en": ["Get a government hospital MLC report immediately if any physical injury occurred."],
+        "hi": ["शारीरिक चोट लगने पर तुरंत सरकारी अस्पताल से MLC चोट रिपोर्ट बनवाएं।"]
+      }
+    },
+    "cheque_stage_notice_or_court": {
+      "group": "cheque_money_stage",
+      "label": {
+        "en": "Cheque just bounced (within 30 days) vs Notice already sent",
+        "hi": "चेक अभी बाउंस हुआ (30 दिन के अंदर) बनाम नोटिस भेज चुके हैं"
+      },
+      "boost_cards": ["cheque-bounce-notice", "cheque-bounce-court-filing", "money-friendly-loan-recovery"],
+      "demote_cards": [],
+      "extra_note": {
+        "en": "Sec 138 deadlines are strict: send written demand notice within 30 days of Bank Return Memo -> wait 15 days -> file before Magistrate within 1 month.",
+        "hi": "धारा 138 की समयसीमा बहुत सख्त है: रिटर्न मेमो से 30 दिन में नोटिस -> 15 दिन प्रतीक्षा -> अगले 1 महीने में कोर्ट में केस।"
+      },
+      "extra_steps": {
+        "en": ["Use the Deadline Check tool with your Return Memo date to verify days remaining."],
+        "hi": ["बचे हुए दिन जांचने के लिए रिटर्न मेमो की तारीख के साथ डेडलाइन चेक का उपयोग करें।"]
+      }
+    },
+    "rti_file_or_appeal": {
+      "group": "rti_stage",
+      "label": {
+        "en": "Filing new RTI vs No reply after 30 days / Appeal",
+        "hi": "नई आरटीआई लगानी है बनाम 30 दिन में जवाब नहीं मिला / अपील"
+      },
+      "boost_cards": ["rti-30day-timeout", "rti-first-appeal", "rti-second-appeal-cic", "rti-how-to-file"],
+      "demote_cards": [],
+      "extra_note": {
+        "en": "No PIO reply within 30 days triggers deemed refusal (Sec 7(2)) and entitles you to free copies on First Appeal (zero fee, within 30 days).",
+        "hi": "30 दिन में जवाब न मिलने पर आप मुफ्त प्रथम अपील कर सकते हैं और धारा 7(6) के तहत जानकारी की प्रति मुफ्त पाने के हकदार हैं।"
+      },
+      "extra_steps": {
+        "en": ["Keep your RTI registration number and postal tracking copy ready."],
+        "hi": ["अपना आरटीआई रजिस्ट्रेशन नंबर और डाक रसीद तैयार रखें।"]
+      }
+    },
+    "family_safety_or_maintenance": {
+      "group": "family_priority",
+      "label": {
+        "en": "Immediate abuse / safety vs Monthly maintenance support",
+        "hi": "हिंसा/सुरक्षा सहायता बनाम मासिक गुजारा भत्ता"
+      },
+      "boost_cards": ["family-domestic-violence", "family-maintenance-support", "family-dowry-cruelty"],
+      "demote_cards": [],
+      "extra_note": {
+        "en": "You can pursue safety/residence protection (PWDVA 2005) and monthly maintenance (BNSS Sec 144, formerly CrPC 125) simultaneously.",
+        "hi": "आप सुरक्षा व घर में रहने का आदेश (PWDVA 2005) और मासिक गुजारा भत्ता (BNSS धारा 144, पुरानी CrPC 125) दोनों की मांग एक साथ कर सकती हैं।"
+      },
+      "extra_steps": {
+        "en": ["Call 181 (Women Helpline) or 14567 (Senior Citizens) or 1098 (Childline) for immediate free support."],
+        "hi": ["तत्काल सहायता के लिए 181 (महिला), 14567 (वरिष्ठ नागरिक) या 1098 (चाइल्डलाइन) पर कॉल करें।"]
+      }
+    },
+    "rent_mh_agreement_type": {
+      "group": "rent_mh_type",
+      "label": {
+        "en": "11-month Leave & Licence vs Protected Tenancy / No Agreement",
+        "hi": "11 महीने का लीव एंड लाइसेंस बनाम पुरानी किरायेदारी / बिना एग्रीमेंट"
+      },
+      "boost_cards": ["rent-mh-leave-licence-distinction", "rent-mh-deposit-not-returned", "rent-mh-unregistered-agreement"],
+      "demote_cards": [],
+      "extra_note": {
+        "en": "In Maharashtra, Leave & Licence expiry is handled summarily by the Competent Authority (Sec 24, with 2x fee risk on overstay), whereas unregistered agreements shift evidentiary weight to the tenant's stated terms (Sec 55).",
+        "hi": "महाराष्ट्र में लीव एंड लाइसेंस अवधि खत्म होने पर धारा 24 (दोगुना शुल्क जोखिम) लागू होती है, जबकि पंजीकृत एग्रीमेंट न होने पर धारा 55 के तहत किरायेदार की शर्तों को प्राथमिकता मिलती है।"
+      },
+      "extra_steps": {
+        "en": ["Check the exact title of your agreement ('Leave and Licence' vs 'Tenancy') before sending notice."],
+        "hi": ["नोटिस भेजने से पहले अपने एग्रीमेंट का सटीक शीर्षक ('Leave and Licence' या 'Tenancy') जरूर जांच लें।"]
+      }
+    }
+  }
+}
