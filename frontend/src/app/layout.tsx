@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans, Newsreader, Noto_Sans_Devanagari } from "next/font/google";
+import { SaaSProvider } from "@/components/SaaSProvider";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -47,7 +48,7 @@ export default function RootLayout({
       className={`${newsreader.variable} ${dmSans.variable} ${notoDevanagari.variable}`}
     >
       <body className="bg-bone text-ink font-sans antialiased selection:bg-chartreuse selection:text-ink">
-        {children}
+        <SaaSProvider>{children}</SaaSProvider>
       </body>
     </html>
   );

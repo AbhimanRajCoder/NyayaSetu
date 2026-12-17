@@ -41,7 +41,7 @@ export function DomainsGrid({ uiLang, stateCode, onOpenActionSheet }: DomainsGri
       <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <div>
           <span className="inline-flex items-center rounded-[22px] border border-forest-ink bg-meadow px-3.5 py-1.5 text-[11px] font-medium tracking-[0.08em] uppercase text-forest-ink">
-            Coverage · 54 Action Cards + 26 Central Acts →
+            Coverage · 90 Action Cards + 23 Active Central Acts →
           </span>
           <h2 className="font-editorial-display mt-4 text-[34px] text-ink sm:text-[46px]">
             {uiLang === "hi"

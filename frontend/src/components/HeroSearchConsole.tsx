@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { pickText, UI_COPY } from "@/lib/i18n";
 import type {
   ExampleQuery,
@@ -84,12 +85,12 @@ export function HeroSearchConsole({
       <div className="grid items-start gap-10 lg:grid-cols-[1.02fr_1.15fr] lg:gap-12">
         {/* Left: Maze Editorial Hero Headline Block */}
         <div className="pt-2">
-          <a
-            href="#benchmarks"
+          <Link
+            href="/benchmarks"
             className="inline-flex items-center gap-2 rounded-[22px] border border-forest-ink bg-meadow px-3.5 py-1.5 text-[11px] font-medium tracking-[0.08em] uppercase text-forest-ink transition hover:bg-chartreuse"
           >
             <span>{pickText(UI_COPY.hero.pill, uiLang)}</span>
-          </a>
+          </Link>
 
           <h1 className="font-editorial-hero mt-6 text-[42px] text-ink sm:text-[60px] lg:text-[74px]">
             {pickText(UI_COPY.hero.titleStart, uiLang)}{" "}
@@ -113,12 +114,12 @@ export function HeroSearchConsole({
             >
               {pickText(UI_COPY.hero.primaryCta, uiLang)}
             </button>
-            <a
-              href="#domains"
+            <Link
+              href="/domains"
               className="rounded-[8px] border border-ink px-5 py-3 text-[15px] text-ink transition hover:bg-sand"
             >
               {pickText(UI_COPY.hero.secondaryCta, uiLang)}
-            </a>
+            </Link>
           </div>
 
           <div className="mt-8 border-t border-ash pt-5 text-[13px] text-smoke">

@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { pickText, UI_COPY } from "@/lib/i18n";
 import type { UILanguage } from "@/lib/types";
@@ -11,18 +13,19 @@ interface TopNavProps {
 
 export function TopNav({ uiLang, onToggleUiLang }: TopNavProps) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   const navItems = [
-    { href: "#workspace", label: pickText(UI_COPY.nav.search, uiLang) },
-    { href: "#domains", label: pickText(UI_COPY.nav.domains, uiLang) },
-    { href: "#crosswalk", label: pickText(UI_COPY.nav.crosswalk, uiLang) },
-    { href: "#benchmarks", label: pickText(UI_COPY.nav.benchmarks, uiLang) },
+    { href: "/", label: pickText(UI_COPY.nav.search, uiLang) },
+    { href: "/domains", label: pickText(UI_COPY.nav.domains, uiLang) },
+    { href: "/crosswalk", label: pickText(UI_COPY.nav.crosswalk, uiLang) },
+    { href: "/benchmarks", label: pickText(UI_COPY.nav.benchmarks, uiLang) },
   ];
 
   return (
     <header className="no-print sticky top-0 z-40 border-b border-ash bg-bone/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
-        <a href="#top" className="flex items-center gap-2.5 text-ink">
+        <Link href="/" className="flex items-center gap-2.5 text-ink">
           <svg
             width="24"
             height="24"
@@ -42,18 +45,25 @@ export function TopNav({ uiLang, onToggleUiLang }: TopNavProps) {
           <span className="font-serif text-[23px] font-light tracking-[-0.03em] text-ink">
             NyayaSetu
           </span>
-        </a>
+        </Link>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Primary">
-          {navItems.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="nav-link-underline text-[15px] text-ink transition hover:text-forest-ink"
-            >
-              {item.label}
-            </a>
-          ))}
+        <nav className="hidden items-center gap-2 md:flex" aria-label="Primary">
+          {navItems.map((item) => {
+            const active = pathname === item.href;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`rounded-[8px] px-3 py-1.5 text-[14px] transition ${
+                  active
+                    ? "bg-sand font-medium text-ink"
+                    : "text-smoke hover:bg-sand/60 hover:text-ink"
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-2">
@@ -89,12 +99,12 @@ export function TopNav({ uiLang, onToggleUiLang }: TopNavProps) {
             {pickText(UI_COPY.nav.emergency, uiLang)}
           </a>
 
-          <a
-            href="#workspace"
+          <Link
+            href="/"
             className="hidden rounded-[8px] bg-ink px-4 py-2 text-[14px] text-paper transition hover:bg-forest-ink sm:inline-flex"
           >
             {pickText(UI_COPY.nav.cta, uiLang)}
-          </a>
+          </Link>
 
           <button
             type="button"
@@ -118,16 +128,21 @@ export function TopNav({ uiLang, onToggleUiLang }: TopNavProps) {
       {menuOpen && (
         <div className="border-t border-ash bg-bone px-4 py-3 md:hidden">
           <div className="flex flex-col gap-2">
-            {navItems.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                onClick={() => setMenuOpen(false)}
-                className="rounded-[8px] px-3 py-2 text-[15px] text-ink hover:bg-sand"
-              >
-                {item.label}
-              </a>
-            ))}
+            {navItems.map((item) => {
+              const active = pathname === item.href;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMenuOpen(false)}
+                  className={`rounded-[8px] px-3 py-2 text-[15px] ${
+                    active ? "bg-sand font-medium text-ink" : "text-ink hover:bg-sand"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
             <div className="mt-1 flex gap-2">
               <a
                 href="#helplines"
@@ -136,13 +151,13 @@ export function TopNav({ uiLang, onToggleUiLang }: TopNavProps) {
               >
                 {pickText(UI_COPY.nav.emergency, uiLang)}
               </a>
-              <a
-                href="#workspace"
+              <Link
+                href="/"
                 onClick={() => setMenuOpen(false)}
                 className="flex-1 rounded-[8px] bg-ink px-3 py-2 text-center text-[14px] text-paper"
               >
                 {pickText(UI_COPY.nav.cta, uiLang)}
-              </a>
+              </Link>
             </div>
           </div>
         </div>
