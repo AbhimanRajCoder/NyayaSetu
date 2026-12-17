@@ -1,10 +1,20 @@
 # NyayaSetu (न्यायसेतु) — Multilingual Indian Legal Information & Action-Sheet Engine
 
+[![AI Model](https://img.shields.io/badge/AI%20Model-BharatGen%20Param%202%20Embedding%20Only-1c1c1c?style=flat-square)](https://bharatgen.com/)
+[![Zero LLMs](https://img.shields.io/badge/LLMs%20%2F%20Rerankers-Zero-2a4e1c?style=flat-square)](#2-mandatory-ai-model-call-disclosure)
+[![Legal Cards](https://img.shields.io/badge/Legal%20Cards-90%20Cards%20%C2%B7%201%2C440%20Situations-4b5b0a?style=flat-square)](#6-complete-knowledge-corpus-90-legal-cards--23-active-central-acts)
+[![Central Acts](https://img.shields.io/badge/Layer%202%20Statutes-23%20Active%20Acts%20%C2%B7%202%2C766%20Sections-003d3d?style=flat-square)](#63-layer-2--3627-statutory-chunks-across-2766-unique-sections-23-active-central-acts)
+[![Languages](https://img.shields.io/badge/Input%20Languages-All%2022%20Scheduled%20%2B%20EN%20%2B%20Hinglish-652ea3?style=flat-square)](#7-multilingual-support-all-22-eighth-schedule-languages--english--hinglish)
+[![Tests](https://img.shields.io/badge/Pytest-14%2F14%20Passing-2a4e1c?style=flat-square)](#124-automated-testing--verification)
+
 **Describe your everyday legal problem in English, Hinglish, or any of India's 22 Eighth Schedule languages; find the verified Indian law that speaks to it; and get an actionable, deadline-checked next-step sheet.**
 
 - **Public GitHub Repository:** https://github.com/AbhimanRajCoder/NyayaSetu
-- **Language Scope (Plain Disclosure):** **Query input** works across **English, Hinglish, and all 22 Eighth Schedule Indian languages** (`param2-embedding` cross-lingual matching, zero translation APIs). **Answers, action sheets, and notice templates render in English or Hindi only** so no unverified machine-translated legal text is shown.
-- **Single AI Model Guarantee (BharatGen Embeddathon 2026 Compliant):** **BharatGen Param 2 Embedding (`param2-embedding`)** is the **only** AI model inside NyayaSetu. There are **zero LLMs**, **zero generative text models**, **zero re-rankers (`/rerank` or `/score`)**, **zero external translation APIs**, **zero language-detection models**, and **zero AI-generated legal advice**. Every legal explanation, checklist, helpline, deadline rule, and notice template was checked against [India Code](https://www.indiacode.nic.in/) and official `.gov.in` portals on `2026-12-17` by the NyayaSetu team.
+
+> [!IMPORTANT]
+> **Language Scope & Single AI Model Guarantee:**
+> - **Input vs Output Languages:** **Query input** works across **English, Hinglish, and all 22 Eighth Schedule Indian languages** (`param2-embedding` cross-lingual matching, zero translation APIs). **Answers, action sheets, and notice templates render in English or Hindi only** so no unverified machine-translated legal text is shown.
+> - **Single AI Model:** **BharatGen Param 2 Embedding (`param2-embedding`)** is the **only** AI model inside NyayaSetu. There are **zero LLMs**, **zero re-rankers**, **zero external translation APIs**, and **zero AI-generated legal advice**. All summaries, checklists, helplines, and notice templates were checked against [India Code](https://www.indiacode.nic.in/) and official `.gov.in` portals on `2026-12-17` by the NyayaSetu team.
 
 ---
 
@@ -15,7 +25,7 @@
 3. [System Architecture & Deterministic Pipeline](#3-system-architecture--deterministic-pipeline)
 4. [Two-Layer Hybrid Retrieval & Mathematical Formulation](#4-two-layer-hybrid-retrieval--mathematical-formulation)
 5. [Deterministic Safeguards & Edge-Case Handling](#5-deterministic-safeguards--edge-case-handling)
-6. [Complete Knowledge Corpus: 90 Legal Cards & 3,853 Central Statute Sections](#6-complete-knowledge-corpus-90-legal-cards--3853-central-statute-sections)
+6. [Complete Knowledge Corpus: 90 Legal Cards & 23 Active Central Acts](#6-complete-knowledge-corpus-90-legal-cards--23-active-central-acts)
 7. [Multilingual Support: All 22 Eighth Schedule Languages + English & Hinglish](#7-multilingual-support-all-22-eighth-schedule-languages--english--hinglish)
 8. [Evaluation Results & Reproducible Benchmarks](#8-evaluation-results--reproducible-benchmarks)
 9. [Complete REST API Reference & Real Request/Response Examples](#9-complete-rest-api-reference--real-requestresponse-examples)
@@ -23,13 +33,16 @@
 11. [Privacy, Security & Secret Hygiene](#11-privacy-security--secret-hygiene)
 12. [Repository Layout, Setup, Running & Testing](#12-repository-layout-setup-running--testing)
 13. [Future Plans & Vision](#13-future-plans--vision)
-14. [Credits, Data Sources, Licenses & Limits](#14-credits-data-sources-licenses--limits)
+14. [Credits, Data Sources, Licenses & Limits](#14-credits-data-sources-licenses--disclaimers)
+15. [BharatGen Embeddathon 2026 — Judging Criteria Alignment](#15-bharatgen-embeddathon-2026--judging-criteria-alignment)
+16. [Appendices A–D (Held-Out Samples, Clarify Rules, Portals & 3-Min Demo Script)](#appendix-a--sample-held-out-evaluation-queries-dataeval_queriesjson)
 
 ---
 
 ## 1. Who It's For, Problem Statement & Concrete Citizen Examples
 
 ### 1.1 The Real Problem in India
+
 Every day, millions of Indian citizens face urgent, solvable legal problems:
 - An employer delays monthly salary or withholds full-and-final settlement after exit.
 - An e-commerce site delivers a broken item and refuses a refund, or a coaching institute refuses a pro-rata refund.
@@ -40,13 +53,14 @@ Every day, millions of Indian citizens face urgent, solvable legal problems:
 - A landlord in Maharashtra withholds a security deposit, cuts off water/electricity, or enters with duplicate keys.
 
 Yet ordinary citizens do **not** speak in statutory citations (`Code on Wages, 2019 Sec 17(1)`, `BNSS Sec 173`, `BNS Sec 318`). Worse:
-1. **Language & Script Barrier:** Citizens describe problems in Hinglish (*"Mere employer ne 3 mahine se salary nahi di"*), Hindi, Marathi, Tamil, Bengali, Gujarati, Telugu, Urdu, Assamese, Santali, or any of India's **22 scheduled languages**—whereas Indian statutes and official portals are predominantly indexed in formal English.
+1. **Language & Script Barrier:** Citizens describe problems in Hinglish (*"Boss pichle do mahine se tankhwah rok kar baithe hain..."*), Hindi, Marathi, Tamil, Bengali, Gujarati, Telugu, Urdu, Assamese, Santali, or any of India's **22 scheduled languages**—whereas Indian statutes and official portals are predominantly indexed in formal English.
 2. **2024–2025 Legal Code Overhaul:** From **1 July 2024** (`BNS`, `BNSS`, `BSA` replacing `IPC`, `CrPC`, `Indian Evidence Act`) and **21 November 2025** (`Code on Wages, 2019` replacing `Payment of Wages Act, 1936`), millions of online blogs, police templates, and citizens still cite repealed laws.
 3. **LLM Hallucination Risk:** Generative AI chatbots frequently invent non-existent section numbers, mix up Maharashtra Rent Control law with Delhi/Karnataka law, or fabricate dangerous legal advice.
 
 **NyayaSetu's Solution:** Replace unconstrained LLM text generation with **one calibrated `param2-embedding` semantic lookup** paired with **100% deterministic Indian legal rules** and **human-verified Action Cards**.
 
 ### 1.2 Who It's For
+
 | User Group | How They Use NyayaSetu | Key Features Used |
 | --- | --- | --- |
 | **Everyday Indian Citizens** | Describe a dispute in plain English, Hinglish, Hindi, or any of the 22 Eighth Schedule languages without knowing legal terms. | Cross-lingual Param 2 search, plain-language rights, emergency helplines (`112`/`181`/`1098`/`1930`), deadline calculator, WhatsApp-shareable action sheet. |
@@ -56,6 +70,7 @@ Yet ordinary citizens do **not** speak in statutory citations (`Code on Wages, 2
 ### 1.3 Six Concrete End-to-End Examples
 
 #### Example A — Unseen Hinglish Wage Non-Payment (Not in `cards.json`)
+
 - **User Query (`state="IN"`, `lang="auto"`):** `"Boss pichle do mahine se tankhwah rok kar baithe hain aur HR koi reply nahi de raha"`
 - **What NyayaSetu Does:**
   1. `Param 2` matches the unseen Hinglish sentence across `1,440` situations and `3,627` statutory chunks to **`wage-delayed-salary`** (`Code on Wages, 2019 — Section 17(1)`).
@@ -63,6 +78,7 @@ Yet ordinary citizens do **not** speak in statutory citations (`Code on Wages, 2
   3. **Action Sheet** gives: `7th-of-next-month` rule, evidence checklist (payslips, bank statements, attendance logs), **Samadhan portal (`samadhan.labour.gov.in`)** link, **3-year limitation** calculator, and a ready-to-send demand notice.
 
 #### Example B — Native-Script Tamil Consumer Defect
+
 - **User Query (`state="TN"`, `lang="auto"`):** `"நான் ஆன்லைனில் வாங்கிய போன் உடைந்து வந்தது, விற்பனையாளர் பணத்தை திருப்பித் தர மறுக்கிறார்."`
 - **What NyayaSetu Does:**
   1. Deterministic Unicode detector identifies **Tamil (`ta`)** (`\u0B80-\u0BFF`).
@@ -70,12 +86,14 @@ Yet ordinary citizens do **not** speak in statutory citations (`Code on Wages, 2
   3. Surfaces National Consumer Helpline **`1915`** and **`e-Jagriti`** filing steps in English or Hindi.
 
 #### Example C — Cyber "Digital Arrest" Emergency & Financial Golden Hour
+
 - **User Query (`state="IN"`, `lang="auto"`):** `"Fake CBI officer on Skype video call claiming digital arrest and forcing me to transfer money"`
 - **What NyayaSetu Does:**
   1. **Safety Gate** triggers `cyber_golden_hour` (`1930` & `cybercrime.gov.in`) **before** scoring embeddings.
   2. `Param 2` routes directly to **`cyber-digital-arrest-scam`** (`IT Act Sec 66D` & `BNS Sec 204, 308, 318, 319`), clarifying in plain text that **Indian law has NO concept of "digital arrest"**, and generates an urgent bank freeze notice.
 
 #### Example D — Strict State Isolation (Maharashtra Rent vs Other States)
+
 - **User Query (`state="DL"`, `lang="auto"`):** `"Landlord is refusing to return my flat security deposit after vacating"`
 - **What NyayaSetu Does:**
   1. **State Isolation Filter** excludes all `10` `MH`-jurisdiction cards (`Maharashtra Rent Control Act, 1999`).
@@ -83,12 +101,14 @@ Yet ordinary citizens do **not** speak in statutory citations (`Code on Wages, 2
 - **Same Query with `state="MH"`:** Unlocks `rent-mh-deposit-not-returned` (`Maharashtra Rent Control Act, 1999`).
 
 #### Example E — Legacy Law Citation Translation
+
 - **User Query (`state="IN"`, `lang="auto"`):** `"Police refused to file my FIR under CrPC 154 for IPC 420 cheating"`
 - **What NyayaSetu Does:**
   1. **Old-Law Guard** deterministically detects `CrPC Section 154` → **`BNSS, 2023 — Section 173`** and `IPC Section 420` → **`BNS, 2023 — Section 318`**.
   2. `Param 2` returns **`police-fir-refusal-remedy`** (`BNSS Sec 173(4) & 175(3)`), **`police-fir-zero-efir`**, and **`criminal-cheating-fraud`**, plus one-tap clarification chips.
 
 #### Example F — Honest Out-of-Scope Abstention
+
 - **User Query (`state="IN"`, `lang="auto"`):** `"How do I file ITR-1 income tax return on the portal?"`
 - **What NyayaSetu Does:**
   1. Layer-1 score (`0.5572 < 0.59`) and Layer-2 score (`0.5768 < 0.60`) both fall below calibrated thresholds.
@@ -166,26 +186,33 @@ Yet ordinary citizens do **not** speak in statutory citations (`Code on Wages, 2
 ## 4. Two-Layer Hybrid Retrieval & Mathematical Formulation
 
 ### 4.1 Layer 1 — Verified Legal Action Cards (`data/vectors.npz`)
+
 All vectors produced by `param2-embedding` (at `EMBEDDING_DIM=2048`) are **L2-normalized**, so cosine similarity reduces to a fast NumPy dot product (`@`):
 
 $$\text{sim}(q, x) = q \cdot x$$
 
-For each state-eligible Legal Card $c$:
-- **Situation Score:** Maximum cosine similarity between the query vector $q$ and all $16$ bilingual situations ($8$ English + $8$ Hindi/Hinglish) belonging to card $c$:
-  $$S_{\text{sit}}(q, c) = \max_{s \in \text{Situations}(c)} (q \cdot v_s)$$
-  *(With a deterministic `±0.015` tie-breaker preferring a matched situation in `preferred_card_lang(detected_lang)`.)*
-- **Passage Score:** Cosine similarity between $q$ and the card's exact statutory passage $p_c$:
-  $$S_{\text{pas}}(q, c) = q \cdot v_{p_c}$$
+For each state-eligible Legal Card `c`:
+- **Situation Score:** Maximum cosine similarity between the query vector `q` and all `16` bilingual situations (`8` English + `8` Hindi/Hinglish) belonging to card `c` (with a deterministic `±0.015` tie-breaker preferring a matched situation in `preferred_card_lang(detected_lang)`):
+
+$$S_{\text{sit}}(q, c) = \max_{s \in \text{Situations}(c)} (q \cdot v_s)$$
+
+- **Passage Score:** Cosine similarity between `q` and the card's exact statutory passage `p_c`:
+
+$$S_{\text{pas}}(q, c) = q \cdot v_{p_c}$$
+
 - **Weighted Hybrid Card Score:**
-  $$\text{Score}(q, c) = w_{\text{sit}} \cdot S_{\text{sit}}(q, c) + w_{\text{pas}} \cdot S_{\text{pas}}(q, c) = 0.7 \cdot S_{\text{sit}}(q, c) + 0.3 \cdot S_{\text{pas}}(q, c)$$
+
+$$\text{Score}(q, c) = 0.7 \cdot S_{\text{sit}}(q, c) + 0.3 \cdot S_{\text{pas}}(q, c)$$
 
 ### 4.2 Layer 2 — 23 Active Central Acts (`3,627` Chunks / `2,766` Unique Sections)
+
 Using the **exact same single query vector $q$** (zero extra API calls), NyayaSetu computes cosine similarities against state-eligible statutory chunks across **23 active Central Acts** (`BNS`, `BNSS`, `BSA`, `Consumer Protection Act`, `IT Act`, `RTI Act`, `NI Act`, `RERA`, `Motor Vehicles Act`, `Indian Contract Act` Sec 1–75 & 124–238, `BUDS`, `Senior Citizens`, etc.):
 - When Layer 1 matches ($\text{Score}(q, c_1) \ge 0.59$), Layer 2 is **domain-filtered** (`DOMAIN_ALLOWED_ACTS` in `app/services/retrieval.py`) so only relevant domain Acts appear as `statute_references`.
 - When Layer 1 is below `0.59`, if Layer 2 finds sections $\ge 0.60$, NyayaSetu enters **`statute_only`** mode—surfacing the verified statutory text with a clear advisory to consult **NALSA (`15100`)**.
 - If both Layer 1 and Layer 2 fall below threshold, NyayaSetu returns **`no_match`**.
 
 ### 4.3 Calibrated Production Thresholds (`app/config.py`)
+
 | Parameter | Value | Purpose |
 | --- | ---: | --- |
 | `EMBEDDING_DIM` | `2048` | Full Matryoshka dimension for maximum cross-script separation |
@@ -221,7 +248,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 
 ---
 
-## 6. Complete Knowledge Corpus: 90 Legal Cards & 3,853 Central Statute Sections
+## 6. Complete Knowledge Corpus: 90 Legal Cards & 23 Active Central Acts
 
 ### 6.1 Domain Overview (9 Domains × 10 Detailed Cards = 90 Cards, 1,440 Situations)
 
@@ -240,6 +267,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 ### 6.2 Complete 90-Card Catalog
 
 #### Domain 1 — Wages & Employment (`wages`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `wage-delayed-salary` | Monthly Salary Delayed or Unpaid While Employed | Code on Wages, 2019 — Section 17(1) |
@@ -254,6 +282,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `wage-wrongful-termination-retrenchment` | Sudden Firing Without Notice Pay or Forced Resignation | Industrial Relations Code, 2020 — Chapter IX (Sec 67–70) *(replaces ID Act 1947)* |
 
 #### Domain 2 — Consumer & E-Commerce (`consumer`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `consumer-non-delivery` | Paid Online or in Store, Product or Service Never Delivered | Consumer Protection Act, 2019 — Sections 2(11) & 35 |
@@ -268,6 +297,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `consumer-coaching-edtech-fee-refund` | Coaching Institute or EdTech Refusing Fee Refund / Trapping in Loan | CPA 2019 Sec 2(46) & CCPA Coaching Guidelines 2024 |
 
 #### Domain 3 — Cyber & UPI Fraud (`cyber`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `cyber-unauthorized-upi-debit` | Unauthorized Bank or UPI Debit Without Sharing PIN or OTP | RBI Zero Liability Circular (2017-18) — Clauses 6, 7 & 9 |
@@ -282,6 +312,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `cyber-loan-app-morphed-harassment` | Instant Loan App Sending Morphed Photos & Contact Harassment | IT Act Sec 66E & 67 + BNS Sec 308 & 356 |
 
 #### Domain 4 — Police & FIR Rights (`police`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `police-fir-zero-efir` | Right to File FIR, Zero FIR Anywhere, or Electronic e-FIR | BNSS, 2023 — Section 173(1) & 173(2) |
@@ -296,6 +327,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `police-passport-police-verification-delay` | Passport Police Verification Stuck, Delayed, or Bribe Demanded | Passports Act 1967, MEA 21-Day Charter & PC Act Sec 7 |
 
 #### Domain 5 — Criminal Offences (`criminal`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `criminal-threats-intimidation` | Criminal Intimidation and Threats to Life, Property, or Reputation | BNS, 2023 — Section 351 |
@@ -310,6 +342,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `criminal-forged-document-property-fraud` | Forged Signature, Fake Sale Deed, or Fabricated Document Fraud | BNS Sec 336, 338 & 340 + Specific Relief Act Sec 31 |
 
 #### Domain 6 — Cheque Bounce & Money Recovery (`cheque_money`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `cheque-bounce-notice` | Cheque Bounced: Mandatory 30-Day Statutory Demand Notice | Negotiable Instruments Act, 1881 — Section 138 |
@@ -324,6 +357,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `money-chit-fund-ponzi-default` | Chit Fund, Committee, or Investment Scheme Defaulted on Payout | BUDS Act, 2019 Sec 3, 7 & 21 + BNS Sec 318 |
 
 #### Domain 7 — RTI & Public Services (`rti`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `rti-how-to-file` | How to File an RTI Application to Get Government Records | Right to Information Act, 2005 — Sections 6(1), 6(2) & 7(5) |
@@ -338,6 +372,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `rti-penalty-on-pio-compensation` | Seeking Rs 250/Day Penalty on PIO & Citizen Compensation | RTI Act, 2005 — Sections 18, 19(8)(b) & 20 |
 
 #### Domain 8 — Family, Women & Senior Citizens (`family_women`, `IN`)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `family-domestic-violence` | Domestic Violence: Protection, Residence Rights & Emergency Help (181) | PWDVA, 2005 — Sections 3, 12, 17, 18 & 19 |
@@ -352,6 +387,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 | `family-senior-citizen-eviction-gift-deed` | Senior Citizen Revoking Gift Deed or Evicting Abusive Children | Senior Citizens Act, 2007 — Section 23 |
 
 #### Domain 9 — Rent & Housing (`rent`, `MH` Maharashtra-Scoped)
+
 | Card ID | Title | Primary Statute & Section |
 | --- | --- | --- |
 | `rent-mh-deposit-not-returned` | Maharashtra: Landlord Refuses to Return Security Deposit After Vacating | MRC Act Sec 33 / Contract Act Sec 73 & 74 |
@@ -399,6 +435,7 @@ Using the **exact same single query vector $q$** (zero extra API calls), NyayaSe
 In addition, `scripts/ingest_pdf.py` provides a reusable **legal-aware bare-act PDF parser** (TOC stripping, `Section N.` boundary splitting, chunk overlap, and resumable `.npz` embedding) for ingesting new Central or State Bare Act PDFs placed in `data/pdfs/`.
 
 ### 6.4 Annotated `LegalCard` Schema & Real Card Example (`wage-delayed-salary`)
+
 Every one of the `90` Legal Cards in `data/domains/*.json` is strictly validated by `app/models/card.py` (`LegalCard`) and `scripts/validate_corpus.py`. Below is a real card from `data/domains/01_wages.json`:
 
 ```json
@@ -505,6 +542,7 @@ Every one of the `90` Legal Cards in `data/domains/*.json` is strictly validated
 ```
 
 ### 6.5 Legacy-to-Modern Indian Law Crosswalk (`app/services/rules.py` & `data/law_crosswalk.json`)
+
 Because Indian criminal codes (`IPC`/`CrPC`/`IEA`) were replaced on **1 July 2024** and labour wage laws (`Payment of Wages Act, 1936`, etc.) were subsumed on **21 November 2025**, NyayaSetu deterministically flags legacy citations and maps them to active law:
 
 | Legacy Statute / Section | Current Enactment & Section | Effective Date | Subject |
@@ -539,6 +577,7 @@ Because Indian criminal codes (`IPC`/`CrPC`/`IEA`) were replaced on **1 July 202
 NyayaSetu accepts queries in **English**, **Hinglish**, and **all 22 Eighth Schedule Indian languages** without calling any translation model or language-detection AI.
 
 ### 7.1 Deterministic Unicode Script Detection (`app/services/rules.py`)
+
 When `lang="auto"` is sent to `POST /api/v1/search`, `detect_script_language()` inspects Unicode script ratios deterministically:
 - **Unique Regional Indic Scripts:** Gujarati (`gu`), Gurmukhi/Punjabi (`pa`), Odia (`or`), Tamil (`ta`), Telugu (`te`), Kannada (`kn`), Malayalam (`ml`), Meetei Mayek/Manipuri (`mni`), Ol Chiki/Santali (`sat`).
 - **Bengali–Assamese Disambiguation:** Detects Assamese (`as`) via `ৰ`/`ৱ` (`\u09F0`/`\u09F1`), otherwise Bengali (`bn`).
@@ -547,6 +586,7 @@ When `lang="auto"` is sent to `POST /api/v1/search`, `detect_script_language()` 
 - **Transparency Note on Output Display:** Every citizen query in all 22 languages is semantically matched via `param2-embedding`; verified Legal Action Cards, checklists, and draft notices render in **human-reviewed English or हिन्दी** so no unverified machine-translated legal advice is ever shown.
 
 ### 7.2 Complete 22-Language Native-Script Coverage & Unicode Reference
+
 | # | Language | Code | Script / Unicode Block | Sample Tested Citizen Query (`scripts/eval_multilingual.py`) |
 | ---: | --- | :---: | --- | --- |
 | 1 | Assamese | `as` | Bengali-Assamese (`ৰ`/`ৱ`) | `"মোৰ কোম্পানীয়ে যোৱা তিনি মাহ ধৰি মোৰ দৰমহা দিয়া নাই।"` |
@@ -579,6 +619,7 @@ When `lang="auto"` is sent to `POST /api/v1/search`, `detect_script_language()` 
 All evaluation datasets, raw outputs, and summary reports live in [`evaluation/`](evaluation/README.md).
 
 ### 8.0 Benchmark 0 — 25-Query Unseen Frozen Held-Out Test Set (No Retuning)
+
 Evaluated via `scripts/eval_unseen.py` (`evaluation/unseen_test_queries.json` -> `evaluation/unseen_test_results.json`) on **25 brand-new unseen queries** (`22` in-scope across all 9 domains + `3` out-of-scope) at the frozen `SCORE_THRESHOLD = 0.59` with **zero threshold retuning**:
 
 - **Rank-1 Accuracy (Strict & Acceptable):** **`20 / 22` (`90.9%`)**
@@ -588,6 +629,7 @@ Evaluated via `scripts/eval_unseen.py` (`evaluation/unseen_test_queries.json` ->
 - *2 Honest Edge Cases (`test-01` & `test-02`):* Unseen delayed-salary queries without stating *"still employed"* ranked sibling `wage-final-dues` #1 ahead of `wage-delayed-salary`, resolved in the UI via the `still_employed` / `left_or_removed` clarification chip.
 
 ### 8.1 Benchmark 1 — 70-Query Calibration & EN/HI Pair Set
+
 Evaluated via `scripts/evaluate.py` against `data/eval_queries.json` (**58 in-scope** paired English, Hindi, Hinglish, legacy-law, and `DL`/`KA`/`MH` state-isolation checks + **12 out-of-scope** queries used to calibrate `SCORE_THRESHOLD = 0.59` and `STATUTE_THRESHOLD = 0.60`):
 
 - **Corpus Evaluated:** `90` Legal Cards (`1,440` situations, `90` passages)
@@ -607,6 +649,7 @@ Evaluated via `scripts/evaluate.py` against `data/eval_queries.json` (**58 in-sc
 > *Why strict Rank-1 shifted from `98.3%` (54 cards) to `89.7%` (90 cards) while Acceptable Rank-1 stayed `100.0%`:* On 5 queries (`eval-en-07`, `eval-hi-07`, `eval-en-11`, `eval-hi-11`, `eval-en-20`), the newly added edge-case cards (`consumer-coaching-edtech-fee-refund` and `cyber-loan-app-morphed-harassment`) were **even more specific** than the earlier general cards (`consumer-refund-refused`, `cyber-online-blackmail-extortion`, `money-illegal-loan-recovery-agents`) and matched directly at Rank-1.
 
 ### 8.2 Benchmark 2 — All 22 Eighth Schedule Indian Languages (Live Cross-Script Run)
+
 Evaluated live via `scripts/eval_multilingual.py` (`evaluation/multilingual_results.json`) using **22 native-script citizen queries**—one in each of India's 22 Eighth Schedule languages—against the English/Hindi Legal Cards with **zero translation APIs**:
 
 - **Param 2 Strict / Acceptable Rank-1 Accuracy:** **`21 / 22` (`95.5%`)**
@@ -639,10 +682,12 @@ Evaluated live via `scripts/eval_multilingual.py` (`evaluation/multilingual_resu
 | `ml-22-ur` | Urdu | `ur` | `ur` | `rti-30day-timeout` | `rti-30day-timeout` | `0.8140` | Yes | Yes | No |
 
 ### 8.3 Honest Calibration & Edge-Case Notes
+
 1. **Near-Tie Clarification (`eval-en-12`):** For *"My bag was stolen on a highway bus in another district and local police refuse to register an FIR"*, Param 2 scored `police-fir-refusal-remedy` (`0.7069`) slightly ahead of `police-fir-zero-efir` (`0.6843`) — within `CLARIFY_MARGIN=0.05`, so `status="needs_clarification"` returns both cards plus the `police_fir_refused` chip.
 2. **Kashmiri Salary Card Order (`ml-08-ks`):** The Kashmiri salary non-payment query ranked sibling `wage-final-dues` (`0.7390`) #1 and `wage-delayed-salary` inside Top-3 (`100.0%` Top-3 recall).
 3. **Layer-2 Statute Boundary (`STATUTE_THRESHOLD=0.60`):** Out-of-scope tax/corporate queries (*"file ITR-1 income tax"*, *"register a private limited company with MCA"*) scored `0.5768` and `0.5894` against broad Central Acts; setting `STATUTE_THRESHOLD=0.60` eliminates false `statute_only` hits.
 4. **Reproducing Locally:**
+
    ```bash
    .venv/bin/python scripts/evaluate.py          # 70-query benchmark (cached eval_vectors.npz)
    .venv/bin/python scripts/eval_multilingual.py # Live 22-language Eighth Schedule benchmark
@@ -671,9 +716,11 @@ Interactive Swagger documentation is available at `http://127.0.0.1:8000/docs` w
 | `POST` | `/api/v1/feedback` | Anonymous `{card_id, helpful, lang}` logging (`extra="forbid"`) | No |
 
 ### 9.2 Example 1 — `GET /health`
+
 ```bash
 curl -s http://127.0.0.1:8000/health | jq
 ```
+
 ```json
 {
   "status": "ok",
@@ -690,6 +737,7 @@ curl -s http://127.0.0.1:8000/health | jq
 ```
 
 ### 9.3 Example 2 — `POST /api/v1/search` (Hinglish Query + Old-Law Guard)
+
 ```bash
 curl -s -X POST http://127.0.0.1:8000/api/v1/search \
   -H "Content-Type: application/json" \
@@ -699,6 +747,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/search \
     "state": "IN"
   }' | jq
 ```
+
 ```json
 {
   "status": "matched",
@@ -764,6 +813,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/search \
 ```
 
 ### 9.4 Example 3 — `POST /api/v1/search` (Cyber Digital Arrest + Safety Gate `1930`)
+
 ```bash
 curl -s -X POST http://127.0.0.1:8000/api/v1/search \
   -H "Content-Type: application/json" \
@@ -773,6 +823,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/search \
     "state": "IN"
   }' | jq '{status, safety_alerts, top_card: .results[0].card_id}'
 ```
+
 ```json
 {
   "status": "matched",
@@ -792,6 +843,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/search \
 ```
 
 ### 9.5 Example 4 — `POST /api/v1/search` (Honest Out-of-Scope Abstention)
+
 ```bash
 curl -s -X POST http://127.0.0.1:8000/api/v1/search \
   -H "Content-Type: application/json" \
@@ -801,6 +853,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/search \
     "state": "IN"
   }' | jq '{status, no_match}'
 ```
+
 ```json
 {
   "status": "no_match",
@@ -816,6 +869,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/search \
 ```
 
 ### 9.6 Example 5 — `POST /api/v1/clarify` (Zero-AI Re-Ranking)
+
 ```bash
 curl -s -X POST http://127.0.0.1:8000/api/v1/clarify \
   -H "Content-Type: application/json" \
@@ -826,6 +880,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/clarify \
     "state": "IN"
   }' | jq
 ```
+
 ```json
 {
   "selected_chip_id": "left_or_removed",
@@ -841,11 +896,13 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/clarify \
 ```
 
 ### 9.7 Example 6 — `POST /api/v1/deadline-check` & `POST /api/v1/notice-draft`
+
 ```bash
 curl -s -X POST http://127.0.0.1:8000/api/v1/deadline-check \
   -H "Content-Type: application/json" \
   -d '{"card_id": "cheque-bounce-notice", "incident_date": "2026-12-01"}' | jq
 ```
+
 ```json
 {
   "card_id": "cheque-bounce-notice",
@@ -859,6 +916,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/deadline-check \
   }
 }
 ```
+
 ```bash
 curl -s -X POST http://127.0.0.1:8000/api/v1/notice-draft \
   -H "Content-Type: application/json" \
@@ -875,6 +933,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/notice-draft \
     }
   }' | jq
 ```
+
 ```json
 {
   "card_id": "wage-delayed-salary",
@@ -885,11 +944,13 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/notice-draft \
 ```
 
 ### 9.8 Example 7 — `POST /api/v1/feedback` (Privacy-Enforced)
+
 ```bash
 curl -s -X POST http://127.0.0.1:8000/api/v1/feedback \
   -H "Content-Type: application/json" \
   -d '{"card_id": "wage-delayed-salary", "helpful": true, "lang": "en"}' | jq
 ```
+
 ```json
 {
   "status": "recorded",
@@ -900,6 +961,7 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/feedback \
 *(Sending `"query": "..."` or any unexpected key returns HTTP `422` because `FeedbackRequest` uses `ConfigDict(extra="forbid")`.)*
 
 ### 9.9 Example 8 — `GET /api/v1/cards?category=rent&state=IN` vs `state=MH`
+
 ```bash
 # Non-MH state: Maharashtra Rent Control cards are strictly filtered out (returns 0 cards)
 curl -s "http://127.0.0.1:8000/api/v1/cards?category=rent&state=IN" | jq 'length'
@@ -911,6 +973,7 @@ curl -s "http://127.0.0.1:8000/api/v1/cards?category=rent&state=MH" | jq 'length
 ```
 
 ### 9.10 Example 9 — `GET /api/v1/crosswalk` & `POST /api/v1/action-sheet`
+
 ```bash
 curl -s http://127.0.0.1:8000/api/v1/crosswalk | jq '.[0]'
 curl -s -X POST http://127.0.0.1:8000/api/v1/action-sheet \
@@ -925,12 +988,14 @@ curl -s -X POST http://127.0.0.1:8000/api/v1/action-sheet \
 The web application lives in `frontend/` and is built with **Next.js 15**, **React**, **TypeScript**, and **Tailwind CSS v4**. It proxies `/api/v1/*` and `/health` directly to the FastAPI backend via `frontend/next.config.ts` rewrites (configurable via `BACKEND_URL` / `NEXT_PUBLIC_API_BASE_URL`).
 
 ### 10.1 Editorial Design System (Maze + Lattice Tokens)
+
 Rather than a generic dark chatbot UI, NyayaSetu uses a calm, high-trust **editorial legal journal** aesthetic:
 - **Canvas & Surfaces:** Warm Bone / Parchment (`#f5f4f0` / `#f7f6f2`), crisp Paper White (`#ffffff`) cards with hairline borders, and subtle Sand (`#eae6e1`) lift.
 - **Typography & Ink:** Forest Ink (`#001f1f`) and Ink (`#1c1c1c`) paired with Newsreader/editorial serif headlines and clean sans-serif UI text.
 - **Functional Accent:** Chartreuse (`#dbf570`) and Meadow (`#cdface`) used strictly as signal badges and console headers; pastel specimen tints (`lime`, `mint`, `buttercream`, `lavender`, `blush`, `meadow`) distinguish the 9 legal domains.
 
 ### 10.2 Component Inventory (`frontend/src/`)
+
 | File | Responsibility |
 | --- | --- |
 | `src/app/layout.tsx` & `globals.css` | Font loading, metadata, and Tailwind v4 design tokens + `@media print` rules |
@@ -967,6 +1032,7 @@ Rather than a generic dark chatbot UI, NyayaSetu uses a calm, high-trust **edito
 ## 12. Repository Layout, Setup, Running & Testing
 
 ### 12.1 Repository Layout
+
 ```text
 NyayaSetu/
 ├── README.md                     # Complete documentation, model calls, benchmarks & API guide
@@ -1021,11 +1087,13 @@ NyayaSetu/
 ```
 
 ### 12.2 Prerequisites
+
 - **Python 3.11+** (tested on Python `3.12.13`)
 - **Node.js 18+** & `npm` (for `frontend/`)
 - A BharatGen Param 2 Embedding API key (`BHARATGEN_API_KEY`)
 
 ### 12.3 Step-by-Step Local Setup & Run
+
 ```bash
 # 1. Clone the repository
 git clone https://github.com/AbhimanRajCoder/NyayaSetu.git
@@ -1057,6 +1125,7 @@ npm run dev
 Open **`http://127.0.0.1:3000`** for the web application, or **`http://127.0.0.1:8000/docs`** for FastAPI Swagger UI.
 
 ### 12.4 Automated Testing & Verification
+
 ```bash
 # Backend linter (Ruff) & 14-test Pytest suite (runs offline in < 0.5s)
 .venv/bin/ruff check app scripts tests
@@ -1074,15 +1143,18 @@ cd frontend && npm run typecheck && npm run build
 - `tests/test_statutes_and_pdf.py`: `statute_only` mode, `MH` statute isolation, bare-act PDF TOC stripping + section chunking, and `/api/v1/crosswalk`.
 
 ### 12.5 Ingesting Additional Bare-Act PDFs (`scripts/ingest_pdf.py`)
+
 To expand Layer 2 with new Central or State Bare Act PDFs (e.g., from `indiacode.nic.in`):
 1. Place the PDF file in `data/pdfs/` and register its metadata in `data/pdf_manifest.json`.
 2. Run the legal-aware parser & resumable embedder:
+
    ```bash
    .venv/bin/python scripts/ingest_pdf.py
    ```
    The parser strips table-of-contents pages, splits cleanly at `Section N.` boundaries, preserves `act_name` and `jurisdiction` metadata, and appends normalized `2048`-dim Param 2 vectors into `data/statute_vectors.npz`.
 
 ### 12.6 Production Deployment Notes
+
 - **Backend (Render / Railway / Fly.io / Docker):**
   - Start command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
   - Required env vars: `BHARATGEN_API_KEY`, `ALLOWED_ORIGINS=https://your-frontend.vercel.app`, `APP_ENV=production`
