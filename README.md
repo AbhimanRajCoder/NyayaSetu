@@ -34,8 +34,7 @@
 12. [Repository Layout, Setup, Running & Testing](#12-repository-layout-setup-running--testing)
 13. [Future Plans & Vision](#13-future-plans--vision)
 14. [Credits, Data Sources, Licenses & Limits](#14-credits-data-sources-licenses--disclaimers)
-15. [BharatGen Embeddathon 2026 — Judging Criteria Alignment](#15-bharatgen-embeddathon-2026--judging-criteria-alignment)
-16. [Appendices A–D (Held-Out Samples, Clarify Rules, Portals & 3-Min Demo Script)](#appendix-a--sample-held-out-evaluation-queries-dataeval_queriesjson)
+15. [Appendices A–C (Evaluation Samples, Clarification Rules & Official Portals)](#appendix-a--sample-held-out-evaluation-queries-dataeval_queriesjson)
 
 ---
 
@@ -1192,18 +1191,6 @@ To expand Layer 2 with new Central or State Bare Act PDFs (e.g., from `indiacode
 
 ---
 
-## 15. BharatGen Embeddathon 2026 — Judging Criteria Alignment
-
-| Judging Criterion | How NyayaSetu Delivers | Key Files |
-| --- | --- | --- |
-| **1. Usefulness** | Goes beyond a Q&A bot: delivers emergency helplines (`112`/`181`/`1098`/`1930`), evidence checklists, official portals, limitation countdowns, WhatsApp-ready Action Sheets, and fill-in-the-blank demand notices. | `app/services/action_sheet.py`, `frontend/src/components/ActionSheetModal.tsx` |
-| **2. Relevance to India** | Built specifically for Indian citizens: handles Hinglish, all **22 Eighth Schedule languages**, 2024–2025 `IPC/CrPC/1936 Wages` reforms, `NALSA 15100` legal aid, and strict `MH` state isolation across 90 everyday edge cases + 3,853 Central Act sections. | `data/domains/`, `data/law_crosswalk.json`, `app/services/rules.py` |
-| **3. End-to-End Functionality** | Full FastAPI backend + Next.js 15 frontend + live Param 2 integration + precomputed `saved_example` & `keyword_fallback` resilience + printable/shareable action sheets. | `app/main.py`, `frontend/src/app/page.tsx` |
-| **4. Result Quality** | `100.0%` acceptable Rank-1 (`MRR = 1.0`), `100.0%` OOS refusal, `0` MH leaks on 70 held-out queries; `95.5%` Rank-1 / `100.0%` Top-3 across all 22 scheduled Indian languages vs `9.1%` Keyword Baseline. | `evaluation/eval_report.md`, `evaluation/multilingual_results.json` |
-| **5. Clarity & Honesty** | Strict single-model disclosure (`param2-embedding` only), every AI call documented, transparent non-advice limits, verified `.gov.in` links, and zero-query-logging privacy. | `README.md`, `app/models/feedback.py`, `frontend/src/components/BenchmarksBand.tsx` |
-
----
-
 ## Appendix A — Sample Held-Out Evaluation Queries (`data/eval_queries.json`)
 
 The `70` evaluation queries in `data/eval_queries.json` have **zero string overlap** with any of the `1,440` indexed card situations (enforced automatically by `tests/test_corpus.py::test_eval_queries_zero_overlap_with_situations`). Below is a representative sample across paired English/Hindi/Hinglish, state-isolation, legacy-law, and out-of-scope categories:
@@ -1273,25 +1260,3 @@ Every Legal Card in NyayaSetu links only to verified official portals and statut
 | **CPGRAMS** | Passport Police Verification Delay & Govt Grievances | `https://pgportal.gov.in/` | `police`, `rti` |
 | **MahaRERA & MH Co-op Dept** | MH Builder Delay (`Sec 18`) & Society NOC (`Sec 91`) | `https://maharera.maharashtra.gov.in/` | `cheque_money`, `rent` |
 | **India Code & eCourts** | Official Bare Acts & District/Magistrate Courts | `https://www.indiacode.nic.in/` / `https://services.ecourts.gov.in/` | All 9 domains |
-
----
-
-## Appendix D — 3-Minute Live Jury Demo Script
-
-For a live 3-minute demo to the BharatGen Embeddathon 2026 jury (`http://127.0.0.1:3000`):
-
-1. **0:00–0:30 — Editorial UI & Single-Model Guarantee:**
-   - Show the **Maze + Lattice** editorial workspace, `EN | HI` toggle, `22`-language dropdown, and live `/health` telemetry (`90 Action Cards · 1,440 Situations · 3,853 Central Statute Sections · 2048-dim param2-embedding`).
-2. **0:30–1:00 — Hinglish + Old-Law Guard + Notice Builder:**
-   - Click the Hinglish example *"Mere employer ne 3 mahine se salary nahi di"* (or type *"employer cited Payment of Wages Act and withheld salary"*).
-   - Highlight the **Old-Law Guard** (`Payment of Wages Act, 1936 -> Code on Wages, 2019`), tap the **`left_or_removed`** clarification chip (zero AI calls!), open **Action Sheet**, run **Deadline Check**, and fill a **Demand Notice**.
-3. **1:00–1:35 — True Cross-Script Regional Query (Tamil / Marathi / Telugu):**
-   - Paste `"நான் ஆன்லைனில் வாங்கிய போன் உடைந்து வந்தது, விற்பனையாளர் பணத்தை திருப்பித் தர மறுக்கிறார்."` with `auto` script detection.
-   - Show `Detected: Tamil (ta)` matching `consumer-defective-goods` + `e-Jagriti` / `1915` with zero translation APIs.
-4. **1:35–2:05 — Cyber "Digital Arrest" Safety Gate (`1930`):**
-   - Search *"Fake CBI officer on Skype video call claiming digital arrest and asking money"*.
-   - Point out the immediate **`1930` Golden-Hour Safety Alert** and `cyber-digital-arrest-scam` explaining that digital arrest does not exist in Indian law.
-5. **2:05–2:35 — Strict State Isolation (`DL` vs `MH`):**
-   - Search *"Landlord refuses to return security deposit"* with `State = DL` (returns Pan-India `money-security-deposit-non-mh`), then switch to `State = MH` (unlocks `rent-mh-deposit-not-returned` under `Maharashtra Rent Control Act, 1999`).
-6. **2:35–3:00 — Honest Out-of-Scope Abstention & Benchmarks:**
-   - Search *"How do I file ITR-1 income tax return?"* -> clean `no_match` refusal + **`NALSA 15100`**, then scroll to **Measured Benchmarks** (`100%` acceptable Rank-1, `95.5%` Rank-1 / `100%` Top-3 across all 22 Eighth Schedule languages vs `9.1%` keyword baseline).
